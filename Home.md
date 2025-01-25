@@ -5,7 +5,7 @@ Welcome to the Team 41 wiki! Here you will find all the documentation on our pro
 
 ## Flutter
 * Juan Andrés Eslava - 
-* Alejandro Segura - 
+* Alejandro Segura - AJSEG7
 * Jerónimo Vargas - 
 
 ## Kotlin
