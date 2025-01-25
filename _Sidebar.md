@@ -1,5 +1,5 @@
-## Team 41 
+# Team 41 
 * [Home](https://github.com/ISIS3510-202510-Team-41/Wiki/wiki)
 
-### Sprint 1
+## Sprint 1
 * [MS2 Deliverable](https://github.com/ISIS3510-202510-Team-41/Wiki/wiki/S1_MS2)
