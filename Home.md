@@ -4,7 +4,7 @@ Welcome to the Team 41 wiki! Here you will find all the documentation on our pro
 ***Explore using the side menu***
 
 ## Flutter
-* Juan Andrés Eslava - 
+* Juan Andrés Eslava - juaneslava
 * Alejandro Segura - AJSEG7
 * Jerónimo Vargas - 
 
