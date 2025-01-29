@@ -1,10 +1,11 @@
 # Poblems of Interest
-_Details and interviews can be found by clicking on each problem_
+We selected **three** topics that piqued our interest.
 
-* [TEMA]
-* [TEMA]
-* [TEMA]
-* [TEMA]
+* [Book Marketplace](https://github.com/ISIS3510-202510-Team-41/Wiki/wiki/Book-Use-Problem) - Interviews by **Nicolás Londoño** and **Alejandro Segura**
+* [Chore Manager](https://github.com/ISIS3510-202510-Team-41/Wiki/wiki/Chore-Management-Problem) - Interviews by **Laura Arias** and **Juan Andrés Eslava**
+* [Freelance Platform](https://github.com/ISIS3510-202510-Team-41/Wiki/wiki/Freelance-Connection-Problem) - Interviews by **Juan Esteban López** and **Jerónimo Vargas**
+
+*Details and interviews can be found by clicking on each problem*
 
 # Journey Maps
 ## Journey Map 1
