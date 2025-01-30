@@ -1,23 +1,45 @@
 # Problem Overview
-[Pequeña explicación de **PROBLEMA**]
+Every class has source material it references. There exists a niche within the campus of students who prefer physical media over digital. Alternatives include printing out copies, scouting the library or straight up looking and buying the source books. Each solution comes with their drawbacks regarding costs, environmental impact and comfort. These people could benefit from an alternative solution.
 
 # Interview 1
 *Author: Nicolás Londoño*
 
 ## Interview Structure
 
-* ***[Pregunta]***
-  * <ins>Purpose:</ins> [Propósito de la pregunta]
-* ***[Pregunta]***
-  * <ins>Purpose:</ins> [Propósito de la pregunta]
-* ***[Pregunta]***
-  * <ins>Purpose:</ins> [Propósito de la pregunta]
+* ***Hello, this will be a short interview regarding your experience with university's text books and source material. This data will be used strictly for academic purposes. Would you be okay with this interview being recorded? ***
+  * <ins>Purpose:</ins> This question is vital to establish trust and ask for consent regarding the terms and conditions of the interview and its data.
+* ***Can you tell me a little bit about yourself? What is your major?***
+  * <ins>Purpose:</ins> We need to know about our interviewee as to better understand their context.
+* ***How often do you check a course's source material, such as textbooks, articles or presentations?***
+  * <ins>Purpose:</ins> To check whether we are solving an issue, we need to check how many students are actively involved. Follow up questions can be drawn from the answer to this question
+* ***When you need the reference material, whether it's a book or an article, is it easily accesible? Where do you search first?***
+  * <ins>Purpose:</ins> Access to the information is key and how students search is important as well. It is also important to get a feel for the amount of people who opt for physical methods over digital.
+* ***Do you feel comfortable with how you consume these media?***
+  * <ins>Purpose:</ins> With this question we check if students find it difficult or uncomfortable to access academic content with their preferred medium.
 
 ## Interview Summary
-[Audio de max 5 mins con fragmentos relevantes de la entrevista]
+ * Interviewee did not consent to being recorded. Only the transcript will be present.
+ * Maria is a design student currently on her 6th semester at Uniandes with a passion for physical creations, and industrial design.
+ * Maria checks a courses source material in advance and prints it. Allowing her to take notes, highlight and scratch on the read itself.
+ * She often struggles to find texts that are readily available for printing, she recurs to searching online PDFs or searching the library to eventually scan it and print her copies of the subjects to be covered.
+ * She thinks it is somewhat unsustainable to print that much paper for an almost one time use solution. She counters with the fact that she attempt to recycle that paper as much as possible.
+ * At times, she wish she had the full texts as at times, those references are useful and interesting for further use, but finds it too expensive to buy every text for every class.
+
+It seems apparent that Sara could use some alternatives regarding her academic literature needs catered towards physical media.
 
 ## Full Interview
-[Audio completo o transcript]
+
+* ***Hello, this will be a short interview regarding your experience with university's text books and source material. This data will be used strictly for academic purposes. Would you be okay with this interview being recorded? ***
+  * <ins>Answer:</ins> Hello, no, you can take notes but please do not record me I don't feel confortable with being recorded.
+* ***That's okay. Can you tell me a little bit about yourself? What is your major, what do you focus on your career?***
+  * <ins>Answer:</ins> My name is Maria. I am in 6th semester of design and I also study Italian. I mainly work in creation and industrial design.
+* ***Perfect. How often do you check a course's source material, such as textbooks, articles or presentations?***
+  * <ins>Answer:</ins> At the beginning of the semester I check for the sources, specially for Italian courses since they use a lot of textbooks and work books. Design is not that heavy with books but more often than not, there are a couple book chapters to read.
+* ***When you need the reference material, whether it's a book or an article, is it easily accesible? Where do you search first?***
+  * <ins>Answer:</ins> First thing I do is to search online and try to find a PDF file I can print. With Italian it is very hard since the text books are very private and coveted. Design texts tend to be easier to find.
+* ***Do you feel comfortable with how you consume these media?***
+  * <ins>Purpose:</ins> I like printing my copies because I often highlight or take notes on them, but I end up spending a lot of paper. I try to recycle as much as I can, but still, it is a lot of paper and ink. I concentrate better that way, reading off a screen is not my thing.
+
 
 ## Situations
 
