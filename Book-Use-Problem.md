@@ -6,7 +6,7 @@ Every class has source material it references. There exists a niche within the c
 
 ## Interview Structure
 
-* ***Hello, this will be a short interview regarding your experience with university's text books and source material. This data will be used strictly for academic purposes. Would you be okay with this interview being recorded? ***
+* ***Hello, this will be a short interview regarding your experience with university's text books and source material. This data will be used strictly for academic purposes. Would you be okay with this interview being recorded?***
   * <ins>Purpose:</ins> This question is vital to establish trust and ask for consent regarding the terms and conditions of the interview and its data.
 * ***Can you tell me a little bit about yourself? What is your major?***
   * <ins>Purpose:</ins> We need to know about our interviewee as to better understand their context.
@@ -29,7 +29,7 @@ It seems apparent that Sara could use some alternatives regarding her academic l
 
 ## Full Interview
 
-* ***Hello, this will be a short interview regarding your experience with university's text books and source material. This data will be used strictly for academic purposes. Would you be okay with this interview being recorded? ***
+* ***Hello, this will be a short interview regarding your experience with university's text books and source material. This data will be used strictly for academic purposes. Would you be okay with this interview being recorded?***
   * <ins>Answer:</ins> Hello, no, you can take notes but please do not record me I don't feel confortable with being recorded.
 * ***That's okay. Can you tell me a little bit about yourself? What is your major, what do you focus on your career?***
   * <ins>Answer:</ins> My name is Maria. I am in 6th semester of design and I also study Italian. I mainly work in creation and industrial design.
