@@ -7,18 +7,13 @@ On the other side, many developers, especially freelancers and juniors, face dif
 *Author: Juan Esteban López*
 
 ## Interview Structure
-### Startup Profile
-* ***Can you tell me about your current level of education (semester) and field of study?***
-* ***Have you taken any courses or pursued self-study programs related to software development or programming? If so, can you share more about them?***
-  * <ins>Purpose:</ins> Understand who the user is and his background.
-### Previous experience
-* ***Have you ever looked for freelance or project-based work opportunities while studying (excluding internships)? What was that experience like?***
-* ***If you have looked for these types of jobs, what were your main reasons for doing so? (e.g., gaining experience, financial need, flexibility, networking, etc.)***
-* ***What challenges have you faced (or would you anticipate facing) when looking for such opportunities?***
-  * <ins>Purpose:</ins> Get to know the previous experiences that the user had had regarding the problem.
-### Willingness to use the app
-* ***How interested would you be in using a platform that connects students to freelance or project-based work opportunities tailored to their skills and availability? Why or why not?***
-  * <ins>Purpose:</ins> Ask the user if he/she will be interested in using the app.
+
+* ***[Pregunta]***
+  * <ins>Purpose:</ins> [Propósito de la pregunta]
+* ***[Pregunta]***
+  * <ins>Purpose:</ins> [Propósito de la pregunta]
+* ***[Pregunta]***
+  * <ins>Purpose:</ins> [Propósito de la pregunta]
 
 ## Interview Summary
 [Audio de max 5 mins con fragmentos relevantes de la entrevista]
@@ -74,14 +69,7 @@ On the other side, many developers, especially freelancers and juniors, face dif
 ## Situations
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-
-| Situation | What? | How? | Why? |
-|-----------|-------|------|------|
-| 1 | Difficulty in Hiring Tech Talent | Many startups struggle to hire highly skilled programmers. The demand for software developers is high, but the available talent is limited and expensive, making recruitment a significant challenge. | Some companies take proactive approaches, such as networking within tech communities, teaching at universities to identify potential candidates, and prioritizing in-house hiring rather than outsourcing development. |The shortage of software engineers, combined with rising salaries driven by competition from well-funded startups, makes it difficult to attract and retain top talent. To maintain high-quality code and long-term scalability, many companies prefer to build internal teams rather than relying on external developers. |
-| 2 | Negative Experience with Freelancers | Some businesses have had poor experiences working with freelance developers, especially when hiring from international markets. The quality of work is often inconsistent, and rushed projects result in unmaintainable code. | Many freelancers handle multiple projects simultaneously, prioritizing speed over quality. This often leads to poorly documented, inefficient, and difficult-to-scale code. | Freelancers typically focus on delivering projects quickly rather than ensuring long-term code maintainability. For companies developing technology as their core product, relying on freelance work can introduce significant risks related to scalability, security, and overall quality. |
-| 3 | Hesitation About Using a Freelancer Platform | Some companies are hesitant to use platforms that connect startups with freelance developers due to concerns about quality, security, and accountability. | The main concerns revolve around ensuring high-quality deliverables, maintaining intellectual property security, and verifying the technical expertise of freelancers. Without a proper evaluation and auditing system, businesses may struggle to trust external developers with critical projects. | In tech-driven startups, software development is the foundation of the business. Giving external developers access to proprietary code without strong guarantees on quality and security presents significant risks. Without strict vetting processes and accountability measures, many companies prefer to avoid outsourcing their core technology. |
-| 4 | Business Model Considerations for a Freelancer Platform | A platform that connects startups with freelance developers might not be the best fit for all businesses, especially those whose main product is technology-based. | Some companies choose to keep core product development in-house, but they might consider outsourcing secondary tasks such as internal tools, data analysis, or non-essential software. The success of such a platform would depend on its ability to guarantee high-quality work, security, and reliability. | Startups that rely heavily on technology need full control over their development process to maintain product integrity. However, companies with less technical dependency or those in need of additional software solutions could benefit from a freelancer platform, especially if it includes strong verification and auditing systems for developers. |
+| Difficulty in Hiring Tech Talent | Many startups struggle to hire highly skilled programmers. The demand for software developers is high, but the available talent is limited and expensive, making recruitment a significant challenge. | Some companies take proactive approaches, such as networking within tech communities, teaching at universities to identify potential candidates, and prioritizing in-house hiring rather than outsourcing development. | he shortage of software engineers, combined with rising salaries driven by competition from well-funded startups, makes it difficult to attract and retain top talent. To maintain high-quality code and long-term scalability, many companies prefer to build internal teams rather than relying on external developers. | Start Up's founders |
+| Negative Experience with Freelancers | Some businesses have had poor experiences working with freelance developers, especially when hiring from international markets. The quality of work is often inconsistent, and rushed projects result in unmaintainable code. | Many freelancers handle multiple projects simultaneously, prioritizing speed over quality. This often leads to poorly documented, inefficient, and difficult-to-scale code. | Freelancers typically focus on delivering projects quickly rather than ensuring long-term code maintainability. For companies developing technology as their core product, relying on freelance work can introduce significant risks related to scalability, security, and overall quality. | Start Up's founders |
+| Hesitation About Using a Freelancer Platform | Some companies are hesitant to use platforms that connect startups with freelance developers due to concerns about quality, security, and accountability. | The main concerns revolve around ensuring high-quality deliverables, maintaining intellectual property security, and verifying the technical expertise of freelancers. Without a proper evaluation and auditing system, businesses may struggle to trust external developers with critical projects. | In tech-driven startups, software development is the foundation of the business. Giving external developers access to proprietary code without strong guarantees on quality and security presents significant risks. Without strict vetting processes and accountability measures, many companies prefer to avoid outsourcing their core technology. | Start Up's founders |
+| Business Model Considerations for a Freelancer Platform | A platform that connects startups with freelance developers might not be the best fit for all businesses, especially those whose main product is technology-based. | Some companies choose to keep core product development in-house, but they might consider outsourcing secondary tasks such as internal tools, data analysis, or non-essential software. The success of such a platform would depend on its ability to guarantee high-quality work, security, and reliability. | Startups that rely heavily on technology need full control over their development process to maintain product integrity. However, companies with less technical dependency or those in need of additional software solutions could benefit from a freelancer platform, especially if it includes strong verification and auditing systems for developers. | Start Up's founders |
