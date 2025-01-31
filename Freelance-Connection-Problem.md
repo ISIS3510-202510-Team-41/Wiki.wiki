@@ -11,10 +11,12 @@ On the other side, many developers, especially freelancers and juniors, face dif
 * ***Can you tell me about your current level of education (semester) and field of study?***
 * ***Have you taken any courses or pursued self-study programs related to software development or programming? If so, can you share more about them?***
   * <ins>Purpose:</ins> Understand who the user is and his background.
+### Previous experience
 * ***Have you ever looked for freelance or project-based work opportunities while studying (excluding internships)? What was that experience like?***
 * ***If you have looked for these types of jobs, what were your main reasons for doing so? (e.g., gaining experience, financial need, flexibility, networking, etc.)***
 * ***What challenges have you faced (or would you anticipate facing) when looking for such opportunities?***
   * <ins>Purpose:</ins> Get to know the previous experiences that the user had had regarding the problem.
+### Willingness to use the app
 * ***How interested would you be in using a platform that connects students to freelance or project-based work opportunities tailored to their skills and availability? Why or why not?***
   * <ins>Purpose:</ins> Ask the user if he/she will be interested in using the app.
 
