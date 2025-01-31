@@ -61,9 +61,11 @@
 
 ## Situations
 
-| Situation | What? | How? | Why? | Who? |
-|-----------|-------|------|------|------|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
+# Interview Situations - Chore Manager App
+
+| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
+|--------------|--------------------------------|-------------------------------|--------------------------------|-----------------|
+| **1** | Frequently forgets to complete household tasks | He does not follow a structured system; instead, he realizes tasks need to be done when they are already overdue | He does not have a habit of planning tasks in advance, relying instead on noticing things when they become urgent | Juan Sebastián (interviewee) |
+| **2** | Has tried using task management apps but eventually stops using them | He experimented with Microsoft To Do but found it tedious to manually input each task | Manually entering tasks takes time and effort, and he often ignored notifications, making the app ineffective | Juan Sebastián (interviewee) |
+| **3** | Prefers an app that automatically learns and schedules his tasks | Would like an app that, based on an initial survey, learns his routines and reminds him of tasks without needing manual input | Reducing the effort required to organize tasks would make it easier to stay consistent and not abandon the system | Juan Sebastián (interviewee) |
+| **4** | Uses external reminders to remember important tasks | Relies on Google Calendar for critical reminders, but also depends on others (like roommates or family) to remind him when tasks need to be done | He is not fully committed to using a structured task management system, and external factors like service disruptions or pressure from others often push him to act | Juan Sebastián (interviewee) |
