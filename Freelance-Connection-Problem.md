@@ -15,9 +15,6 @@ On the other side, many developers, especially freelancers and juniors, face dif
 * ***[Pregunta]***
   * <ins>Purpose:</ins> [Propósito de la pregunta]
 
-## Interview Summary
-[Audio de max 5 mins con fragmentos relevantes de la entrevista]
-
 ## Full Interview
 
 [AndresInterview.pdf](https://github.com/user-attachments/files/18621396/AndresInterview.pdf)
