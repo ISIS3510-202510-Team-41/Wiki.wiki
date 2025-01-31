@@ -60,7 +60,7 @@
 [Audio de max 5 mins con fragmentos relevantes de la entrevista]
 
 ## Full Interview
-[[Media:TRANSCRIPT.INTERVIEW.START.UP.FOUNDER.pdf|Ver entrevista completa]]
+[Original and translated transcript interview start up founder](https://github.com/user-attachments/files/18620422/TRANSCRIPT.INTERVIEW.START.UP.FOUNDER.pdf)
 
 
 
@@ -68,7 +68,7 @@
 
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
+| 1 | Difficulty in Hiring Tech Talent | Arturo Henao describes the challenge of hiring skilled programmers for his startups, OnTrack and Straico. He mentions that good programmers are scarce and expensive, making recruitment a difficult process. | He actively engages with the tech community, teaches as a professor, and connects with students to recruit talent directly. He avoids outsourcing and freelance hiring due to past negative experiences with low-quality code. | The scarcity of skilled programmers in Latin America, coupled with inflated salaries driven by startups with venture capital, creates a challenging hiring landscape. To ensure code quality and long-term scalability, Arturo prefers building an in-house team rather than outsourcing development. |
+| 2 | Negative Experience with Freelancers |  |  |  |
+| 3 | Hesitation About Using a Freelancer Platform |  |  |  |
+| 4 | Business Model Considerations for a Freelancer Platform |  |  |  |
