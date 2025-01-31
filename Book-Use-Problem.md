@@ -62,6 +62,18 @@ It seems apparent that Sara could use some alternatives regarding her academic l
   * <ins>Purpose:</ins> To identify the respondent’s primary methods of acquiring academic materials. This provides insights into current habits, pain points, and potential gaps in access.
 * ***Have you ever struggled to find a textbook you needed? If so, how did you handle the situation?***
   * <ins>Purpose:</ins> To determine if the lack of textbook availability is a real issue for students. Understanding their coping mechanisms highlights existing challenges and opportunities for a marketplace.
+* ***Have you ever purchased or sold second-hand academic books? If yes, where and how did the process go?***
+  * <ins>Purpose:</ins> To gauge prior experience with second-hand books and the efficiency of existing solutions. This helps determine whether students already engage in this practice or if they need an easier alternative.
+* ***What factors do you consider when deciding whether to buy a second-hand book instead of a new one?***
+  * <ins>Purpose:</ins> To uncover the main decision-making criteria (e.g., price, condition, availability). This helps shape features of the marketplace that would attract users.
+* ***If there were a dedicated marketplace app for second-hand academic books within the campus community, would you use it? Why or why not?***
+  * <ins>Purpose:</ins> To assess potential interest and adoption of the platform. The reasons provided help identify motivations and concerns.
+* ***What features would you find most useful in a second-hand textbook marketplace?***
+  * <ins>Purpose:</ins> To identify what functionalities are most important to users (e.g., filters, price comparisons, messaging). This helps design a user-friendly and effective marketplace.
+* ***What challenges do you think could arise in using a second-hand book marketplace, and how do you think they could be addressed?***
+  * <ins>Purpose:</ins> To anticipate obstacles such as institutional pushback, trust issues, or logistical challenges. Understanding these barriers helps in designing mitigation strategies.
+
+
 
 ## Full Interview
 [Audio completo o transcript]
