@@ -9,8 +9,10 @@ We selected **three** topics that piqued our interest.
 
 ## Interviews Summary
 ### Video
+[VIDEO RESYMEN]
 
 ### Text
+[TEXTO PARA QUIEN NO TENGA AUDIO PERO SÍ TRANSCRIPT]
 
 # Journey Maps
 ## Journey Map 1
