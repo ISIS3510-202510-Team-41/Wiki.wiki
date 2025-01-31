@@ -19,13 +19,14 @@ On the other side, many developers, especially freelancers and juniors, face dif
 [Audio de max 5 mins con fragmentos relevantes de la entrevista]
 
 ## Full Interview
-[Audio completo o transcript]
+
+[AndresInterview.pdf](https://github.com/user-attachments/files/18621396/AndresInterview.pdf)
 
 ## Situations
 
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 |  |  |  |  |
+| 1 | There is a lot of competition for the jobs. | He looks hopeless while waiting for the job opportunity to appear. |  |  |
 | 2 |  |  |  |  |
 | 3 |  |  |  |  |
 | 4 |  |  |  |  |
