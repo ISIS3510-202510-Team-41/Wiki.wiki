@@ -60,7 +60,8 @@
 [Audio de max 5 mins con fragmentos relevantes de la entrevista]
 
 ## Full Interview
-[Original and translated transcript interview start up founder](https://github.com/user-attachments/files/18620422/TRANSCRIPT.INTERVIEW.START.UP.FOUNDER.pdf)
+[Ver entrevista completa](https://github.com/user-attachments/files/18620422/TRANSCRIPT.INTERVIEW.START.UP.FOUNDER.pdf)
+
 
 
 ## Situations
