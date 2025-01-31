@@ -1,5 +1,7 @@
 # Problem Overview
-[Pequeña explicación de **PROBLEMA**]
+Tech startups struggle to find and hire skilled developers, as the demand for talent is high and the supply is limited. Hiring full-time developers can be costly, and outsourcing to freelancers often comes with challenges like inconsistent code quality, lack of commitment, and scalability issues. Many startups, especially those with technical founders, prefer in-house teams to maintain control over development.
+
+On the other side, many developers, especially freelancers and juniors, face difficulties in securing quality job opportunities. They often rely on multiple short-term gigs, competing in crowded marketplaces where trust and credibility are hard to establish.
 
 # Interview 1
 *Author: Juan Esteban López*
