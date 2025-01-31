@@ -9,7 +9,7 @@ We selected **three** topics that piqued our interest.
 
 ## Interviews Summary
 ### Video
-[VIDEO RESYMEN]
+[VIDEO RESUMEN]
 
 ### Text
 [TEXTO PARA QUIEN NO TENGA AUDIO PERO SÍ TRANSCRIPT]
