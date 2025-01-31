@@ -63,9 +63,6 @@ It seems apparent that Sara could use some alternatives regarding her academic l
 * ***[Pregunta]***
   * <ins>Purpose:</ins> [Propósito de la pregunta]
 
-## Interview Summary
-[Audio de max 5 mins con fragmentos relevantes de la entrevista]
-
 ## Full Interview
 [Audio completo o transcript]
 
