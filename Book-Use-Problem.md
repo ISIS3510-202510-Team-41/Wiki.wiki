@@ -60,8 +60,8 @@ It seems apparent that Sara could use some alternatives regarding her academic l
   * <ins>Purpose:</ins> To understand the respondent’s academic background and relevance to the study. This helps contextualize their needs for textbooks based on their level of study and field.
 * ***How do you usually obtain the required textbooks for your courses?***
   * <ins>Purpose:</ins> To identify the respondent’s primary methods of acquiring academic materials. This provides insights into current habits, pain points, and potential gaps in access.
-* ***[Pregunta]***
-  * <ins>Purpose:</ins> [Propósito de la pregunta]
+* ***Have you ever struggled to find a textbook you needed? If so, how did you handle the situation?***
+  * <ins>Purpose:</ins> To determine if the lack of textbook availability is a real issue for students. Understanding their coping mechanisms highlights existing challenges and opportunities for a marketplace.
 
 ## Full Interview
 [Audio completo o transcript]
