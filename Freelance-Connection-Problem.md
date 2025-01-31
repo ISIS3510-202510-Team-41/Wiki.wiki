@@ -26,8 +26,8 @@ On the other side, many developers, especially freelancers and juniors, face dif
 
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 | There is a lot of competition for the jobs. | He looks hopeless while waiting for the job opportunity to appear. |  |  |
-| 2 |  |  |  |  |
+| 1 | There is a lot of competition for the jobs. | He looks hopeless while waiting for the job opportunity to appear. | He is hopeless because he realizes that there is a lot of competition for the jobs because the opportunities don’t appear easily. |  |
+| 2 | The user wants to acquire experience in the field. | He looks anxious while he studies. | He is anxious because he wants to gain experience while he finishes his studies to have a plus against the competition ones he graduates. |  |
 | 3 |  |  |  |  |
 | 4 |  |  |  |  |
 
