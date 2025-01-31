@@ -56,10 +56,10 @@ It seems apparent that Sara could use some alternatives regarding her academic l
 
 ## Interview Structure
 
-* ***[Pregunta]***
-  * <ins>Purpose:</ins> [Propósito de la pregunta]
-* ***[Pregunta]***
-  * <ins>Purpose:</ins> [Propósito de la pregunta]
+* ***Can you tell me about your current level of education (semester) and field of study?***
+  * <ins>Purpose:</ins> To understand the respondent’s academic background and relevance to the study. This helps contextualize their needs for textbooks based on their level of study and field.
+* ***How do you usually obtain the required textbooks for your courses?***
+  * <ins>Purpose:</ins> To identify the respondent’s primary methods of acquiring academic materials. This provides insights into current habits, pain points, and potential gaps in access.
 * ***[Pregunta]***
   * <ins>Purpose:</ins> [Propósito de la pregunta]
 
