@@ -28,8 +28,8 @@ On the other side, many developers, especially freelancers and juniors, face dif
 |-----------|-------|------|------|------|
 | 1 | There is a lot of competition for the jobs. | He looks hopeless while waiting for the job opportunity to appear. | He is hopeless because he realizes that there is a lot of competition for the jobs because the opportunities don’t appear easily. | Student of Systems Engineering and Physics. |
 | 2 | The user wants to acquire experience in the field. | He looks anxious while he studies. | He is anxious because he wants to gain experience while he finishes his studies to have a plus against the competition ones he graduates. | Student of Systems Engineering and Physics. |
-| 3 |  |  |  | Student of Systems Engineering and Physics. |
-| 4 |  |  |  | Student of Systems Engineering and Physics. |
+| 3 | The user doesn’t have previous experience while looking for a job.  | He feels under appreciated by the recruiters. | He feels that way because nowadays the experienced people have an advantage over the non-experienced students. | Student of Systems Engineering and Physics. |
+| 4 | The user is looking for a job by hours, but he doesn’t know where to search. | He feels skeptical about finding the job he is looking for which makes him sad. | He is sad because he needs to make some extra money, build a network and gain experience but he is also studying and he doesn’t find a flexible job. | Student of Systems Engineering and Physics. |
 
 
 # Interview 2
