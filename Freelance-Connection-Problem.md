@@ -67,6 +67,12 @@ On the other side, many developers, especially freelancers and juniors, face dif
 
 
 ## Situations
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
+| 3 |  |  |  |  |
+| 4 |  |  |  |  |
 
 | Situation | What? | How? | Why? |
 |-----------|-------|------|------|
