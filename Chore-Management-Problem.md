@@ -6,15 +6,32 @@
 
 ## Interview Structure
 
-* ***[Pregunta]***
+* ***Before we begin, do you consent to your voice being recorded for this interview? It would be used solely for academic purposes related to the Mobile App Development class.***
+  * <ins>Purpose:</ins> Getting a record of consent from the interviewee since without it would be wrong to record the interview.
+* ***Can you confirm your answers will be truthful to your thoughts and in no way have they been influenced by me or established beforehand?***
+  * <ins>Purpose:</ins> Getting confirmation from the interviewee that they are not getting coaxed into anything.
+* ***Is it clear that you’re under no obligation to answer every question and that you can tell me to continue past any question you don’t feel like answering?***
+  * <ins>Purpose:</ins> Getting confirmation from the interviewee that they are not getting coaxed into anything.
+* ***Can you please tell me your name, age, and occupation?***
+  * <ins>Purpose:</ins> To have an understanding of who the interviewee is and have information to build a profile around their answers
+* ***Do you live by yourself or in company with other people or pets?***
   * <ins>Purpose:</ins> [Propósito de la pregunta]
-* ***[Pregunta]***
+* ***Are you usually in charge of a lot of chores at home? Tell me a little about it.***
   * <ins>Purpose:</ins> [Propósito de la pregunta]
-* ***[Pregunta]***
+* ***Taking into account your duties, what does your routine look like? How would you describe it?***
   * <ins>Purpose:</ins> [Propósito de la pregunta]
-
-## Interview Summary
-[Audio de max 5 mins con fragmentos relevantes de la entrevista]
+* ***How difficult is it for you to keep track of all the things you need to get done? Including house chores and other daily-life musts like keeping track of supplies around the house.***
+  * <ins>Purpose:</ins> [Propósito de la pregunta]
+* ***How often do you change your bedding? Do you remember the last time you did so?***
+  * <ins>Purpose:</ins> [Propósito de la pregunta]
+* ***What techniques or tools do you currently use to keep track of your tasks?***
+  * <ins>Purpose:</ins> [Propósito de la pregunta]
+* ***Would you think it useful to have a tool designed precisely for effortlessly keeping track of such chores and duties? Why?***
+  * <ins>Purpose:</ins> [Propósito de la pregunta]
+* ***What do you imagine such a tool would be like? What things would you expect to be able to do with it?***
+  * <ins>Purpose:</ins> [Propósito de la pregunta]
+* ***Is there anything else you’d like to share about your experience with the handling of duties other than the usual academic/job-related ones? Something you wish for on the matter or that could be relevant when trying to come up with a solution that focuses on helping people organize themselves better by keeping easy track of things?***
+  * <ins>Purpose:</ins> To ensure all relevant topics have been discussed and to gather any additional insights the interviewee may have
 
 ## Full Interview
 [Audio completo o transcript]
