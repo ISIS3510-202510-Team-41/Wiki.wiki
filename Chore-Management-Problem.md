@@ -15,21 +15,19 @@ In modern-day society, each of us must take care of many different tasks—wheth
 * ***Can you please tell me your name, age, and occupation?***
   * <ins>Purpose:</ins> To have an understanding of who the interviewee is and have information to build a profile around their answers
 * ***Do you live by yourself or in company with other people or pets?***
-  * <ins>Purpose:</ins> [Propósito de la pregunta]
+  * <ins>Purpose:</ins> Get more insight into the context the interviewee lives in
 * ***Are you usually in charge of a lot of chores at home? Tell me a little about it.***
-  * <ins>Purpose:</ins> [Propósito de la pregunta]
+  * <ins>Purpose:</ins> Start talking about the topic of chores and getting the base information
 * ***Taking into account your duties, what does your routine look like? How would you describe it?***
-  * <ins>Purpose:</ins> [Propósito de la pregunta]
+  * <ins>Purpose:</ins> Hopefully get the interviewee to analyse on a deeper level what their daily live entails at present
 * ***How difficult is it for you to keep track of all the things you need to get done? Including house chores and other daily-life musts like keeping track of supplies around the house.***
-  * <ins>Purpose:</ins> [Propósito de la pregunta]
-* ***How often do you change your bedding? Do you remember the last time you did so?***
-  * <ins>Purpose:</ins> [Propósito de la pregunta]
+  * <ins>Purpose:</ins> Helps us know how much of a problem that needs solving this issue is
 * ***What techniques or tools do you currently use to keep track of your tasks?***
-  * <ins>Purpose:</ins> [Propósito de la pregunta]
+  * <ins>Purpose:</ins> Knowing what some current alternatives are
 * ***Would you think it useful to have a tool designed precisely for effortlessly keeping track of such chores and duties? Why?***
-  * <ins>Purpose:</ins> [Propósito de la pregunta]
+  * <ins>Purpose:</ins> Directly ask the interviewee whether they would find a solution project useful
 * ***What do you imagine such a tool would be like? What things would you expect to be able to do with it?***
-  * <ins>Purpose:</ins> [Propósito de la pregunta]
+  * <ins>Purpose:</ins> Get the interviewee to express what they are imagining when thinking about a tool to help them and what they wish it would do for them
 * ***Is there anything else you’d like to share about your experience with the handling of duties other than the usual academic/job-related ones? Something you wish for on the matter or that could be relevant when trying to come up with a solution that focuses on helping people organize themselves better by keeping easy track of things?***
   * <ins>Purpose:</ins> To ensure all relevant topics have been discussed and to gather any additional insights the interviewee may have
 
