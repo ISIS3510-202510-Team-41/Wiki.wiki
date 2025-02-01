@@ -16,7 +16,7 @@ We selected **three** topics that piqued our interest.
 
 # Journey Maps
 ## Journey Map 1
-[IMAGEN]
+(Jorney Map Freelance Platform)[https://miro.com/welcomeonboard/SEE4c1VON1VEUGpONjVkUytmd0JvcGFkYkRkeXh2dGxGK1YxcUwyclY3WkpiUk1FTlpOSXBkQnBSWWkrWG9ZdFlOOFcreTV0c0J4U3U2Rm40KysxZDgyRjJOdUlDMlJ5MnIxQVIrMFpKNG9BUDlHRFBlV2RGazdLWWZSWkE3ZHIhZQ==?share_link_id=90794899417]
 
 ## Journey Map 2
 [IMAGEN]
