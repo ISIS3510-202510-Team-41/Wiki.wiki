@@ -28,4 +28,10 @@ We selected **three** topics that piqued our interest.
 [EXPLICACIÓN]
 
 # Solution Prototype (Blueprint)
-[LINK AL VIDEO]
+
+Solution blueprint can be found [here.](https://www.figma.com/design/7BxukK3ndtjbqOofdECzM4/Wireframes-Kit-%5BFree%5D-(Community)?node-id=202-1449&t=GPwt9WSijeVSDlgl-1)
+
+
+https://github.com/user-attachments/assets/f3f78852-00fd-493a-b474-5d424254f8b1
+
+
