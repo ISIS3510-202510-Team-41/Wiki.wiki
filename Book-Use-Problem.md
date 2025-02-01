@@ -66,21 +66,21 @@ Every class has source material it references. There exists a niche within the c
 
 ## Full Interview
 * ***1.	Can you tell me about your current level of education (semester) and field of study?***
-  * <ins>Purpose:</ins> Business administration, 10th semester. 
+  * <ins>Answer:</ins> Business administration, 10th semester. 
 * ***2. How do you usually obtain the required textbooks for your courses? (e.g., buying new, borrowing from the library, second-hand, online versions, printing, etc.)***
-  * <ins>Purpose:</ins> If I can, I usually borrow texts from the library, if that’s not possible I search for the online versions of said texts.
+  * <ins>Answer:</ins> If I can, I usually borrow texts from the library, if that’s not possible I search for the online versions of said texts.
 * ***3.Have you ever struggled to find a textbook you needed? If so, how did you handle the situation?***
-  * <ins>Purpose:</ins> As of now, not really. The university offers an extensive repertoire of academic textbooks.
+  * <ins>Answer:</ins> As of now, not really. The university offers an extensive repertoire of academic textbooks.
 * ***4.Have you ever purchased or sold second-hand academic books? If yes, where and how did the process go?***
-  * <ins>Purpose:</ins> No.
+  * <ins>Answer:</ins> No.
 * ***5.What factors do you consider when deciding whether to buy a second-hand book instead of a new one? (e.g., price, condition, availability, sustainability, etc.)***
-  * <ins>Purpose:</ins> Definitely price and condition of the book. I also think it’s a sustainable practice.
+  * <ins>Answer:</ins> Definitely price and condition of the book. I also think it’s a sustainable practice.
 * ***6.If there were a dedicated marketplace app for second-hand academic books within the campus community, would you use it? Why or why not?***
-  * <ins>Purpose:</ins> Yes, because it encourages sustainable practices.
+  * <ins>Answer:</ins> Yes, because it encourages sustainable practices.
 * ***7.	What features would you find most useful in a second-hand textbook marketplace? (e.g., search filters, price comparison, direct messaging, seller ratings, etc.)***
-  * <ins>Purpose:</ins> search filters, and direct messaging with the owner.
+  * <ins>Answer:</ins> search filters, and direct messaging with the owner.
 * ***8.	What challenges do you think could arise in using a second-hand book marketplace, and how do you think they could be addressed?***
-  * <ins>Purpose:</ins> maybe the university could feel like their alliances with some libraries or academic institutions are being ignored and not taken advantage of.
+  * <ins>Answer:</ins> maybe the university could feel like their alliances with some libraries or academic institutions are being ignored and not taken advantage of.
 
 
 
