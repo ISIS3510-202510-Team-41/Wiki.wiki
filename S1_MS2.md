@@ -8,11 +8,7 @@ We selected **three** topics that piqued our interest.
 *Details and interviews can be found by clicking on each problem*
 
 ## Interviews Summary
-### Video
-[VIDEO RESUMEN]
-
-### Text
-[TEXTO PARA QUIEN NO TENGA AUDIO PERO SÍ TRANSCRIPT]
+https://github.com/user-attachments/assets/881ca34d-11fd-4c6d-a054-1e7e0dc99fa9
 
 # Journey Maps
 ## Journey Map 1
