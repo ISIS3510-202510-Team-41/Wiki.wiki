@@ -40,10 +40,10 @@ In modern-day society, each of us must take care of many different tasks—wheth
 
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 | He forgets to eat sometimes | He knows eating is important and feels like he needs help to get rid of his issue | He doesn't feel hunger as much others and being busy makes him forget | A young man that's both student and employee |
-| 2 |  |  |  | A young man that's both student and employee |
-| 3 |  |  |  | A young man that's both student and employee |
-| 4 |  |  |  | A young man that's both student and employee |
+| 1 | He forgets to eat sometimes | He knows eating is important and feels like he needs help to get rid of his issue | He doesn't feel hunger as much as others and being busy makes it easier to skip a mealtime without realizing it | A young man who's both a student and an employee |
+| 2 | He repeats things to be done over and over in his head | He stresses over forgetting something | It's hard for him to keep track of all the things he has to do and relies on mental/verbal repetition | A young man who's both a student and an employee |
+| 3 |  |  |  | A young man who's both a student and an employee |
+| 4 |  |  |  | A young man who's both a student and an employee |
 
 
 # Interview 2
