@@ -30,22 +30,22 @@ It seems apparent that Sara could use some alternatives regarding her academic l
 ## Full Interview
 
 * ***Hello, this will be a short interview regarding your experience with university's text books and source material. This data will be used strictly for academic purposes. Would you be okay with this interview being recorded?***
-  * <ins>Answer:</ins> Hello, no, you can take notes but please do not record me I don't feel confortable with being recorded.
+  * <ins>Answer:</ins> Hello, no, you can take notes but please do not record me I don't feel comfortable with being recorded.
 * ***That's okay. Can you tell me a little bit about yourself? What is your major, what do you focus on your career?***
   * <ins>Answer:</ins> My name is Maria. I am in 6th semester of design and I also study Italian. I mainly work in creation and industrial design.
 * ***Perfect. How often do you check a course's source material, such as textbooks, articles or presentations?***
   * <ins>Answer:</ins> At the beginning of the semester I check for the sources, specially for Italian courses since they use a lot of textbooks and work books. Design is not that heavy with books but more often than not, there are a couple book chapters to read.
-* ***When you need the reference material, whether it's a book or an article, is it easily accesible? Where do you search first?***
+* ***When you need the reference material, whether it's a book or an article, is it easily accessible? Where do you search first?***
   * <ins>Answer:</ins> First thing I do is to search online and try to find a PDF file I can print. With Italian it is very hard since the text books are very private and coveted. Design texts tend to be easier to find.
 * ***Do you feel comfortable with how you consume these media?***
-  * <ins>Purpose:</ins> I like printing my copies because I often highlight or take notes on them, but I end up spending a lot of paper. I try to recycle as much as I can, but still, it is a lot of paper and ink. I concentrate better that way, reading off a screen is not my thing.
+  * <ins>Answer:</ins> I like printing my copies because I often highlight or take notes on them, but I end up spending a lot of paper. I try to recycle as much as I can, but still, it is a lot of paper and ink. I concentrate better that way, reading off a screen is not my thing.
 
 
 ## Situations
 
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 |  |  |  |  |
+| 1 | The student prints the source material. | Student worries about wasting too much paper |  |  |
 | 2 |  |  |  |  |
 | 3 |  |  |  |  |
 | 4 |  |  |  |  |
