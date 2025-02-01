@@ -45,11 +45,11 @@ It seems apparent that Sara could use some alternatives regarding her academic l
 
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-
+| 1 |The student struggles to find required textbooks.  |They look frustrated while searching for books in the library and online.  |They are frustrated because the library has limited copies, and new books are expensive.  |University student.  |
+| 2 |The student is interested in buying second-hand books.  |They compare prices and conditions on different platforms.  |They want to save money while still getting access to necessary materials.  |University student.  |
+| 3 |The student is unsure about selling their used books.  |They hesitate before listing books, unsure about pricing and demand.  |They are worried about setting a fair price and whether someone will actually buy them.  |University student.  |
+| 4 |	The student is concerned about trust in second-hand transactions.  |They carefully check seller ratings and ask many questions.  |They are cautious to avoid scams and ensure the book is in good condition.  |University student.  |
+| 5|	The student is hesitant to meet the seller in person.  |They feel uneasy about arranging a meeting.  |They are worried about safety, time, and logistics.  |University student.  |
 
 # Interview 2
 *Author: Alejandro Segura*
