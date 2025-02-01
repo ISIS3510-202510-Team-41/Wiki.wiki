@@ -21,7 +21,7 @@ https://github.com/user-attachments/assets/881ca34d-11fd-4c6d-a054-1e7e0dc99fa9
 ![Journey Map Book Marketplace](https://github.com/user-attachments/assets/32ec4ed8-fbf3-4159-94ab-8e73ddb8997e)
 
 # Brainstorming Process
-[EXPLICACIÓN]
+![image](https://github.com/user-attachments/assets/4be058b6-b10b-4c68-839b-89c48cd3e440)
 
 # Solution Prototype (Blueprint)
 
