@@ -25,6 +25,12 @@ https://github.com/user-attachments/assets/881ca34d-11fd-4c6d-a054-1e7e0dc99fa9
 
 # Solution Prototype (Blueprint)
 
+In the brainstorming session the group had a meeting in which for 3 minutes any member of the group could give an idea to implement in the solution. These for the 3 problems we have selected. During the session we summarize the ideas in Post in Miro and then we classify them. The color convention is as follows:
+* Blue: Rational and simple to implement ideas.
+* Green: Delightful/disruptive ideas.
+* Orange: Long shot ideas.
+* Pink: Darling ideas.
+
 Solution blueprint can be found [here.](https://www.figma.com/design/7BxukK3ndtjbqOofdECzM4/Wireframes-Kit-%5BFree%5D-(Community)?node-id=202-1449&t=GPwt9WSijeVSDlgl-1)
 
 
