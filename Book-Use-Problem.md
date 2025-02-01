@@ -17,16 +17,6 @@ Every class has source material it references. There exists a niche within the c
 * ***Do you feel comfortable with how you consume these media?***
   * <ins>Purpose:</ins> With this question we check if students find it difficult or uncomfortable to access academic content with their preferred medium.
 
-## Interview Summary
- * Interviewee did not consent to being recorded. Only the transcript will be present.
- * Maria is a design student currently on her 6th semester at Uniandes with a passion for physical creations, and industrial design.
- * Maria checks a courses source material in advance and prints it. Allowing her to take notes, highlight and scratch on the read itself.
- * She often struggles to find texts that are readily available for printing, she recurs to searching online PDFs or searching the library to eventually scan it and print her copies of the subjects to be covered.
- * She thinks it is somewhat unsustainable to print that much paper for an almost one time use solution. She counters with the fact that she attempt to recycle that paper as much as possible.
- * At times, she wish she had the full texts as at times, those references are useful and interesting for further use, but finds it too expensive to buy every text for every class.
-
-It seems apparent that Sara could use some alternatives regarding her academic literature needs catered towards physical media.
-
 ## Full Interview
 
 * ***Hello, this will be a short interview regarding your experience with university's text books and source material. This data will be used strictly for academic purposes. Would you be okay with this interview being recorded?***
