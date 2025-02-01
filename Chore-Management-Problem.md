@@ -34,7 +34,7 @@ In modern-day society, each of us must take care of many different tasks—wheth
   * <ins>Purpose:</ins> To ensure all relevant topics have been discussed and to gather any additional insights the interviewee may have
 
 ## Full Interview
-[Audio completo o transcript]
+[OneDrive file](https://uniandes-my.sharepoint.com/:v:/g/personal/l_ariasf_uniandes_edu_co/EUhtmP_IbftIm-txS9dXckoBZG1AvaPQCkOLGviDeemM_g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bZn3tm)
 
 ## Situations
 
