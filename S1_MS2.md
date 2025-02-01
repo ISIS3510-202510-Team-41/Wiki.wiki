@@ -16,7 +16,7 @@ We selected **three** topics that piqued our interest.
 
 # Journey Maps
 ## Journey Map 1
-![JM Start Up Founder](https://github.com/user-attachments/assets/f98c3b2f-6fca-4d89-ba01-504150e1ebfc)
+![JM Start Up Founder](https://github.com/user-attachments/assets/d591d00d-e31e-4f41-9e86-0cdbdf64079d)
 ![JM University Student](https://github.com/user-attachments/assets/93f33ada-dea4-4186-915a-0bfaf02aecc7)
 
 [Jorney Map Freelance Platform](https://miro.com/welcomeonboard/SEE4c1VON1VEUGpONjVkUytmd0JvcGFkYkRkeXh2dGxGK1YxcUwyclY3WkpiUk1FTlpOSXBkQnBSWWkrWG9ZdFlOOFcreTV0c0J4U3U2Rm40KysxZDgyRjJOdUlDMlJ5MnIxQVIrMFpKNG9BUDlHRFBlV2RGazdLWWZSWkE3ZHIhZQ==?share_link_id=90794899417)
