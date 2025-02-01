@@ -8,9 +8,12 @@ On the other side, many developers, especially freelancers and juniors, face dif
 
 ## Interview Structure
 
-* ***[Pregunta]***
+* ***Can you tell me about your current level of education (semester) and field of study?***
+* ***2.	Have you taken any courses or pursued self-study programs related to software development or programming? If so, can you share more about them?***
   * <ins>Purpose:</ins> [Propósito de la pregunta]
-* ***[Pregunta]***
+* ***Have you ever looked for freelance or project-based work opportunities while studying (excluding internships)? What was that experience like?***
+* ***If you have looked for these types of jobs, what were your main reasons for doing so? (e.g., gaining experience, financial need, flexibility, networking, etc.)***
+* ***What challenges have you faced (or would you anticipate facing) when looking for such opportunities?***
   * <ins>Purpose:</ins> [Propósito de la pregunta]
 * ***[Pregunta]***
   * <ins>Purpose:</ins> [Propósito de la pregunta]
