@@ -66,12 +66,6 @@
 * ***If an application could learn your habits from an initial survey and then automatically remind you of recurring tasks, would you be interested in trying it?***
   * <ins>Purpose:</ins> To measure the user’s willingness to use an app with machine learning and assess its potential adoption.
 
-
-
-
-## Interview Summary
-[Audio de max 5 mins con fragmentos relevantes de la entrevista]
-
 ## Full Interview
 [Original and translated transcript interview](https://github.com/user-attachments/files/18621943/Entrevista.pdf)
 
