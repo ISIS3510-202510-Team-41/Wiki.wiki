@@ -10,15 +10,15 @@ On the other side, many developers, especially freelancers and juniors, face dif
 ### User Profile
 * ***Can you tell me about your current level of education (semester) and field of study?***
 * ***Have you taken any courses or pursued self-study programs related to software development or programming? If so, can you share more about them?***
-  * <ins>Purpose:</ins> [Propósito de la pregunta]
+  * <ins>Purpose:</ins> Get to know the user and his/her background.
 ### Previous experiences
 * ***Have you ever looked for freelance or project-based work opportunities while studying (excluding internships)? What was that experience like?***
 * ***If you have looked for these types of jobs, what were your main reasons for doing so? (e.g., gaining experience, financial need, flexibility, networking, etc.)***
 * ***What challenges have you faced (or would you anticipate facing) when looking for such opportunities?***
-  * <ins>Purpose:</ins> [Propósito de la pregunta]
+  * <ins>Purpose:</ins> Figure out if the user has previous experience with other platforms.
 ### Willingness to use the plataform
 * ***How interested would you be in using a platform that connects students to freelance or project-based work opportunities tailored to their skills and availability? Why or why not?***
-  * <ins>Purpose:</ins> [Propósito de la pregunta]
+  * <ins>Purpose:</ins> Find out if the user has interest in using the platform to find a job.
 
 ## Full Interview
 
@@ -60,9 +60,6 @@ On the other side, many developers, especially freelancers and juniors, face dif
 * ***Would you be willing to pay for access to a reliable freelance talent network? What payment model would you prefer? (Subscription, commission per hire, pay-per-project)***
 * ***Compared to other hiring options (agencies, job boards, personal networks), how do you perceive the value of a platform specialized in startups?***
   * <ins>Purpose:</ins> Validate the economic feasibility of the solution and potential business models.
-
-## Interview Summary
-[Audio de max 5 mins con fragmentos relevantes de la entrevista]
 
 ## Full Interview
 [Original and translated transcript interview start up founder](https://github.com/user-attachments/files/18620422/TRANSCRIPT.INTERVIEW.START.UP.FOUNDER.pdf)
