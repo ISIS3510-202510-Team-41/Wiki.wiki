@@ -7,15 +7,17 @@ On the other side, many developers, especially freelancers and juniors, face dif
 *Author: Juan Esteban López*
 
 ## Interview Structure
-
+### User Profile
 * ***Can you tell me about your current level of education (semester) and field of study?***
-* ***2.	Have you taken any courses or pursued self-study programs related to software development or programming? If so, can you share more about them?***
+* ***Have you taken any courses or pursued self-study programs related to software development or programming? If so, can you share more about them?***
   * <ins>Purpose:</ins> [Propósito de la pregunta]
+### Previous experiences
 * ***Have you ever looked for freelance or project-based work opportunities while studying (excluding internships)? What was that experience like?***
 * ***If you have looked for these types of jobs, what were your main reasons for doing so? (e.g., gaining experience, financial need, flexibility, networking, etc.)***
 * ***What challenges have you faced (or would you anticipate facing) when looking for such opportunities?***
   * <ins>Purpose:</ins> [Propósito de la pregunta]
-* ***[Pregunta]***
+### Willingness to use the plataform
+* ***How interested would you be in using a platform that connects students to freelance or project-based work opportunities tailored to their skills and availability? Why or why not?***
   * <ins>Purpose:</ins> [Propósito de la pregunta]
 
 ## Full Interview
