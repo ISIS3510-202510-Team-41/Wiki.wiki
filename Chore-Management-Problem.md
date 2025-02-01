@@ -43,7 +43,7 @@ In modern-day society, each of us must take care of many different tasks—wheth
 | 1 | He forgets to eat sometimes | He knows eating is important and feels like he needs help to get rid of his issue | He doesn't feel hunger as much as others and being busy makes it easier to skip a mealtime without realizing it | A young man who's both a student and an employee |
 | 2 | He repeats things to be done over and over in his head | He stresses over forgetting something | It's hard for him to keep track of all the things he has to do and relies on mental/verbal repetition | A young man who's both a student and an employee |
 | 3 | He uses online calendars to try and keep track of things | He longs for a more efficient tool | There's no better tool, and although a calendar by itself doesn't cover his needs, it's his best shot | A young man who's both a student and an employee |
-| 4 |  |  |  | A young man who's both a student and an employee |
+| 4 | He runs out of essential supplies without realizing it | It's annoying for him when he does notice he needs to go shopping | He doesn’t have a system to track consumption or restocking needs | A young man who's both a student and an employee |
 
 
 # Interview 2
