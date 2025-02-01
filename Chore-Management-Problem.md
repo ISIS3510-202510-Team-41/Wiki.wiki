@@ -1,5 +1,5 @@
 # Problem Overview
-[Pequeña explicación de **PROBLEMA**]
+In modern-day society, each of us must take care of many different tasks—whether daily, weekly, monthly, etc. Apart from jobs or schoolwork, we also need to take care of other chores at home or other personal activities, and sometimes keeping track of everything can become a hustle. Especially when most alternatives require too much setup on our part, the lack of a precise, easy, and comfortable solution is noticeable.
 
 # Interview 1
 *Author: Laura Arias*
@@ -7,7 +7,7 @@
 ## Interview Structure
 
 * ***Before we begin, do you consent to your voice being recorded for this interview? It would be used solely for academic purposes related to the Mobile App Development class.***
-  * <ins>Purpose:</ins> Getting a record of consent from the interviewee since without it would be wrong to record the interview.
+  * <ins>Purpose:</ins> Getting a record of consent from the interviewee since without it it would be wrong to record the interview.
 * ***Can you confirm your answers will be truthful to your thoughts and in no way have they been influenced by me or established beforehand?***
   * <ins>Purpose:</ins> Getting confirmation from the interviewee that they are not getting coaxed into anything.
 * ***Is it clear that you’re under no obligation to answer every question and that you can tell me to continue past any question you don’t feel like answering?***
