@@ -38,17 +38,17 @@ It seems apparent that Sara could use some alternatives regarding her academic l
 * ***When you need the reference material, whether it's a book or an article, is it easily accessible? Where do you search first?***
   * <ins>Answer:</ins> First thing I do is to search online and try to find a PDF file I can print. With Italian it is very hard since the text books are very private and coveted. Design texts tend to be easier to find.
 * ***Do you feel comfortable with how you consume these media?***
-  * <ins>Answer:</ins> I like printing my copies because I often highlight or take notes on them, but I end up spending a lot of paper. I try to recycle as much as I can, but still, it is a lot of paper and ink. I concentrate better that way, reading off a screen is not my thing.
+  * <ins>Answer:</ins> I like printing my copies because I often highlight or take notes on them, but I end up spending a lot of paper which is bad since I worry about the environment. I try to recycle as much as I can, but still, it is a lot of paper and ink. I concentrate better that way, reading off a screen is not my thing, I get too easily distracted with a computer or my phone while reading.
 
 
 ## Situations
 
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 | The student prints the source material. | Student worries about wasting too much paper |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
+| 1 | The student prints the source material. | Student worries about wasting too much paper. | Student has a very big environmental concerns. | Design Student |
+| 2 | The student struggles to find required textbooks. | They look frustrated while searching for books in the library and online. | They are frustrated because the library has limited copies, and new books are expensive. | Design student.  |
+| 3 | Student struggles with digital media. | They can't concentrate with a screen. | Student gets distracted with other activities while on a phone or tablet. | Design Student |
+| 4 | The student often needs to reference source material but finds it expensive to own books. | New books tend to be expensive and scarce. | Students finds useful the source material provided in previous classes. | Design Student |
 
 # Interview 2
 *Author: Alejandro Segura*
