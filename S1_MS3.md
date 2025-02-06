@@ -6,10 +6,12 @@
 
 ## Empathy Map 1
 ***Author:** Jeronimo Vargas Rendon*
-
+![Empathy Map Start Up Founder](https://github.com/user-attachments/assets/ccf3edd9-7425-4a0e-a76f-c4497a5e1932)
 ***Prospective user:** Startup Founder & CTO*
 
-[Empathy Map Start Up Founder](https://app.mural.co/t/moviles5438/m/moviles5438/1738681584175/e9dc0adb086ef6350e1c21679e8201a676fca345?sender=uf47da7d5e4415c7994432648)
+[Empathy Map Start Up Founder](https://github.com/user-attachments/files/18691837/Empathy.map.Start.Up.founder_2025-02-06_14-55-40.pdf)
+
+
 
 ## Empathy Map 2
 ***Author:** Juan Esteban López Ulloa*
