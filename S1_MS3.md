@@ -18,6 +18,8 @@
 
 ***Prospective user:** Andres (Freelance prospect)*
 
+![Empathy Map Freelance](https://github.com/user-attachments/assets/d64bbd7d-2798-45e9-b953-b4f5990ab83f)
+
 [Empathy Map Freelance.pdf](https://github.com/user-attachments/files/18691591/Empathy.Map.Freelance.pdf)
 
 ## Empathy Map 3
