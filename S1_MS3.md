@@ -14,7 +14,7 @@
 ## Empathy Map 2
 ***Author:** Juan Esteban López Ulloa*
 
-***Prospective user:** Andres (Freelance prospect) *
+***Prospective user:** Andres (Freelance prospect)*
 
 [Empathy Map Freelance.pdf](https://github.com/user-attachments/files/18691591/Empathy.Map.Freelance.pdf)
 
