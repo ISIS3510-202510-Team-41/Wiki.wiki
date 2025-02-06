@@ -6,8 +6,10 @@
 
 ## Empathy Map 1
 ***Author:** Jeronimo Vargas Rendon*
-![Empathy Map Start Up Founder](https://github.com/user-attachments/assets/ccf3edd9-7425-4a0e-a76f-c4497a5e1932)
+
 ***Prospective user:** Startup Founder & CTO*
+
+![Empathy Map Start Up Founder](https://github.com/user-attachments/assets/ccf3edd9-7425-4a0e-a76f-c4497a5e1932)
 
 [Empathy Map Start Up Founder](https://github.com/user-attachments/files/18691837/Empathy.map.Start.Up.founder_2025-02-06_14-55-40.pdf)
 
