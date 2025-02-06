@@ -14,8 +14,8 @@
 ## Empathy Map 2
 ***Author:** Juan Esteban López Ulloa*
 ***Prospective user:** Andres (Freelance prospect) *
-[Empathy Map Freelance.pdf](https://github.com/user-attachments/files/18691591/Empathy.Map.Freelance.pdf)
 
+[Empathy Map Freelance.pdf](https://github.com/user-attachments/files/18691591/Empathy.Map.Freelance.pdf)
 
 ## Empathy Map 3
 ***Author:** [NOMBRE]*
@@ -36,7 +36,9 @@
 # Personas
 
 ## Persona 1
-*Authors: [NOMBRES]*
+*Authors: Jeronimo Vargas Rendon - Juan Esteban López Ulloa*
+
+![Persona](https://github.com/user-attachments/assets/a1afef3f-5e59-4b5b-b239-eb283dceed33)
 
 ## Persona 2
 *Authors: [NOMBRES]*
