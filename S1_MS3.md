@@ -12,8 +12,10 @@
 [Empathy Map Start Up Founder](https://app.mural.co/t/moviles5438/m/moviles5438/1738681584175/e9dc0adb086ef6350e1c21679e8201a676fca345?sender=uf47da7d5e4415c7994432648)
 
 ## Empathy Map 2
-***Author:** [NOMBRE]*
-***Prospective user:** [NOMBRE]*
+***Author:** Juan Esteban López Ulloa*
+***Prospective user:** Andres (Freelance prospect) *
+[Empathy Map Freelance.pdf](https://github.com/user-attachments/files/18691591/Empathy.Map.Freelance.pdf)
+
 
 ## Empathy Map 3
 ***Author:** [NOMBRE]*
