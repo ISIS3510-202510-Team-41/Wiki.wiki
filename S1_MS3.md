@@ -31,7 +31,7 @@ In the Micro Sprint 2 brainstorming session, we decided to discard the Task Orga
 ## Empathy Map 3
 ***Author:** Alejandro Segura Torres*
 ***Prospective user:** Juan Pablo*
-![Empathy Map Book Marketplace - Seller]()
+[Empathy Map Book Marketplace - Seller]()
 
 [Empathy Map Book Marketplace - Seller.pdf]()
 
