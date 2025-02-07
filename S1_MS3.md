@@ -33,7 +33,7 @@ In the Micro Sprint 2 brainstorming session, we decided to discard the Task Orga
 ***Prospective user:** Juan Pablo*
 ![Empathy Map Book Marketplace - Seller]()
 
-[Empathy Map Book Marketplace - Seller.pdf](https://github.com/user-attachments/files/18691591/Empathy.Map.Freelance.pdf)
+[Empathy Map Book Marketplace - Seller.pdf]()
 
 ## Empathy Map 4
 ***Author:** [NOMBRE]*
