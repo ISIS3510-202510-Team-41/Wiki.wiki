@@ -29,11 +29,11 @@ In the Micro Sprint 2 brainstorming session, we decided to discard the Task Orga
 [Empathy Map Freelance.pdf](https://github.com/user-attachments/files/18691591/Empathy.Map.Freelance.pdf)
 
 ## Empathy Map 3
-***Author:** [NOMBRE]*
-***Prospective user:** [NOMBRE]*
-![Empathy Map Book Marketplace - Seller](![](file:///C:/Users/asegu/Downloads/Empathy%20map%20Template_2025-02-07_00-56-07.pdf))
+***Author:** Alejandro Segura Torres*
+***Prospective user:** Juan Pablo*
+![Empathy Map Book Marketplace - Seller]()
 
-[Empathy Map Freelance.pdf](https://github.com/user-attachments/files/18691591/Empathy.Map.Freelance.pdf)
+[Empathy Map Book Marketplace - Seller.pdf](https://github.com/user-attachments/files/18691591/Empathy.Map.Freelance.pdf)
 
 ## Empathy Map 4
 ***Author:** [NOMBRE]*
