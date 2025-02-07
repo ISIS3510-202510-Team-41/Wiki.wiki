@@ -15,9 +15,6 @@ In the Micro Sprint 2 brainstorming session, we decided to discard the Task Orga
 
 ![Empathy Map Start Up Founder](https://github.com/user-attachments/assets/ccf3edd9-7425-4a0e-a76f-c4497a5e1932)
 
-[Empathy Map Start Up Founder](https://github.com/user-attachments/files/18691837/Empathy.map.Start.Up.founder_2025-02-06_14-55-40.pdf)
-
-
 
 ## Empathy Map 2
 ***Author:** Juan Esteban López Ulloa*
@@ -26,18 +23,13 @@ In the Micro Sprint 2 brainstorming session, we decided to discard the Task Orga
 
 ![Empathy Map Freelance](https://github.com/user-attachments/assets/d64bbd7d-2798-45e9-b953-b4f5990ab83f)
 
-[Empathy Map Freelance.pdf](https://github.com/user-attachments/files/18691591/Empathy.Map.Freelance.pdf)
 
 ## Empathy Map 3
 ***Author:** Alejandro Segura Torres*
 
 ***Prospective user:** Juan Pablo*
 
-
 ![empathy_map](https://github.com/user-attachments/assets/bf4d90b2-c9c6-41f2-bfe6-6a2b9c2a4b52)
-
-[Empathy map Book Mktplace.pdf](https://github.com/user-attachments/files/18707072/Empathy.map.Book.Mktplace.pdf)
-
 
 
 ## Empathy Map 4
