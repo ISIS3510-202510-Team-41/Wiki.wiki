@@ -32,6 +32,9 @@ In the Micro Sprint 2 brainstorming session, we decided to discard the Task Orga
 ***Author:** Alejandro Segura Torres*
 ***Prospective user:** Juan Pablo*
 
+
+![empathy_map](https://github.com/user-attachments/assets/bf4d90b2-c9c6-41f2-bfe6-6a2b9c2a4b52)
+
 [Empathy map Book Mktplace.pdf](https://github.com/user-attachments/files/18707072/Empathy.map.Book.Mktplace.pdf)
 
 
