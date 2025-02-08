@@ -29,6 +29,9 @@ In the Micro Sprint 2 brainstorming session, we decided to discard the Task Orga
 ## Empathy Map 4
 ***Author:** Nicolás Londoño*
 
+![image](https://github.com/user-attachments/assets/98be3199-cc9f-4144-a8d3-96f5ff3757a2)
+
+
 
 ## Empathy Map 5
 ***Author:** Laura Arias*
