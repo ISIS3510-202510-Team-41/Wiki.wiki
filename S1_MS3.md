@@ -2,7 +2,7 @@
 
 ![Brainstorming process](https://github.com/user-attachments/assets/c1e2a372-84ad-475d-a650-992673017b07)
 
-During the brainstorming process, we considered which idea might show the most potential based on our previous ideas and worked forward from that. Then, we came up with more elements that could be applied within a solution and categorised them into the 4 major categories as seen above (below the SWOT analysis). We focused on those ideas that could become part of, not only a solution, but a good one at that and proceeded to pick one idea.
+Continuing with our brainstorming process, every member contributed new points to the previous brainstorming session and expanded or list of considerations. During the brainstorming process, we considered which idea might show the most potential based on our previous ideas and worked forward from that. Then, we came up with more elements that could be applied within a solution and categorised them into the 4 major categories as seen above (below the SWOT analysis). We focused on those ideas that could become part of, not only a solution but a good one at that and proceeded to pick one idea.
 
 # Decision Process
 
