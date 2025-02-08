@@ -11,15 +11,11 @@ In the Micro Sprint 2 brainstorming session, we decided to discard the Task Orga
 ## Empathy Map 1
 ***Author:** Jeronimo Vargas Rendon*
 
-***Prospective user:** Startup Founder & CTO*
-
 ![Empathy Map Start Up Founder](https://github.com/user-attachments/assets/ccf3edd9-7425-4a0e-a76f-c4497a5e1932)
 
 
 ## Empathy Map 2
 ***Author:** Juan Esteban López Ulloa*
-
-***Prospective user:** Andrés*
 
 ![Empathy Map Freelance](https://github.com/user-attachments/assets/d64bbd7d-2798-45e9-b953-b4f5990ab83f)
 
@@ -27,22 +23,20 @@ In the Micro Sprint 2 brainstorming session, we decided to discard the Task Orga
 ## Empathy Map 3
 ***Author:** Alejandro Segura Torres*
 
-***Prospective user:** Juan Pablo*
-
 ![empathy_map](https://github.com/user-attachments/assets/bf4d90b2-c9c6-41f2-bfe6-6a2b9c2a4b52)
 
 
 ## Empathy Map 4
-***Author:** [NOMBRE]*
-***Prospective user:** [NOMBRE]*
+***Author:** Nicolás Londoño*
+
 
 ## Empathy Map 5
-***Author:** [NOMBRE]*
-***Prospective user:** [NOMBRE]*
+***Author:** Laura Arias*
+
 
 ## Empathy Map 6
 ***Author:** [NOMBRE]*
-***Prospective user:** [NOMBRE]*
+
 
 # Personas
 
