@@ -1,5 +1,9 @@
 # Brainstorming Process
 
+![Brainstorming process](https://github.com/user-attachments/assets/c1e2a372-84ad-475d-a650-992673017b07)
+
+During the brainstorming process, we considered which idea might show the most potential based on our previous ideas and worked forward from that. Then, we came up with more elements that could be applied within a solution and categorised them into the 4 major categories as seen above (below the SWOT analysis). We focused on those ideas that could become part of, not only a solution, but a good one at that and proceeded to pick one idea.
+
 # Decision Process
 
 The decision to pursue the Used Books Marketplace over the Freelance Work Platform was based on its stronger potential within the university context. The marketplace presented more strengths, including easier monetization and the ability to generate economic value for all parties involved. Additionally, it had fewer weaknesses and threats, which can be effectively mitigated, and numerous opportunities to expand the business beyond textbook exchanges.
