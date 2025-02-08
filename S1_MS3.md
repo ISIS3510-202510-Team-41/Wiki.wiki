@@ -52,7 +52,10 @@ In the Micro Sprint 2 brainstorming session, we decided to discard the Task Orga
 ![Persona](https://github.com/user-attachments/assets/a1afef3f-5e59-4b5b-b239-eb283dceed33)
 
 ## Persona 2
-*Authors: [NOMBRES]*
+*Authors: Laura Arias - Nicolás Londoño*
+
+![Persona Compra](https://github.com/user-attachments/assets/6a16e267-0c47-4874-abd4-3dd79b7a4709)
+
 
 ## Persona 3
 *Authors: [NOMBRES]*
