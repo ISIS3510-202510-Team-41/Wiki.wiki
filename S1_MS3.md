@@ -63,5 +63,7 @@ In the Micro Sprint 2 brainstorming session, we decided to discard the Task Orga
 For the solution we are opting to create a user-centred marketplace where everyone at campus can buy, sell and trade books.
 For this, we will build an app capable of posting books, handling transactions and managing user libraries.
 We will also include data processing to handle book recommendations and user reviews.
+Users will be able to upload detailed information about each book, including its condition, edition, and any helpful annotations or supplementary materials included.
+The platform will incorporate secure payment processing and a rating system for buyers and sellers to build trust within the community.
 The app will also count with analytics.
 Usage data can be useful for the university's library as it can provide insight in which topics and authors are most requested and traded.
