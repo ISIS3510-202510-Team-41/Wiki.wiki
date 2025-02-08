@@ -40,7 +40,9 @@ In the Micro Sprint 2 brainstorming session, we decided to discard the Task Orga
 
 
 ## Empathy Map 6
-***Author:** [NOMBRE]*
+***Author:** Juan Andrés Eslava*
+
+![Empathy Map - 6](https://github.com/user-attachments/assets/10569575-8838-4883-962c-7cce13f9494f)
 
 
 # Personas
@@ -62,7 +64,7 @@ In the Micro Sprint 2 brainstorming session, we decided to discard the Task Orga
 
 
 # Solution Description
-For the solution we are opting to create a user-centred marketplace where everyone at campus can buy, sell and trade books.
+For the solution, we are opting to create a user-centred marketplace where everyone at campus can buy, sell and trade books.
 For this, we will build an app capable of posting books, handling transactions and managing user libraries.
 We will also include data processing to handle book recommendations and user reviews.
 Users will be able to upload detailed information about each book, including its condition, edition, and any helpful annotations or supplementary materials included.
