@@ -57,4 +57,8 @@ In the Micro Sprint 2 brainstorming session, we decided to discard the Task Orga
 
 
 # Solution Description
-[DESCRIPCIÓN DE LA SOLUCIÓN]
+For the solution we are opting to create a user-centred marketplace where everyone at campus can buy, sell and trade books.
+For this, we will build an app capable of posting books, handling transactions and managing user libraries.
+We will also include data processing to handle book recommendations and user reviews.
+The app will also count with analytics.
+Usage data can be useful for the university's library as it can provide insight in which topics and authors are most requested and traded.
