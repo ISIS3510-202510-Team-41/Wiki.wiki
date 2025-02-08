@@ -58,7 +58,9 @@ In the Micro Sprint 2 brainstorming session, we decided to discard the Task Orga
 
 
 ## Persona 3
-*Authors: [NOMBRES]*
+*Authors: Juan Eslava - Alejandro Segura*
+![PERSONA SELLLER drawio](https://github.com/user-attachments/assets/cdf2fcc2-06bc-47c1-ac78-7f75179c5bdb)
+
 
 # Solution Description
 [DESCRIPCIÓN DE LA SOLUCIÓN]
