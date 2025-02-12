@@ -47,7 +47,7 @@
 
 **Alternatives:** "I usually try to buy books from external bookstores, but they can be expensive and have limited selections. Sometimes, I borrow from public libraries, but availability is unpredictable, and loan periods may not be enough. When these options don’t work, I rely on PDFs or printed excerpts, which often lack the complete experience of a physical book."
 
-**Solution:** A student-run book exchange or rental system within the university, allowing students to share, lend, or sell books for entertainment. The platform would provide an organized catalogue and real time availability tracking
+**Solution:** A student-run book exchange or rental system within the university, allowing students to share, lend, or sell books for entertainment. The platform would provide an organized catalogue and real time availability tracking.
 
 ## PAS 5
 *Author: [NOMBRE]*
