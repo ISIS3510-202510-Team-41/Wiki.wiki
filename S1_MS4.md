@@ -16,9 +16,9 @@
 ## PAS 1
 *Author: Juan Esteban Lopez Ulloa*
 
-**Problem:** I need to buy new academic books for different courses in a single semester, but they are too expensive.
+**Problem:** "I need to buy new academic books for different courses in a single semester, but they are too expensive."
 
-**Alternatives:** I often seek out secondhand libraries where I might find used copies at lower prices. Also, I chose to borrow books from friends or classmates who have already taken the course. But most of the time I turn to the internet to search for free digital versions of textbooks.
+**Alternatives:** "I often seek out secondhand libraries where I might find used copies at lower prices. Also, I chose to borrow books from friends or classmates who have already taken the course. But most of the time I turn to the internet to search for free digital versions of textbooks."
 
 
 **Solution:** A book marketplace platform where students can buy, sell, or exchange secondhand academic books at affordable prices, ensuring better access and variety.
@@ -26,11 +26,11 @@
 ## PAS 2
 *Author: Juan Esteban Lopez Ulloa*
 
-**Problem:** Usually when I go to the library looking for a book, the limited stock makes it hard to access books.
+**Problem:** "Usually, when I go to the library looking for a book, the limited stock makes it hard to access books."
 
-**Alternatives:** I often rely on borrowing books from friends or classmates when the university library doesn’t have what I need. Sometimes, I search for digital versions online, hoping to find accessible copies. When neither option works, I end up printing large amounts of book segments, which is both time-consuming and costly.
+**Alternatives:** "I often rely on borrowing books from friends or classmates when the university library doesn’t have what I need. Sometimes, I search for digital versions online, hoping to find accessible copies. When neither option works, I end up printing large amounts of book segments, which is both time-consuming and costly."
 
-**Solution:** A book marketplace platform with a catalog of available books in real time, which in the long run will be an extensive catalog.
+**Solution:** A book marketplace platform with a catalogue of available books in real-time, which in the long run will be an extensive catalogue.
 ## PAS 3
 *Author: Jeronimo Vargas Rendon*
 
