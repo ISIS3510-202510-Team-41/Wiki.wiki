@@ -14,15 +14,17 @@
 # Problem-Alternatives-Solution (PAS)
 
 ## PAS 1
-*Author: [NOMBRE]*
+*Author: Juan Esteban Lopez Ulloa*
 
-**Problem:** [PROBLEMA]
+**Problem:** New academic books are expensive.
 
 **Alternatives:**
-* [Alternativa]
-* [Alternativa]
+* Look for secondhand libraries
+* Borrow books from friends
+* Look for free digital formats of the books
 
-**Solution:** [SOLUCIÓN]
+
+**Solution:** A book marketplace platform with a secondhand book that will be at an affordable price.
 
 ## PAS 2
 *Author: [NOMBRE]*
