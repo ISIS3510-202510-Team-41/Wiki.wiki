@@ -24,18 +24,20 @@
 * Look for free digital formats of the books
 
 
-**Solution:** A book marketplace platform with a secondhand book that will be at an affordable price.
+**Solution:** A book marketplace platform with secondhand books that will be at an affordable price.
 
 ## PAS 2
-*Author: [NOMBRE]*
+*Author: Juan Esteban Lopez Ulloa*
 
-**Problem:** [PROBLEMA]
+**Problem:** The university library’s stock is limited or unavailable when needed.
 
 **Alternatives:**
-* [Alternativa]
-* [Alternativa]
+* Borrow books from friends
+* Look for digital formats of the books
+* Print large amount of material
 
-**Solution:** [SOLUCIÓN]
+
+**Solution:** A book marketplace platform with a catalog of available books in real time, which in the long run will be an extensive catalog.
 
 ## PAS 3
 *Author: [NOMBRE]*
