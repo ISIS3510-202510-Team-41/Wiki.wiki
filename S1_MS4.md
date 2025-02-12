@@ -155,6 +155,8 @@
 
 **Question:** [PREGUNTA]
 
+**Rationale:** [Justificación]
+
 ## Type 2
 
 ### BQ 2.1
@@ -162,20 +164,28 @@
 
 **Question:** [PREGUNTA]
 
+**Rationale:** [Justificación]
+
 ### BQ 2.2
 *Author: [NOMBRE]*
 
 **Question:** [PREGUNTA]
+
+**Rationale:** [Justificación]
 
 ### BQ 2.3
 *Author: [NOMBRE]*
 
 **Question:** [PREGUNTA]
 
+**Rationale:** [Justificación]
+
 ### BQ 2.4
 *Author: [NOMBRE]*
 
 **Question:** [PREGUNTA]
+
+**Rationale:** [Justificación]
 
 ## Type 3
 
@@ -184,15 +194,21 @@
 
 **Question:** [PREGUNTA]
 
+**Rationale:** [Justificación]
+
 ### BQ 3.2
 *Author: [NOMBRE]*
 
 **Question:** [PREGUNTA]
 
+**Rationale:** [Justificación]
+
 ### BQ 3.3
 *Author: [NOMBRE]*
 
 **Question:** [PREGUNTA]
+
+**Rationale:** [Justificación]
 
 ## Type 4
 
@@ -201,12 +217,16 @@
 
 **Question:** [PREGUNTA]
 
+**Rationale:** [Justificación]
+
 ## Type 5
 
 ### BQ 5.1
 *Author: [NOMBRE]*
 
 **Question:** [PREGUNTA]
+
+**Rationale:** [Justificación]
 
 # VD Map
 [IMAGEN]
