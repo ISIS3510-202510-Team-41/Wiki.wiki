@@ -40,9 +40,9 @@
 **Solution:** A book marketplace platform with a catalog of available books in real time, which in the long run will be an extensive catalog.
 
 ## PAS 3
-*Author: [NOMBRE]*
+*Author: Jeronimo Vargas Rendon*
 
-**Problem:** [PROBLEMA]
+**Problem:** Difficulty Selling Used Books Due to Specific Editions and Low Demand
 
 **Alternatives:**
 * [Alternativa]
@@ -51,9 +51,9 @@
 **Solution:** [SOLUCIÓN]
 
 ## PAS 4
-*Author: [NOMBRE]*
+*Author: Jeronimo Vargas Rendon*
 
-**Problem:** [PROBLEMA]
+**Problem:**  Lack of access to books of general interest or entertainment within the university.
 
 **Alternatives:**
 * [Alternativa]
