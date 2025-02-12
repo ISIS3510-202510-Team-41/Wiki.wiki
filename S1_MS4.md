@@ -154,13 +154,63 @@
 
 ## Type 1
 
+### BQ 1.1
+*Author: [NOMBRE]*
+
+**Question:** [PREGUNTA]
+
 ## Type 2
+
+### BQ 2.1
+*Author: [NOMBRE]*
+
+**Question:** [PREGUNTA]
+
+### BQ 2.2
+*Author: [NOMBRE]*
+
+**Question:** [PREGUNTA]
+
+### BQ 2.3
+*Author: [NOMBRE]*
+
+**Question:** [PREGUNTA]
+
+### BQ 2.4
+*Author: [NOMBRE]*
+
+**Question:** [PREGUNTA]
 
 ## Type 3
 
+### BQ 3.1
+*Author: [NOMBRE]*
+
+**Question:** [PREGUNTA]
+
+### BQ 3.2
+*Author: [NOMBRE]*
+
+**Question:** [PREGUNTA]
+
+### BQ 3.3
+*Author: [NOMBRE]*
+
+**Question:** [PREGUNTA]
+
 ## Type 4
 
+### BQ 4.1
+*Author: [NOMBRE]*
+
+**Question:** [PREGUNTA]
+
 ## Type 5
+
+### BQ 5.1
+*Author: [NOMBRE]*
+
+**Question:** [PREGUNTA]
 
 # VD Map
 [IMAGEN]
