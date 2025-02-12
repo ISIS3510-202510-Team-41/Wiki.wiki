@@ -160,11 +160,11 @@
 ## Type 2
 
 ### BQ 2.1
-*Author: [NOMBRE]*
+*Author: Juan Esteban Lopez Ulloa*
 
-**Question:** [PREGUNTA]
+**Question:** Are there any new listings for books related to the user's current semester?
 
-**Rationale:** [Justificación]
+**Rationale:** This question align with the type 2 because it focus on improving the user experience in the daily interaction with the book marketplace platform. Specifically recommending books given the context the user is in.
 
 ### BQ 2.2
 *Author: [NOMBRE]*
@@ -190,11 +190,11 @@
 ## Type 3
 
 ### BQ 3.1
-*Author: [NOMBRE]*
+*Author: Juan Esteban Lopez Ulloa*
 
-**Question:** [PREGUNTA]
+**Question:** At which step do users most commonly abandon the checkout process?
 
-**Rationale:** [Justificación]
+**Rationale:** This question align with the type 3 becuase it helps identify friction points in the checkout process, allowing the business to improve the UI or remove barriers to purchase.
 
 ### BQ 3.2
 *Author: [NOMBRE]*
