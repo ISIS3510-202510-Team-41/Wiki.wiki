@@ -34,24 +34,20 @@
 ## PAS 3
 *Author: Jeronimo Vargas Rendon*
 
-**Problem:** Difficulty Selling Used Books Due to Specific Editions and Low Demand
+**Problem:** "Selling used books is difficult due to the specificity of required editions and low demand in certain subjects."
 
-**Alternatives:**
-* [Alternativa]
-* [Alternativa]
+**Alternatives:** "I try to sell my books through general online marketplaces, but they are overcrowded, making it difficult to find the right buyers. Sometimes, I ask classmates if they need them, but this approach is limited to a small audience. When these options fail, I end up keeping books I no longer need, taking up space without generating value."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** A university-based digital marketplace where students can list and search for used books by edition, subject, and professor. This ensures better visibility and a more efficient way to match buyers and sellers.
 
 ## PAS 4
 *Author: Jeronimo Vargas Rendon*
 
-**Problem:**  Lack of access to books of general interest or entertainment within the university.
+**Problem:** "There is a lack of access to books for general interest or entertainment within the university."
 
-**Alternatives:**
-* [Alternativa]
-* [Alternativa]
+**Alternatives:** "I usually try to buy books from external bookstores, but they can be expensive and have limited selections. Sometimes, I borrow from public libraries, but availability is unpredictable, and loan periods may not be enough. When these options don’t work, I rely on PDFs or printed excerpts, which often lack the complete experience of a physical book."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** A student-run book exchange or rental system within the university, allowing students to share, lend, or sell books for entertainment. The platform would provide an organized catalogue and real time availability tracking
 
 ## PAS 5
 *Author: [NOMBRE]*
