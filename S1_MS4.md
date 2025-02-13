@@ -12,7 +12,7 @@ For the solution, we are opting to create a user-centred marketplace where every
 
 
 # Analytics Persona
-[IMAGEN]
+![Analytics Persona](https://github.com/user-attachments/assets/d8e7ef92-398e-4c77-982c-997f01ac5040)
 
 
 # Problem-Alternatives-Solution (PAS)
