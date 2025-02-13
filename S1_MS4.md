@@ -216,7 +216,7 @@
 
 **Question:** "How can we leverage data on book demand, trading patterns, and student preferences to create partnerships with publishers or local bookstores for targeted offers and discounts?"
 
-**Rationale:** This question fits under benefits from data because it explores how the business can extract value from user-generated insights. By analyzing demand trends and trading patterns, the platform can establish strategic partnerships.
+**Rationale:** This question fits under benefits from data because it explores how the business can extract value from user generated insights. By analyzing demand trends and trading patterns, the platform can establish strategic partnerships.
 
 ## Type 5
 
