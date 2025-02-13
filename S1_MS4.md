@@ -166,11 +166,11 @@ For the solution, we are opting to create a user-centred marketplace where every
 **Rationale:** This question align with the type 2 because it focus on improving the user experience in the daily interaction with the book marketplace platform. Specifically recommending books given the context the user is in.
 
 ### BQ 2.2
-*Author: [NOMBRE]*
+*Author: Alejandro Segura Torres*
 
-**Question:** [PREGUNTA]
+**Question:** What information is most important to users when viewing a book listing?
 
-**Rationale:** [Justificación]
+**Rationale:** This question helps identify which information (price, condition, edition, etc.) is most relevant to users. The answer will be used to ensure that the most important information is prominently displayed in book listings.
 
 ### BQ 2.3
 *Author: [NOMBRE]*
