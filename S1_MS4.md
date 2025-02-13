@@ -67,7 +67,7 @@ For the solution, we are opting to create a user-centred marketplace where every
 
 **Problem:** "Coordinating a meeting place and time to buy or sell a book is inconvenient and time-consuming for me."
 
-**Alternatives:** "I usually meet in random locations on campus, but it’s difficult to schedule and sometimes unsafe. Sometimes, I leave the book with a friend to facilitate the exchange, but this can lead to miscommunication. To avoid the hassle, I often end up buying new books instead."
+**Alternatives:** "I sometimes try to schedule meetups between my classes, but conflicting schedules make it difficult. Other times, I try to arrange a meeting in a public place, but safety concerns and last-minute cancellations make the process unreliable. In the end, I often give up and keep books I no longer need or buy new ones instead."
 
 **Solution:** A designated pickup/drop-off point on campus where students can securely exchange books at their convenience, reducing scheduling conflicts and improving safety.
 
