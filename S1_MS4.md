@@ -140,6 +140,8 @@
 
 # Context Canvas
 ![CONTEXTCANVAS](https://github.com/user-attachments/assets/e644027e-0ae6-4fbe-a4eb-7cfe37820405)
+[CONTEXTCANVAS.pdf](https://github.com/user-attachments/files/18775482/CONTEXTCANVAS.pdf)
+
 
 
 
@@ -194,11 +196,11 @@
 **Rationale:** This question align with the type 3 becuase it helps identify friction points in the checkout process, allowing the business to improve the UI or remove barriers to purchase.
 
 ### BQ 3.2
-*Author: [NOMBRE]*
+*Author: [Jeronimo Vargas Rendon]*
 
-**Question:** [PREGUNTA]
+**Question:** "Should we implement a book rental feature in addition to buying and selling, and what impact would it have on user engagement and platform retention?"
 
-**Rationale:** [Justificación]
+**Rationale:** Adding a rental option could make books more accessible to students who don’t want to purchase them outright, especially for short-term use. This feature could increase user engagement, as students may return to the platform more frequently to rent books for different courses.
 
 ### BQ 3.3
 *Author: [NOMBRE]*
@@ -212,9 +214,9 @@
 ### BQ 4.1
 *Author: [NOMBRE]*
 
-**Question:** [PREGUNTA]
+**Question:** "How can we leverage data on book demand, trading patterns, and student preferences to create partnerships with publishers or local bookstores for targeted offers and discounts?"
 
-**Rationale:** [Justificación]
+**Rationale:** This question fits under benefits from data because it explores how the business can extract value from user-generated insights. By analyzing demand trends and trading patterns, the platform can establish strategic partnerships.
 
 ## Type 5
 
