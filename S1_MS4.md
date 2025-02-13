@@ -65,13 +65,11 @@ For the solution, we are opting to create a user-centred marketplace where every
 ## PAS 6
 *Author: Alejandro Segura Torres*
 
-**Problem:** [PROBLEMA]
+**Problem:** "Coordinating a meeting place and time to buy or sell a book is inconvenient and time-consuming for me."
 
-**Alternatives:**
-* [Alternativa]
-* [Alternativa]
+**Alternatives:** "I usually meet in random locations on campus, but it’s difficult to schedule and sometimes unsafe. Sometimes, I leave the book with a friend to facilitate the exchange, but this can lead to miscommunication. To avoid the hassle, I often end up buying new books instead."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** A designated pickup/drop-off point on campus where students can securely exchange books at their convenience, reducing scheduling conflicts and improving safety.
 
 ## PAS 7
 *Author: [NOMBRE]*
