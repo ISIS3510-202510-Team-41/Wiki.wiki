@@ -161,7 +161,7 @@ For the solution, we are opting to create a user-centred marketplace where every
 ### BQ 2.1
 *Author: Juan Esteban Lopez Ulloa*
 
-**Question:** Are there any new listings for books related to the user's current semester?
+**Question:** What new book listings are available that relate to the user's current semester?
 
 **Rationale:** This question align with the type 2 because it focus on improving the user experience in the daily interaction with the book marketplace platform. Specifically recommending books given the context the user is in.
 
