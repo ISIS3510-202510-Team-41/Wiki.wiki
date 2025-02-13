@@ -150,11 +150,11 @@ For the solution, we are opting to create a user-centred marketplace where every
 ## Type 1
 
 ### BQ 1.1
-*Author: [NOMBRE]*
+*Author: Laura Arias*
 
-**Question:** [PREGUNTA]
+**Question:** Which is the functionality where the app crashes the most?
 
-**Rationale:** [Justificación]
+**Rationale:** This question focuses on identifying the specific functionality or feature where the app experiences the most crashes. Understanding this is crucial for monitoring app performance, stability, and user experience. The goal is to highlight areas needing improvement to enhance the overall reliability of the app. This type of question relies on internal telemetry data, such as crash logs, and is primarily used by the development team to prioritize bug fixes and optimize the app.
 
 ## Type 2
 
