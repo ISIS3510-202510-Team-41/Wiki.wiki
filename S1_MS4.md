@@ -203,11 +203,11 @@ For the solution, we are opting to create a user-centred marketplace where every
 **Rationale:** Adding a rental option could make books more accessible to students who don’t want to purchase them outright, especially for short-term use. This feature could increase user engagement, as students may return to the platform more frequently to rent books for different courses.
 
 ### BQ 3.3
-*Author: [NOMBRE]*
+*Author: Alejandro Segura Torres*
 
-**Question:** [PREGUNTA]
+**Question:** What marketing strategies are most effective for promoting a new online marketplace app?
 
-**Rationale:** [Justificación]
+**Rationale:** This question helps to plan the launch and promotion of your app. The answer will be used to reach your target audience and increase app adoption.
 
 ## Type 4
 
