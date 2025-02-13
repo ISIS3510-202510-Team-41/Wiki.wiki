@@ -139,7 +139,8 @@
 
 
 # Context Canvas
-[IMAGEN]
+![CONTEXTCANVAS](https://github.com/user-attachments/assets/e644027e-0ae6-4fbe-a4eb-7cfe37820405)
+
 
 
 # Business Questions
