@@ -196,7 +196,7 @@
 **Rationale:** This question align with the type 3 becuase it helps identify friction points in the checkout process, allowing the business to improve the UI or remove barriers to purchase.
 
 ### BQ 3.2
-*Author: [Jeronimo Vargas Rendon]*
+*Author: Jeronimo Vargas Rendon*
 
 **Question:** "Should we implement a book rental feature in addition to buying and selling, and what impact would it have on user engagement and platform retention?"
 
@@ -212,7 +212,7 @@
 ## Type 4
 
 ### BQ 4.1
-*Author: [NOMBRE]*
+*Author: Jeronimo Vargas Rendon*
 
 **Question:** "How can we leverage data on book demand, trading patterns, and student preferences to create partnerships with publishers or local bookstores for targeted offers and discounts?"
 
