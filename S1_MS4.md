@@ -54,18 +54,16 @@ For the solution, we are opting to create a user-centred marketplace where every
 **Solution:** A student-run book exchange or rental system within the university, allowing students to share, lend, or sell books for entertainment. The platform would provide an organized catalogue and real time availability tracking.
 
 ## PAS 5
-*Author: [NOMBRE]*
+*Author: Alejandro Segura Torres*
 
-**Problem:** [PROBLEMA]
+**Problem:** "I am hesitant to buy second-hand books because I don’t know if the seller is trustworthy or if the book is in good condition."
 
-**Alternatives:**
-* [Alternativa]
-* [Alternativa]
+**Alternatives:** "I prefer to buy books only from friends or classmates to avoid scams. Sometimes, I ask for multiple pictures and detailed descriptions, but I still risk misleading information. To avoid issues, I often choose to buy new books, even if they are expensive."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** A verified marketplace platform with seller ratings, reviews, and secure payment options, ensuring transparency and trust in second-hand book transactions.
 
 ## PAS 6
-*Author: [NOMBRE]*
+*Author: Alejandro Segura Torres*
 
 **Problem:** [PROBLEMA]
 
