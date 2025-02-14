@@ -89,27 +89,26 @@ For the solution, we are opting to create a user-centred marketplace where every
 
 **Solution:** An integrated price suggestion tool based on book condition, demand, and past sales, helping students set fair, competitive prices with minimal hassle.
 
-## PAS 9
-*Author: [NOMBRE]*
+## PAS 9*Author: Nicolás Londoño Cuellar*
 
-**Problem:** [PROBLEMA]
+**Problem:** "I feel guilty wasting paper and ink on photocopies of texts."
 
 **Alternatives:**
-* [Alternativa]
-* [Alternativa]
+* "I try to recycle everything."
+* "I ask colleagues for old copies they can give."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** Get books at an affordable price in order to avoid wasting paper in the first place.
 
 ## PAS 10
-*Author: [NOMBRE]*
+*Author: Nicolás Londoño*
 
-**Problem:** [PROBLEMA]
+**Problem:** "There are certain academic books that I find interesting but they are on the library."
 
 **Alternatives:**
-* [Alternativa]
-* [Alternativa]
+* "I take copies of the books I loan."
+* "Keep PDF files in a folder and print as needed"
 
-**Solution:** [SOLUCIÓN]
+**Solution:** A place to find books at an accessible price and considerably good shape to keep.
 
 ## PAS 11
 *Author: [NOMBRE]*
