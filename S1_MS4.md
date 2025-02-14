@@ -169,11 +169,11 @@ For the solution, we are opting to create a user-centred marketplace where every
 **Rationale:** This question helps identify which information (price, condition, edition, etc.) is most relevant to users. The answer will be used to ensure that the most important information is prominently displayed in book listings.
 
 ### BQ 2.3
-*Author: [NOMBRE]*
+*Author: Juan Andrés Eslava*
 
-**Question:** [PREGUNTA]
+**Question:** What factors influence a user's decision to complete a purchase within the marketplace?
 
-**Rationale:** [Justificación]
+**Rationale:** This question helps understand what motivates users to finalize a purchase on the platform. It may include aspects such as payment convenience, clarity of book information, or trust in the seller. The answer will allow for optimizing the interface and processes to enhance user experience and facilitate transactions.
 
 ### BQ 2.4
 *Author: [NOMBRE]*
