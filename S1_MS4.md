@@ -212,16 +212,16 @@ Author: Nicolás Londoño Cuellar*
 
 **Question:** "How can we leverage data on book demand, trading patterns, and student preferences to create partnerships with publishers or local bookstores for targeted offers and discounts?"
 
-**Rationale:** This question fits under benefits from data because it explores how the business can extract value from user generated insights. By analyzing demand trends and trading patterns, the platform can establish strategic partnerships.
+**Rationale:** This question fits under benefits from data because it explores how the business can extract value from user generated insights. By analysing demand trends and trading patterns, the platform can establish strategic partnerships.
 
 ## Type 5
 
 ### BQ 5.1
-*Author: [NOMBRE]*
+*Author: Nicolás Londoño Cuellar*
 
-**Question:** [PREGUNTA]
+**Question:** What is the total number of concurrent users?
 
-**Rationale:** [Justificación]
+**Rationale:** This question caters to several stakeholders in several ways. As for the developers, concurrent users directly correlates with the amount of computational resources needed for the correct functioning of the application. The business side will also find this helpful as to know how many active users are there using the application at a given time.
 
 # VD Map
 [IMAGEN]
