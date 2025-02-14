@@ -89,7 +89,8 @@ For the solution, we are opting to create a user-centred marketplace where every
 
 **Solution:** An integrated price suggestion tool based on book condition, demand, and past sales, helping students set fair, competitive prices with minimal hassle.
 
-## PAS 9*Author: Nicolás Londoño Cuellar*
+## PAS 9*
+Author: Nicolás Londoño Cuellar*
 
 **Problem:** "I feel guilty wasting paper and ink on photocopies of texts."
 
