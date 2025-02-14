@@ -72,26 +72,22 @@ For the solution, we are opting to create a user-centred marketplace where every
 **Solution:** A designated pickup/drop-off point on campus where students can securely exchange books at their convenience, reducing scheduling conflicts and improving safety.
 
 ## PAS 7
-*Author: [NOMBRE]*
+*Author: Juan Andrés Eslava*
 
-**Problem:** [PROBLEMA]
+**Problem:** "It’s difficult to find the exact book edition required by my professor, leading to confusion and errors when purchasing."
 
-**Alternatives:**
-* [Alternativa]
-* [Alternativa]
+**Alternatives:** "I often check multiple bookstores and online platforms, but editions may be out of stock or too expensive. Sometimes, I rely on classmates for recommendations, but I still risk buying the wrong version."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** A marketplace with detailed edition tracking, allowing students to filter by professor, course, and specific edition to ensure they get the correct book.
 
 ## PAS 8
-*Author: [NOMBRE]*
+*Author: Juan Andrés Eslava*
 
-**Problem:** [PROBLEMA]
+**Problem:** "I need to buy or sell books, but I don’t know how to set a fair price, and negotiations can be uncomfortable."
 
-**Alternatives:**
-* [Alternativa]
-* [Alternativa]
+**Alternatives:** "I try to compare prices online, but second-hand book values vary widely. Sometimes, I ask for recommendations, but I still end up setting arbitrary prices or dealing with difficult negotiations."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** An integrated price suggestion tool based on book condition, demand, and past sales, helping students set fair, competitive prices with minimal hassle.
 
 ## PAS 9
 *Author: [NOMBRE]*
