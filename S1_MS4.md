@@ -223,4 +223,5 @@ Author: Nicolás Londoño Cuellar*
 **Rationale:** This question caters to several stakeholders in several ways. As for the developers, concurrent users directly correlates with the amount of computational resources needed for the correct functioning of the application. The business side will also find this helpful as to know how many active users are there using the application at a given time.
 
 # VD Map
-[IMAGEN]
+
+![VD-MAP drawio](https://github.com/user-attachments/assets/0d24cc63-bdac-4144-8bdf-22eb929c634b)
