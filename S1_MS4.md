@@ -201,10 +201,9 @@ Author: Nicolás Londoño Cuellar*
 ### BQ 3.3
 *Author: Alejandro Segura Torres*
 
-**Question:** What marketing strategies are most effective for promoting a new online marketplace app?
+**Question:** Based on past marketing campaigns, which strategies are most likely to generate the highest user adoption for our marketplace app?
 
-**Rationale:** This question helps to plan the launch and promotion of your app. The answer will be used to reach your target audience and increase app adoption.
-
+**Rationale:** This question leverages historical data on marketing performance to predict which strategies will yield the best results in user acquisition and retention.
 ## Type 4
 
 ### BQ 4.1
