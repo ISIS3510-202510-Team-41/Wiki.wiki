@@ -176,11 +176,11 @@ Author: Nicolás Londoño Cuellar*
 **Rationale:** This question helps understand what motivates users to finalize a purchase on the platform. It may include aspects such as payment convenience, clarity of book information, or trust in the seller. The answer will allow for optimizing the interface and processes to enhance user experience and facilitate transactions.
 
 ### BQ 2.4
-*Author: [NOMBRE]*
+*Author: Laura Arias*
 
-**Question:** [PREGUNTA]
-
-**Rationale:** [Justificación]
+**Question:** Are there new listings of books related to the user's topic(s) of interest?
+ 
+**Rationale:** This specific question allows us to identify an opportunity to send a personalized notification to users looking for texts on certain topics, or display these new listings more prominently once the user opens the app, without them having to look them up.
 
 ## Type 3
 
@@ -189,7 +189,7 @@ Author: Nicolás Londoño Cuellar*
 
 **Question:** At which step do users most commonly abandon the checkout process?
 
-**Rationale:** This question align with the type 3 becuase it helps identify friction points in the checkout process, allowing the business to improve the UI or remove barriers to purchase.
+**Rationale:** This question aligns with type 3 because it helps identify friction points in the checkout process, allowing the business to improve the UI or remove barriers to purchase.
 
 ### BQ 3.2
 *Author: Jeronimo Vargas Rendon*
