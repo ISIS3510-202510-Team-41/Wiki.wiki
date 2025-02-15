@@ -22,10 +22,10 @@ For the solution, we are opting to create a user-centred marketplace where every
 
 **Problem:** "I need to buy new academic books for different courses in a single semester, but they are too expensive."
 
-**Alternatives:** "I often seek out secondhand libraries where I might find used copies at lower prices. Also, I chose to borrow books from friends or classmates who have already taken the course. But most of the time I turn to the internet to search for free digital versions of textbooks."
+**Alternatives:** "I often seek out second-hand libraries where I might find used copies at lower prices. Also, I chose to borrow books from friends or classmates who have already taken the course. But most of the time I turn to the internet to search for free digital versions of textbooks."
 
 
-**Solution:** A book marketplace platform where students can buy, sell, or exchange secondhand academic books at affordable prices, ensuring better access and variety.
+**Solution:** A book marketplace platform where students can buy, sell, or exchange second-hand academic books at affordable prices, ensuring better access and variety.
 
 ## PAS 2
 *Author: Juan Esteban Lopez Ulloa*
@@ -112,26 +112,26 @@ Author: Nicolás Londoño Cuellar*
 **Solution:** A place to find books at an accessible price and considerably good shape to keep.
 
 ## PAS 11
-*Author: [NOMBRE]*
+*Author: Laura Arias*
 
-**Problem:** [PROBLEMA]
+**Problem:** "I don't know what to do with my old books from University."
 
 **Alternatives:**
-* [Alternativa]
-* [Alternativa]
+* "I offer them to my friends which not many need them."
+* "Leave them on a shelf to never be used again."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** A marketplace where books can be shown and traded in a safe environment.
 
 ## PAS 12
-*Author: [NOMBRE]*
+*Author: Laura Arias*
 
-**Problem:** [PROBLEMA]
+**Problem:** "I don't trust mail in payment methods when buying second-hand books."
 
 **Alternatives:**
-* [Alternativa]
-* [Alternativa]
+* "Go to the physical store and pay."
+* "Search online, not always finding a specific title."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** Have a marketplace with trustworthy payment processors and escrow policies to ensure safe and effective delivery.
 
 
 # Context Canvas
