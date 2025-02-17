@@ -68,7 +68,7 @@
 </details>
 
 <details>
-<summary><h1> Functional Scenarios (FS) </h1></summary>
+<summary><h1> Functional Scenarios (FSs) </h1></summary>
 <be>
 
 ## FS 1
@@ -134,7 +134,7 @@
 </details>
 
 <details>
-<summary><h1> Quality Scenarios (QS) </h1></summary>
+<summary><h1> Quality Scenarios (QSs) </h1></summary>
 <be>
 
 ## QS 1
