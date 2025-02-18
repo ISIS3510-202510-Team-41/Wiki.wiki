@@ -40,7 +40,122 @@ The core value of this solution lies in its ability to streamline and democratiz
 <summary><h1> Problem-Alternatives-Solution (PAS) </h1></summary>
 <be>
 
-[Contenido]
+## PAS 1
+*Author: Juan Esteban Lopez Ulloa*
+
+**Problem:** "I need to buy new academic books for different courses in a single semester, but they are too expensive."
+
+**Alternatives:** "I often seek out second-hand libraries where I might find used copies at lower prices. Also, I chose to borrow books from friends or classmates who have already taken the course. But most of the time I turn to the internet to search for free digital versions of textbooks."
+
+
+**Solution:** A book marketplace platform where students can buy, sell, or exchange second-hand academic books at affordable prices, ensuring better access and variety.
+
+## PAS 2
+*Author: Juan Esteban Lopez Ulloa*
+
+**Problem:** "Usually, when I go to the library looking for a book, the limited stock makes it hard to access books."
+
+**Alternatives:** "I often rely on borrowing books from friends or classmates when the university library doesn’t have what I need. Sometimes, I search for digital versions online, hoping to find accessible copies. When neither option works, I end up printing large amounts of book segments, which is both time-consuming and costly."
+
+**Solution:** A book marketplace platform with a catalogue of available books in real-time, which in the long run will be an extensive catalogue.
+## PAS 3
+*Author: Jeronimo Vargas Rendon*
+
+**Problem:** "Selling used books is difficult due to the specificity of required editions and low demand in certain subjects."
+
+**Alternatives:** "I try to sell my books through general online marketplaces, but they are overcrowded, making it difficult to find the right buyers. Sometimes, I ask classmates if they need them, but this approach is limited to a small audience. When these options fail, I end up keeping books I no longer need, taking up space without generating value."
+
+**Solution:** A university-based digital marketplace where students can list and search for used books by edition, subject, and professor. This ensures better visibility and a more efficient way to match buyers and sellers.
+
+## PAS 4
+*Author: Jeronimo Vargas Rendon*
+
+**Problem:** "There is a lack of access to books for general interest or entertainment within the university."
+
+**Alternatives:** "I usually try to buy books from external bookstores, but they can be expensive and have limited selections. Sometimes, I borrow from public libraries, but availability is unpredictable, and loan periods may not be enough. When these options don’t work, I rely on PDFs or printed excerpts, which often lack the complete experience of a physical book."
+
+**Solution:** A student-run book exchange or rental system within the university, allowing students to share, lend, or sell books for entertainment. The platform would provide an organized catalogue and real time availability tracking.
+
+## PAS 5
+*Author: Alejandro Segura Torres*
+
+**Problem:** "I am hesitant to buy second-hand books because I don’t know if the seller is trustworthy or if the book is in good condition."
+
+**Alternatives:** "I prefer to buy books only from friends or classmates to avoid scams. Sometimes, I ask for multiple pictures and detailed descriptions, but I still risk misleading information. To avoid issues, I often choose to buy new books, even if they are expensive."
+
+**Solution:** A verified marketplace platform with seller ratings, reviews, and secure payment options, ensuring transparency and trust in second-hand book transactions.
+
+## PAS 6
+*Author: Alejandro Segura Torres*
+
+**Problem:** "Coordinating a meeting place and time to buy or sell a book is inconvenient and time-consuming for me."
+
+**Alternatives:** "I sometimes try to schedule meetups between my classes, but conflicting schedules make it difficult. Other times, I try to arrange a meeting in a public place, but safety concerns and last-minute cancellations make the process unreliable. In the end, I often give up and keep books I no longer need or buy new ones instead."
+
+**Solution:** A designated pickup/drop-off point on campus where students can securely exchange books at their convenience, reducing scheduling conflicts and improving safety.
+
+## PAS 7
+*Author: Juan Andrés Eslava*
+
+**Problem:** "It’s difficult to find the exact book edition required by my professor, leading to confusion and errors when purchasing."
+
+**Alternatives:** "I often check multiple bookstores and online platforms, but editions may be out of stock or too expensive. Sometimes, I rely on classmates for recommendations, but I still risk buying the wrong version."
+
+**Solution:** A marketplace with detailed edition tracking, allowing students to filter by professor, course, and specific edition to ensure they get the correct book.
+
+## PAS 8
+*Author: Juan Andrés Eslava*
+
+**Problem:** "I need to buy or sell books, but I don’t know how to set a fair price, and negotiations can be uncomfortable."
+
+**Alternatives:** "I try to compare prices online, but second-hand book values vary widely. Sometimes, I ask for recommendations, but I still end up setting arbitrary prices or dealing with difficult negotiations."
+
+**Solution:** An integrated price suggestion tool based on book condition, demand, and past sales, helping students set fair, competitive prices with minimal hassle.
+
+## PAS 9
+*Author: Nicolás Londoño Cuellar*
+
+**Problem:** "I feel guilty wasting paper and ink on photocopies of texts."
+
+**Alternatives:**
+* "I try to recycle everything."
+* "I ask colleagues for old copies they can give."
+
+**Solution:** Get books at an affordable price in order to avoid wasting paper in the first place.
+
+## PAS 10
+*Author: Nicolás Londoño*
+
+**Problem:** "There are certain academic books that I find interesting but they are on the library."
+
+**Alternatives:**
+* "I take copies of the books I loan."
+* "Keep PDF files in a folder and print as needed"
+
+**Solution:** A place to find books at an accessible price and considerably good shape to keep.
+
+## PAS 11
+*Author: Laura Arias*
+
+**Problem:** "I don't know what to do with my old books from University."
+
+**Alternatives:**
+* "I offer them to my friends which not many need them."
+* "Leave them on a shelf to never be used again."
+
+**Solution:** A marketplace where books can be shown and traded in a safe environment.
+
+## PAS 12
+*Author: Laura Arias*
+
+**Problem:** "I don't trust mail in payment methods when buying second-hand books."
+
+**Alternatives:**
+* "Go to the physical store and pay."
+* "Search online, not always finding a specific title."
+
+**Solution:** Have a marketplace with trustworthy payment processors and escrow policies to ensure safe and effective delivery.
+
 </details>
 
 <details>
