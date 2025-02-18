@@ -197,7 +197,114 @@ The core value of this solution lies in its ability to streamline and democratiz
 <summary><h1> Business Questions (BQs) </h1></summary>
 <be>
 
-[Contenido]
+## Type 1
+
+### BQ 1.1
+*Author: Laura Arias*
+
+**Question:** Which is the functionality where the app crashes the most?
+
+**Rationale:** This question focuses on identifying the specific functionality or feature where the app experiences the most crashes. Understanding this is crucial for monitoring app performance, stability, and user experience. The goal is to highlight areas needing improvement to enhance the overall reliability of the app. This type of question relies on internal telemetry data, such as crash logs, and is primarily used by the development team to prioritize bug fixes and optimize the app.
+
+### BQ 1.2
+*Author: -*
+
+**Question:** -
+
+**Rationale:** -
+
+## Type 2
+
+### BQ 2.1
+*Author: Juan Esteban Lopez Ulloa*
+
+**Question:** What new book listings are available that relate to the user's current semester?
+
+**Rationale:** This question align with the type 2 because it focus on improving the user experience in the daily interaction with the book marketplace platform. Specifically recommending books given the context the user is in.
+
+### BQ 2.2
+*Author: Alejandro Segura Torres*
+
+**Question:** What information is most important to users when viewing a book listing?
+
+**Rationale:** This question helps identify which information (price, condition, edition, etc.) is most relevant to users. The answer will be used to ensure that the most important information is prominently displayed in book listings.
+
+### BQ 2.3
+*Author: Juan Andrés Eslava*
+
+**Question:** What factors influence a user's decision to complete a purchase within the marketplace?
+
+**Rationale:** This question helps understand what motivates users to finalize a purchase on the platform. It may include aspects such as payment convenience, clarity of book information, or trust in the seller. The answer will allow for optimizing the interface and processes to enhance user experience and facilitate transactions.
+
+### BQ 2.4
+*Author: Laura Arias*
+
+**Question:** Are there new listings of books related to the user's topic(s) of interest?
+ 
+**Rationale:** This specific question allows us to identify an opportunity to send a personalized notification to users looking for texts on certain topics, or display these new listings more prominently once the user opens the app, without them having to look them up.
+
+## Type 3
+
+### BQ 3.1
+*Author: Juan Esteban Lopez Ulloa*
+
+**Question:** At which step do users most commonly abandon the checkout process?
+
+**Rationale:** This question aligns with type 3 because it helps identify friction points in the checkout process, allowing the business to improve the UI or remove barriers to purchase.
+
+### BQ 3.2
+*Author: Jeronimo Vargas Rendon*
+
+**Question:** "Should we implement a book rental feature in addition to buying and selling, and what impact would it have on user engagement and platform retention?"
+
+**Rationale:** Adding a rental option could make books more accessible to students who don’t want to purchase them outright, especially for short-term use. This feature could increase user engagement, as students may return to the platform more frequently to rent books for different courses.
+
+### BQ 3.3
+*Author: Alejandro Segura Torres*
+
+**Question:** Based on past marketing campaigns, which strategies are most likely to generate the highest user adoption for our marketplace app?
+
+**Rationale:** This question leverages historical data on marketing performance to predict which strategies will yield the best results in user acquisition and retention.
+
+### BQ 3.4
+*Author: -*
+
+**Question:** -
+
+**Rationale:** -
+
+## Type 4
+
+### BQ 4.1
+*Author: Jeronimo Vargas Rendon*
+
+**Question:** "How can we leverage data on book demand, trading patterns, and student preferences to create partnerships with publishers or local bookstores for targeted offers and discounts?"
+
+**Rationale:** This question fits under benefits from data because it explores how the business can extract value from user generated insights. By analysing demand trends and trading patterns, the platform can establish strategic partnerships.
+
+### BQ 4.2
+*Author: -*
+
+**Question:** -
+
+**Rationale:** -
+
+## Type 5
+
+### BQ 5.1
+*Author: Nicolás Londoño Cuellar*
+
+**Question:** What is the total number of concurrent users?
+
+**Rationale:** This question caters to several stakeholders in several ways. As for the developers, concurrent users directly correlates with the amount of computational resources needed for the correct functioning of the application. The business side will also find this helpful as to know how many active users are there using the application at a given time.
+
+### BQ 5.2
+*Author: -*
+
+**Question:** -
+
+**Rationale:** -
+
 </details>
 
 <details>
