@@ -169,8 +169,16 @@ The core value of this solution lies in its ability to streamline and democratiz
 <be>
 
 ## Prospective Persona 1
+*Authors: Laura Arias - Nicolás Londoño*
+
+![Persona Compra](https://github.com/user-attachments/assets/6a16e267-0c47-4874-abd4-3dd79b7a4709)
+
 
 ## Prospective Persona 2
+*Authors: Juan Eslava - Alejandro Segura*
+
+![PERSONA SELLLER drawio](https://github.com/user-attachments/assets/cdf2fcc2-06bc-47c1-ac78-7f75179c5bdb)
+
 
 ## Prospective Persona 3
 
@@ -184,12 +192,24 @@ The core value of this solution lies in its ability to streamline and democratiz
 <be>
 
 ## Empathy Map 1
+***Author:** Alejandro Segura Torres*
+
+![empathy_map](https://github.com/user-attachments/assets/bf4d90b2-c9c6-41f2-bfe6-6a2b9c2a4b52)
 
 ## Empathy Map 2
+***Author:** Nicolás Londoño*
+
+![image](https://github.com/user-attachments/assets/98be3199-cc9f-4144-a8d3-96f5ff3757a2)
 
 ## Empathy Map 3
+***Author:** Laura Arias*
+
+![Empathy Map](https://github.com/user-attachments/assets/4cf28d3c-4e0d-4935-b91c-53a34d42cc63)
 
 ## Empathy Map 4
+***Author:** Juan Andrés Eslava*
+
+![Empathy Map - 6](https://github.com/user-attachments/assets/10569575-8838-4883-962c-7cce13f9494f)
 
 </details>
 
