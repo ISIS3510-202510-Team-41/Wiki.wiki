@@ -221,11 +221,11 @@ The core value of this solution lies in its ability to streamline and democratiz
 **Rationale:** This question focuses on identifying the specific functionality or feature where the app experiences the most crashes. Understanding this is crucial for monitoring app performance, stability, and user experience. The goal is to highlight areas needing improvement to enhance the overall reliability of the app. This type of question relies on internal telemetry data, such as crash logs, and is primarily used by the development team to prioritize bug fixes and optimize the app.
 
 ### BQ 1.2
-*Author: -*
+*Author: Jeronimo Vargas Rendon*
 
-**Question:** -
+**Question:** Which devices or operating systems experience the highest rate of performance issues (Freezing or slow loading)?
 
-**Rationale:** -
+**Rationale:** Identifying performance bottlenecks based on device or OS helps the development team prioritize optimizations and ensure a consistent user experience across various platforms.
 
 ## Type 2
 
@@ -281,11 +281,11 @@ The core value of this solution lies in its ability to streamline and democratiz
 **Rationale:** This question leverages historical data on marketing performance to predict which strategies will yield the best results in user acquisition and retention.
 
 ### BQ 3.4
-*Author: -*
+*Author: Jeronimo Vargas Rendon*
 
-**Question:** -
+**Question:** "Should we add a built-in messaging feature that allows buyers and sellers to negotiate directly, and how might it impact transaction completion rates?" 
 
-**Rationale:** -
+**Rationale:** A messaging feature could reduce friction by letting users clarify book details or negotiate prices in real time. Analyzing its impact on completion rates and user satisfaction will help decide whether this feature is worth implementing.
 
 ## Type 4
 
@@ -297,11 +297,11 @@ The core value of this solution lies in its ability to streamline and democratiz
 **Rationale:** This question fits under benefits from data because it explores how the business can extract value from user generated insights. By analysing demand trends and trading patterns, the platform can establish strategic partnerships.
 
 ### BQ 4.2
-*Author: -*
+*Author: Jeronimo Vargas Rendon*
 
-**Question:** -
+**Question:** How can we use historical price data and past sales to recommend optimal listing prices for sellers?
 
-**Rationale:** -
+**Rationale:** By analyzing trends in successful transactions, the platform can suggest data-driven prices, helping sellers list books at competitive rates.
 
 ## Type 5
 
@@ -313,11 +313,11 @@ The core value of this solution lies in its ability to streamline and democratiz
 **Rationale:** This question caters to several stakeholders in several ways. As for the developers, concurrent users directly correlates with the amount of computational resources needed for the correct functioning of the application. The business side will also find this helpful as to know how many active users are there using the application at a given time.
 
 ### BQ 5.2
-*Author: -*
+*Author: Jeronimo Vargas Rendon*
 
-**Question:** -
+**Question:** What are our daily Active users and monthly active users, and how does user retention change over time?
 
-**Rationale:** -
+**Rationale:** Tracking DAU/MAU and retention rates provides insights into user engagement and growth. From a technical standpoint, it indicates infrastructure demands; from a business perspective, it measures the platform’s health and long term viability.
 
 </details>
 
