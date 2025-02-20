@@ -13,20 +13,12 @@ This inefficient system results in wasted resources, increased expenses for stud
 For the solution, we are opting to create a user-centred marketplace where everyone at campus can buy, sell and trade books. For this, we will build an app capable of posting books, handling transactions and managing user libraries. We will also include data processing to handle book recommendations and user reviews. Users will be able to upload detailed information about each book, including its condition, edition, and any helpful annotations or supplementary materials included. The platform will incorporate secure payment processing and a rating system for buyers and sellers to build trust within the community. The app will also count with analytics. Usage data can be useful for the university's library as it can provide insight in which topics and authors are most requested and traded.
 
 ## Revenue Model
-The marketplace will generate revenue through several streams:
+The platform generates revenue by charging a service fee on each book sale. Acting as a trusted intermediary, it ensures secure transactions between buyers and sellers, with a commission deducted from every successful transaction.
 
-- **Transaction Commissions:** A small fee or commission will be charged on every completed sale, ensuring a steady revenue stream as the platform scales.
-- **Premium Listings:** Sellers will have the option to pay for premium listing features, which can enhance the visibility of their books within the marketplace.
-- **Subscription Services:** Advanced functionalities such as enhanced analytics, personalized book recommendations, or additional marketing features may be offered through a subscription model.
-- **Partnerships and Promotions:** The platform could form strategic alliances with local bookstores or publishers to offer targeted promotions, discounts, or special offers, providing another source of income.
+Additionally, the platform offers targeted advertising opportunities. By providing ad spaces that reach a university audience, it attracts brands and businesses interested in engaging with this demographic
 
 ## Value Proposal
-The core value of this solution lies in its ability to streamline and democratize the process of accessing academic resources, making it more efficient and cost effective for students. Specifically:
-
-- **Improved Access and Affordability:** By providing a reliable platform for buying, selling, and trading books, students can access necessary academic materials at lower costs.
-- **Enhanced Trust and Security:** The integrated secure payment system and transparent rating mechanism build trust among users, reducing the risks associated with secondhand transactions.
-- **Optimized Resource Distribution:** With real-time analytics and a detailed catalogue, both the platform and the university can better understand and manage the demand for various texts, ensuring that resources are more evenly and effectively distributed.
-- **Community and Sustainability:** This collaborative marketplace not only benefits individual students by reducing their financial burden but also promotes the sustainable reuse of books, fostering a more environmentally responsible academic community.
+Our platform transforms the way used books are bought and sold by creating a trusted, community driven marketplace. It enables users to purchase books at significantly lower prices than new copies, making education and leisure reading more affordable. Simultaneously, individuals who have finished reading their books can easily sell or exchange them for a modest profit. This not only helps in recouping part of the investment made on the book but also contributes to building a sustainable and resource sharing community. By fostering a circular economy, the platform ensures that every book continues to provide value long after its initial use, benefiting both the individual and the broader community.
 
 </details>
 
