@@ -333,14 +333,14 @@ The core value of this solution lies in its ability to streamline and democratiz
 <be>
 
 ## FS 1
-*Author: [NOMBRE]*
+*Author: Juan Esteban Lopez Ulloa*
 
-[ESCENARIO]
+As a user who wants to sell a book in the app, I want to see all my published books every time I publish a new one so that I can keep track of the books that haven’t been sold. (Clicking the screen)
 
 ## FS 2
-*Author: [NOMBRE]*
+*Author: Juan Esteban Lopez Ulloa*
 
-[ESCENARIO]
+As a user who wants to buy a book in the app, I want to scan a book’s cover using my phone's camera so that the app can identify the book and show me available listings for purchase. (Using the camara)
 
 ## FS 3
 *Author: [NOMBRE]*
@@ -399,22 +399,22 @@ The core value of this solution lies in its ability to streamline and democratiz
 <be>
 
 ## QS 1
-| *Author: [NOMBRE]* | QS 1 |
+| *Author: Juan Esteban Lopez* | QS 1 |
 |--------------------|------|
-| Scenario Name |  |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |  |
+| Scenario Name | Payment recovery |
+| Quality Attributes | Recoverability, reliability, security. |
+| App Status and Context | The user is completing a purchase and submitting payment information |
+| Changes in the Context | Suddenly the app disconnects from the internet. |
+| System Reaction | The app automatically restores the last transaction state upon reopening, preventing duplicate charges and prompting the user to retry payment if necessary |
 
 ## QS 2
-| *Author: [NOMBRE]* | QS 2 |
+| *Author: Juan Esteban Lopez* | QS 2 |
 |--------------------|------|
-| Scenario Name |  |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |  |
+| Scenario Name | Purchase scalability |
+| Quality Attributes | Scalability, latency |
+| App Status and Context | Thousands of users are making purchases simultaneously |
+| Changes in the Context |  The app experiences a sudden surge in traffic, leading to potential slowdowns |
+| System Reaction | The system dynamically scales its resources, prioritizes critical transactions, and ensures good user experience. |
 
 ## QS 3
 | *Author: [NOMBRE]* | QS 3 |
