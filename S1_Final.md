@@ -269,7 +269,7 @@ The core value of this solution lies in its ability to streamline and democratiz
 ### BQ 3.2
 *Author: Jeronimo Vargas Rendon*
 
-**Question:** "Should we implement a book rental feature in addition to buying and selling, and what impact would it have on user engagement and platform retention?"
+**Question:** Should we implement a book rental feature in addition to buying and selling, and what impact would it have on user engagement and platform retention?
 
 **Rationale:** Adding a rental option could make books more accessible to students who don’t want to purchase them outright, especially for short-term use. This feature could increase user engagement, as students may return to the platform more frequently to rent books for different courses.
 
@@ -283,7 +283,7 @@ The core value of this solution lies in its ability to streamline and democratiz
 ### BQ 3.4
 *Author: Jeronimo Vargas Rendon*
 
-**Question:** "Should we add a built-in messaging feature that allows buyers and sellers to negotiate directly, and how might it impact transaction completion rates?" 
+**Question:** Should we add a built-in messaging feature that allows buyers and sellers to negotiate directly, and how might it impact transaction completion rates? 
 
 **Rationale:** A messaging feature could reduce friction by letting users clarify book details or negotiate prices in real time. Analyzing its impact on completion rates and user satisfaction will help decide whether this feature is worth implementing.
 
@@ -292,7 +292,7 @@ The core value of this solution lies in its ability to streamline and democratiz
 ### BQ 4.1
 *Author: Jeronimo Vargas Rendon*
 
-**Question:** "How can we leverage data on book demand, trading patterns, and student preferences to create partnerships with publishers or local bookstores for targeted offers and discounts?"
+**Question:** How can we leverage data on book demand, trading patterns, and student preferences to create partnerships with publishers or local bookstores for targeted offers and discounts?
 
 **Rationale:** This question fits under benefits from data because it explores how the business can extract value from user generated insights. By analysing demand trends and trading patterns, the platform can establish strategic partnerships.
 
