@@ -426,7 +426,7 @@ As a user who wants to sell a book on the app, I want to easily create a new lis
 | System Reaction | The system dynamically synchronizes updates across all active sessions, ensuring users always see the most current listing data and receive notifications if a listing they are viewing is updated or removed. |
 
 ## QS 4
-| *Author: [NOMBRE]* | QS 4 |
+| *Author: Jeronimo Vargas Rendon* | QS 4 |
 |--------------------|------|
 | Scenario Name | Secure User Authentication |
 | Quality Attributes | Security |
