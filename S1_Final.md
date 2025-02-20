@@ -345,7 +345,7 @@ As a user who wants to buy a book in the app, I want to scan a book’s cover us
 ## FS 3
 *Author: Jeronimo Vargas Rendon*
 
-As a user who wants to purchase a book on the app, I want to view a detailed listing card that displays key information such as title, author, price, condition, and a thumbnail image, so that I can quickly assess whether the book meets my needs before clicking for more details. (Using the listing card view)
+As a user who wants to purchase a book on the app, I want to view a detailed listing card that displays key information such as title, author, price, condition, and a image, so that I can quickly assess whether the book meets my needs before clicking for more details. (Using the listing card view)
 
 ## FS 4
 *Author: Jeronimo Vargas Rendon*
@@ -417,22 +417,22 @@ As a user who wants to sell a book on the app, I want to easily create a new lis
 | System Reaction | The system dynamically scales its resources, prioritizes critical transactions, and ensures good user experience. |
 
 ## QS 3
-| *Author: [NOMBRE]* | QS 3 |
+| *Author: Jeronimo Vargas Rendon* | QS 3 |
 |--------------------|------|
-| Scenario Name |  |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |  |
+| Scenario Name | Real time Listing Updates |
+| Quality Attributes | Consistency, availability, responsiveness |
+| App Status and Context | The user is browsing book listings while sellers are updating or adding new listings in real time. |
+| Changes in the Context | A high frequency of listing updates occurs as multiple sellers modify their offerings concurrently, averaging around 30 updates per minute. |
+| System Reaction | The system dynamically synchronizes updates across all active sessions, ensuring users always see the most current listing data and receive notifications if a listing they are viewing is updated or removed. |
 
 ## QS 4
 | *Author: [NOMBRE]* | QS 4 |
 |--------------------|------|
-| Scenario Name |  |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |  |
+| Scenario Name | Secure User Authentication |
+| Quality Attributes | Security |
+| App Status and Context | The user is logging in to manage their account. |
+| Changes in the Context | Anomalies or unauthorized access attempts are detected during the authentication process. |
+| System Reaction | The system initiates multi-factor authentication, logs the security event, and restricts access until the user’s identity is confirmed, ensuring that sensitive data remains protected without significantly impacting performance. |
 
 ## QS 5
 | *Author: [NOMBRE]* | QS 5 |
