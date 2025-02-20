@@ -223,7 +223,7 @@ The core value of this solution lies in its ability to streamline and democratiz
 ### BQ 1.2
 *Author: Jeronimo Vargas Rendon*
 
-**Question:** Which devices or operating systems experience the highest rate of performance issues (Freezing or slow loading)?
+**Question:** Which devices or operating systems experience the highest rate of performance issues? (Freezing or slow loading)
 
 **Rationale:** Identifying performance bottlenecks based on device or OS helps the development team prioritize optimizations and ensure a consistent user experience across various platforms.
 
@@ -343,14 +343,14 @@ As a user who wants to sell a book in the app, I want to see all my published bo
 As a user who wants to buy a book in the app, I want to scan a book’s cover using my phone's camera so that the app can identify the book and show me available listings for purchase. (Using the camara)
 
 ## FS 3
-*Author: [NOMBRE]*
+*Author: Jeronimo Vargas Rendon*
 
-[ESCENARIO]
+As a user who wants to purchase a book on the app, I want to view a detailed listing card that displays key information such as title, author, price, condition, and a thumbnail image, so that I can quickly assess whether the book meets my needs before clicking for more details. (Using the listing card view)
 
 ## FS 4
-*Author: [NOMBRE]*
+*Author: Jeronimo Vargas Rendon*
 
-[ESCENARIO]
+As a user who wants to sell a book on the app, I want to easily create a new listing by entering all the relevant details of the book (title, author, price, condition, and photos), so that I can quickly post my book and start receiving purchase offers. (Using the creation interface)
 
 ## FS 5
 *Author: [NOMBRE]*
