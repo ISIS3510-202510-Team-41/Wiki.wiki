@@ -10,13 +10,7 @@ Additionally, the university library has limited stock and outdated inventory, l
 This inefficient system results in wasted resources, increased expenses for students, and missed opportunities for optimizing book distribution within the university community.
 
 ## Proposed Solution
-The solution is a user centered digital marketplace tailored for the university environment. This platform will enable students to:
-
-- **List Books with Detailed Information:** Users can post books with comprehensive details such as the book's condition, edition, annotations, and any supplementary materials included.
-- **Conduct Secure Transactions:** The platform will integrate secure payment processing to ensure that both buyers and sellers have a safe transaction experience.
-- **Utilize a Trust-Building Rating System:** A system for user reviews and ratings will be implemented to help establish credibility and trust within the community.
-- **Access Real-Time Analytics:** The app will provide real-time data tracking for book availability and usage trends, enabling personalized recommendations for users and offering valuable insights to the university’s library.
-- **Facilitate Physical Exchanges:** In addition to online transactions, designated pickup/drop-off points on campus can be integrated to simplify the physical exchange of books.
+For the solution, we are opting to create a user-centred marketplace where everyone at campus can buy, sell and trade books. For this, we will build an app capable of posting books, handling transactions and managing user libraries. We will also include data processing to handle book recommendations and user reviews. Users will be able to upload detailed information about each book, including its condition, edition, and any helpful annotations or supplementary materials included. The platform will incorporate secure payment processing and a rating system for buyers and sellers to build trust within the community. The app will also count with analytics. Usage data can be useful for the university's library as it can provide insight in which topics and authors are most requested and traded.
 
 ## Revenue Model
 The marketplace will generate revenue through several streams:
