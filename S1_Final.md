@@ -431,7 +431,7 @@ As a user who wants to sell a book on the app, I want to easily create a new lis
 | Scenario Name | Secure User Authentication |
 | Quality Attributes | Security |
 | App Status and Context | The user is logging in to manage their account. |
-| Changes in the Context | Anomalies or unauthorized access attempts are detected during the authentication process. |
+| Changes in the Context | When a user enters 3 consecutive wrong password attempts, triggering additional security. |
 | System Reaction | The system initiates multi-factor authentication, logs the security event, and restricts access until the user’s identity is confirmed, ensuring that sensitive data remains protected without significantly impacting performance. |
 
 ## QS 5
