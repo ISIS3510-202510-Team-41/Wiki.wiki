@@ -153,7 +153,10 @@ Our platform transforms the way used books are bought and sold by creating a tru
 <details>
 <summary><h1> Context Canvas </h1></summary>
 <be>
+
+
 ![CONTEXTCANVAS](https://github.com/user-attachments/assets/578682d1-f2bf-416e-99e9-520375aec8f5)
+
 [CONTEXTCANVAS.pdf](https://github.com/user-attachments/files/18915531/CONTEXTCANVAS.pdf)
 </details>
 
