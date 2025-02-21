@@ -347,14 +347,15 @@ As a user who wants to purchase a book on the app, I want to view a detailed lis
 As a user who wants to sell a book on the app, I want to easily create a new listing by entering all the relevant details of the book (title, author, price, condition, and photos), so that I can quickly post my book and start receiving purchase offers. (Using the creation interface)
 
 ## FS 5
-*Author: [NOMBRE]*
+*Author: Alejandro Segura*
 
-[ESCENARIO]
+As a user who is looking for a specific book, I want to filter and sort book listings by price, condition, and edition so that I can quickly find the best option for me (Using the filtering and sorting options).
 
 ## FS 6
-*Author: [NOMBRE]*
+*Author: Alejandro Segura*
 
-[ESCENARIO]
+As a user who is interested in a book, I want to message the seller directly through the app so that I can ask questions or negotiate the price before making a purchase (Using the chat feature).
+
 
 ## FS 7
 *Author: [NOMBRE]*
@@ -429,22 +430,22 @@ As a user who wants to sell a book on the app, I want to easily create a new lis
 | System Reaction | The system initiates multi-factor authentication, logs the security event, and restricts access until the user’s identity is confirmed, ensuring that sensitive data remains protected without significantly impacting performance. |
 
 ## QS 5
-| *Author: [NOMBRE]* | QS 5 |
+| *Author: Alejandro Segura* | QS 5 |
 |--------------------|------|
-| Scenario Name |  |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |  |
+| Scenario Name | Fast Search Results |
+| Quality Attributes | Performance, Usability |
+| App Status and Context | The user is searching for a book by entering keywords in the search bar. |
+| Changes in the Context | The search query contains multiple filters, increasing the complexity of the request. |
+| System Reaction | The system optimizes the query execution using indexed searches and caching mechanisms to return results in under 1 second. |
 
 ## QS 6
-| *Author: [NOMBRE]* | QS 6 |
+| *Author: Alejandro Segura* | QS 6 |
 |--------------------|------|
-| Scenario Name |  |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |  |
+| Scenario Name | Secure Account Recovery |
+| Quality Attributes | Security, Recoverability |
+| App Status and Context | A user forgets their password and requests a password reset. |
+| Changes in the Context | The user enters an incorrect recovery email or an unrecognized device tries to reset the password. |
+| System Reaction | The system requires identity verification through multi-factor authentication (e.g., OTP, security questions) before allowing a password reset. |
 
 ## QS 7
 | *Author: [NOMBRE]* | QS 7 |
