@@ -13,9 +13,15 @@ This inefficient system results in wasted resources, increased expenses for stud
 For the solution, we are opting to create a user-centred marketplace where everyone at campus can buy, sell and trade books. For this, we will build an app capable of posting books, handling transactions and managing user libraries. We will also include data processing to handle book recommendations and user reviews. Users will be able to upload detailed information about each book, including its condition, edition, and any helpful annotations or supplementary materials included. The platform will incorporate secure payment processing and a rating system for buyers and sellers to build trust within the community. The app will also count with analytics. Usage data can be useful for the university's library as it can provide insight in which topics and authors are most requested and traded.
 
 ## Revenue Model
-The platform generates revenue by charging a service fee on each book sale. Acting as a trusted intermediary, it ensures secure transactions between buyers and sellers, with a commission deducted from every successful transaction.
+Our platform plans to use two main revenue models to sustain itself. These models are the ones that align the most with our purpose and what we wish to offer.
 
-Additionally, the platform offers targeted advertising opportunities. By providing ad spaces that reach a university audience, it attracts brands and businesses interested in engaging with this demographic
+### In-app Advertising
+One of the most direct ways of bringing funding in general for mobile applications is the use of in-app advertisements. By implementing elements such as banner ads or native ads we can count on this income without interfering too much with the users while navigating the platform. Providing ad spaces that reach university audiences can attract brands and businesses with a special interest in engagement from this demographic. In addition, we can make these ads a personalized experience for each user, showing content based on their usual activity and interests.
+
+### Commission for a Service
+More in line with the actual workings of our app, our main source of income will come in the way of commissions per service. Since we're acting as a textbook marketplace, charging a small fee per sale to the sellers is a clear path for funding. 
+Acting as a trusted intermediary, it ensures secure transactions between buyers and sellers, with a commission deducted from every successful transaction.
+
 
 ## Value Proposal
 Our platform transforms the way used books are bought and sold by creating a trusted, community driven marketplace. It enables users to purchase books at significantly lower prices than new copies, making education and leisure reading more affordable. Simultaneously, individuals who have finished reading their books can easily sell or exchange them for a modest profit. This not only helps in recouping part of the investment made on the book but also contributes to building a sustainable and resource sharing community. By fostering a circular economy, the platform ensures that every book continues to provide value long after its initial use, benefiting both the individual and the broader community.
