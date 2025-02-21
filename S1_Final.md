@@ -168,6 +168,8 @@ Our platform transforms the way used books are bought and sold by creating a tru
 
 ## Prospective Persona 3
 
+![PERSONA3](https://github.com/user-attachments/assets/26147848-4099-4148-b06b-2fbce6ee47b3)
+
 ## Analytics Persona
 
 </details>
