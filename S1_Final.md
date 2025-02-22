@@ -282,9 +282,9 @@ Our platform transforms the way used books are bought and sold by creating a tru
 ### BQ 3.3
 *Author: Alejandro Segura Torres*
 
-**Question:** Based on past marketing campaigns, which strategies are most likely to generate the highest user adoption for our marketplace app?
+**Question:** Which features in the marketplace app have the lowest engagement, and should they be improved, replaced, or removed to enhance user experience?
 
-**Rationale:** This question leverages historical data on marketing performance to predict which strategies will yield the best results in user acquisition and retention.
+**Rationale:** This question helps identify underused features to optimize the app’s functionality. By analyzing user engagement data, the development team can decide whether to improve, replace, or remove these features to enhance usability and efficiency.
 
 ### BQ 3.4
 *Author: Jeronimo Vargas Rendon*
