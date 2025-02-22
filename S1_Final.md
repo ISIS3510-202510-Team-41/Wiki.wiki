@@ -368,24 +368,24 @@ As a user who is interested in a book, I want to message the seller directly thr
 
 
 ## FS 7
-*Author: [NOMBRE]*
+*Author: Laura Arias*
 
-[ESCENARIO]
+I want to receive personalised notifications when new listings on topics I'm interested in are posted (Receiving notification and opening to listings). 
 
 ## FS 8
-*Author: [NOMBRE]*
+*Author: Laura Arias*
 
-[ESCENARIO]
+Given I'm not looking for a particular text but rather something that catches my eye, I want to filter text listings by topics and price, so I can quickly find items that interest me and are within my budget (Using the filter options on the marketplace).
 
 ## FS 9
-*Author: [NOMBRE]*
+*Author: Nicolás Londoño*
 
-[ESCENARIO]
+Given that I have active listings, I want to receive notifications when a buyer sends me a message, so I can respond quickly and not miss out on a sales opportunity (Receiving notifications and opening the messaging feature).
 
 ## FS 10
-*Author: [NOMBRE]*
+*Author: Nicolás Londoño*
 
-[ESCENARIO]
+Given that I have previously purchased texts within the app, I want to see a list of all the items I've bought in the past, so I can leave a review for a seller (Navigating to purchase history and adding a review).
 
 ## FS 11
 *Author: [NOMBRE]*
