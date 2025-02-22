@@ -458,7 +458,7 @@ Given that I have previously purchased texts within the app, I want to see a lis
 | System Reaction | The system requires identity verification through multi-factor authentication (e.g., OTP, security questions) before allowing a password reset. |
 
 ## QS 7
-| *Author: [NOMBRE]* | QS 7 |
+| *Author: Laura Arias* | QS 7 |
 |--------------------|------|
 | Scenario Name |  |
 | Quality Attributes |  |
@@ -467,13 +467,13 @@ Given that I have previously purchased texts within the app, I want to see a lis
 | System Reaction |  |
 
 ## QS 8
-| *Author: [NOMBRE]* | QS 8 |
+| *Author: Laura Arias* | QS 8 |
 |--------------------|------|
-| Scenario Name |  |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |  |
+| Scenario Name | Resizing Based on Screen Size and Current Display |
+| Quality Attributes | Responsiveness, Usability |
+| App Status and Context | The app is open, displaying one of its views and the elements available in it |
+| Changes in the Context | The user is making use of the app from different devices with different screen sizes, or changing the display size within the same device |
+| System Reaction | The system is able to adapt to the available size and adjusts itself to fit accordingly without disturbing the order or functionality of the elements |
 
 ## QS 9
 | *Author: [NOMBRE]* | QS 9 |
