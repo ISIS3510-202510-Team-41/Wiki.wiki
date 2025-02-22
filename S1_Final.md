@@ -182,6 +182,8 @@ Our platform transforms the way used books are bought and sold by creating a tru
 
 ## Analytics Persona
 
+![Analytics Persona](https://github.com/user-attachments/assets/d8e7ef92-398e-4c77-982c-997f01ac5040)
+
 </details>
 
 
