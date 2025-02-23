@@ -496,22 +496,22 @@ As a user who wants to buy or sell a book, I want to verify my identity and see 
 | System Reaction |  |
 
 ## QS 11
-| *Author: [NOMBRE]* | QS 11 |
+| *Author: Juan Andres Eslava Tovar* | QS 11 |
 |--------------------|------|
-| Scenario Name |  |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |  |
+| Scenario Name | Wishlist Availability Notification |
+| Quality Attributes | Responsiveness, Availability, Notification System |
+| App Status and Context | A user has added a book to their wishlist and is waiting for it to become available. |
+| Changes in the Context |  A new listing matching the book's title and edition appears in the marketplace. |
+| System Reaction | The system immediately sends a push notification and email alert to the user, ensuring they are informed in real time and can act quickly to secure the book. |
 
 ## QS 12
-| *Author: [NOMBRE]* | QS 12 |
+| *Author: Juan Andrés Eslava Tovar* | QS 12 |
 |--------------------|------|
-| Scenario Name |  |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |  |
+| Scenario Name | Verified User Authentication |
+| Quality Attributes | Security, Trust, User Experience |
+| App Status and Context | A user is trying to complete the identity verification process before selling or buying books. |
+| Changes in the Context | The user uploads an official ID and submits verification details, but the system detects a mismatch in information. |
+| System Reaction | The system flags the verification attempt, requests additional validation, like a real-time selfie, and temporarily limits transactions until the identity is confirmed, ensuring security for all  users.  |
 
 </details>
 
