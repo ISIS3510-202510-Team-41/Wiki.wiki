@@ -180,11 +180,11 @@ Our platform transforms the way used books are bought and sold by creating a tru
 
 
 ## Prospective Persona 3
-
+*Authors: Jeronimo Vargas Rendon - Juan Esteban López Ulloa*
 ![PERSONA3](https://github.com/user-attachments/assets/26147848-4099-4148-b06b-2fbce6ee47b3)
 
 ## Analytics Persona
-
+*Author: Laura Arias*
 ![Analytics Persona](https://github.com/user-attachments/assets/d8e7ef92-398e-4c77-982c-997f01ac5040)
 
 </details>
