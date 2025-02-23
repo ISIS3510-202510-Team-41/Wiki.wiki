@@ -522,7 +522,7 @@ As a user who wants to buy or sell a book, I want to verify my identity and see 
 </details>
 
 # Ethics Video
-[LINK AL VIDEO]
+[OneDrive Video File](https://uniandes-my.sharepoint.com/:v:/g/personal/l_ariasf_uniandes_edu_co/EZkuWKzNSwZKvRwM5uqf39cBwhj-R9w80i4hF43vsTQH1Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=J9hqsr)
 
 # Contributions
 Team contributions can be noticed by looking at the *Author* and *Authors* tags for each section on this page. Whatever element does not have a specified author was discussed and developed as a group, hence authorship is divided amongst the six members.
