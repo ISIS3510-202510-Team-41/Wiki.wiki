@@ -484,22 +484,22 @@ As a user who wants to buy or sell a book, I want to verify my identity and see 
 | System Reaction | The system is able to adapt to the available size and adjusts itself to fit accordingly without disturbing the order or functionality of the elements |
 
 ## QS 9
-| *Author: [NOMBRE]* | QS 9 |
+| *Author: Nicolás Londoño* | QS 9 |
 |--------------------|------|
-| Scenario Name |  |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |  |
+| Scenario Name | Secure payment |
+| Quality Attributes | Security |
+| App Status and Context | The user is ready to pay for their order. |
+| Changes in the Context | The users presses the pay button. |
+| System Reaction | The system is able to hold a secure connection while the user is inputing their payment information and personal details. |
 
 ## QS 10
-| *Author: [NOMBRE]* | QS 10 |
+| *Author: Nicolás Londoño* | QS 10 |
 |--------------------|------|
-| Scenario Name |  |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |  |
+| Scenario Name | Order saving |
+| Quality Attributes | Usability |
+| App Status and Context | The user has an order ready to purchase. |
+| Changes in the Context | The phone goes offline. |
+| System Reaction | The system should be able to locally store the cart information and eventually retrieve it to save the order. |
 
 ## QS 11
 | *Author: Juan Andres Eslava Tovar* | QS 11 |
