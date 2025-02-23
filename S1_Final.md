@@ -13,7 +13,7 @@ This inefficient system results in wasted resources, increased expenses for stud
 For the solution, we are opting to create a user-centred marketplace where everyone at campus can buy, sell and trade books. For this, we will build an app capable of posting books, handling transactions and managing user libraries. We will also include data processing to handle book recommendations and user reviews. Users will be able to upload detailed information about each book, including its condition, edition, and any helpful annotations or supplementary materials included. The platform will incorporate secure payment processing and a rating system for buyers and sellers to build trust within the community. The app will also count with analytics. Usage data can be useful for the university's library as it can provide insight in which topics and authors are most requested and traded.
 
 ## Revenue Model
-Our platform plans to use two main revenue models to sustain itself. These models are the ones that align the most with our purpose and what we wish to offer.
+Our platform plans to use two main revenue models to sustain itself. These models are the ones that align the most with our purpose and what we wish to offer. In addition, we consider how the data we collect through our app can also interest third-party businesses and, in return, be of interest to us.
 
 ### In-app Advertising
 One of the most direct ways of bringing funding in general for mobile applications is the use of in-app advertisements. By implementing elements such as banner ads or native ads we can count on this income without interfering too much with the users while navigating the platform. Providing ad spaces that reach university audiences can attract brands and businesses with a special interest in engagement from this demographic. In addition, we can make these ads a personalized experience for each user, showing content based on their usual activity and interests.
@@ -21,6 +21,9 @@ One of the most direct ways of bringing funding in general for mobile applicatio
 ### Commission for a Service
 More in line with the actual workings of our app, our main source of income will come in the way of commissions per service. Since we're acting as a textbook marketplace, charging a small fee per sale to the sellers is a clear path for funding. 
 Acting as a trusted intermediary, it ensures secure transactions between buyers and sellers, with a commission deducted from every successful transaction.
+
+### Data monetization
+Since we collect data on textbooks, we could offer information regarding book demand, attractive prices, etc. to places such as stores and libraries. The trends we're able to document and provide can help them make decisions on what's best for their own objectives and, in the case of stores, what could bring *them* a higher income.
 
 
 ## Value Proposal
