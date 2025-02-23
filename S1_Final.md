@@ -296,11 +296,11 @@ Our platform transforms the way used books are bought and sold by creating a tru
 ## Type 4
 
 ### BQ 4.1
-*Author: Jeronimo Vargas Rendon*
+*Author: Laura Arias*
 
-**Question:** How can we leverage data on book demand, trading patterns, and student preferences to create partnerships with publishers or local bookstores for targeted offers and discounts?
+**Question:** What's the price distribution of books concerning their amount of sales, per topic?
 
-**Rationale:** This question fits under benefits from data because it explores how the business can extract value from user generated insights. By analysing demand trends and trading patterns, the platform can establish strategic partnerships.
+**Rationale:** This question provides relevant information since we can better understand our market and build strategies around these trends. Additionally, we could use this to provide guidelines for our users and increase the chance of a successful purchase, ensuring a greater income for us.
 
 ### BQ 4.2
 *Author: Nicolás Londoño*
