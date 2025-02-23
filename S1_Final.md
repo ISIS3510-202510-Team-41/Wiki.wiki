@@ -390,14 +390,14 @@ Given that I have active listings, I want to receive notifications when a buyer 
 Given that I have previously purchased texts within the app, I want to see a list of all the items I've bought in the past, so I can leave a review for a seller (Navigating to purchase history and adding a review).
 
 ## FS 11
-*Author: [NOMBRE]*
+*Author: Juan Andres Eslava Tovar*
 
-[ESCENARIO]
+As a user who is searching for a book, I want to add books to a wishlist so that I can track availability and receive notifications when they become available.
 
 ## FS 12
-*Author: [NOMBRE]*
+*Author: Juan Andres Eslava Tovar*
 
-[ESCENARIO]
+As a user who wants to buy or sell a book, I want to verify my identity and see verified sellers/buyers so that I can feel more secure in my transactions.
 
 </details>
 
