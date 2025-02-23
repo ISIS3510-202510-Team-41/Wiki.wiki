@@ -334,7 +334,8 @@ Our platform transforms the way used books are bought and sold by creating a tru
 <summary><h1> VD Map </h1></summary>
 <be>
 
-![VD-MAP2 drawio](https://github.com/user-attachments/assets/d4819c69-fdd2-4097-955c-31d489a71711)
+![VD-MAP2 drawio](https://github.com/user-attachments/assets/57d88b5d-c7f0-4c71-9e12-3d84f25caf02)
+
 
 
 </details>
