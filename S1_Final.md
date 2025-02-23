@@ -467,11 +467,11 @@ As a user who wants to buy or sell a book, I want to verify my identity and see 
 ## QS 7
 | *Author: Laura Arias* | QS 7 |
 |--------------------|------|
-| Scenario Name |  |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |  |
+| Scenario Name | Efficient Notifications System |
+| Quality Attributes | Performance, Reliability, Responsiveness |
+| App Status and Context | The user has enabled notifications for text listings and topics of interest |
+| Changes in the Context | Multiple events trigger notifications at the same time |
+| System Reaction | The app sends notifications promptly without delay or overload, ensuring the user receives relevant alerts in an organized, non-intrusive way |
 
 ## QS 8
 | *Author: Laura Arias* | QS 8 |
