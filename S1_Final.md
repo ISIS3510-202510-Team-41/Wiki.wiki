@@ -287,11 +287,11 @@ Our platform transforms the way used books are bought and sold by creating a tru
 **Rationale:** This question helps identify underused features to optimize the app’s functionality. By analyzing user engagement data, the development team can decide whether to improve, replace, or remove these features to enhance usability and efficiency.
 
 ### BQ 3.4
-*Author: Jeronimo Vargas Rendon*
+*Author: Laura Arias*
 
-**Question:** Should we add a built-in messaging feature that allows buyers and sellers to negotiate directly, and how might it impact transaction completion rates? 
+**Question:** What percentage of successful purchases are made after the buyer messages the seller?
 
-**Rationale:** A messaging feature could reduce friction by letting users clarify book details or negotiate prices in real time. Analyzing its impact on completion rates and user satisfaction will help decide whether this feature is worth implementing.
+**Rationale:** This question not only allows us to see how much the messaging feature is used in relation to sales on our app but also helps us identify how useful it is in the process of making a purchase. With this information, we can make decisions over whether the feature is helpful, needs improvement or is even needed at all.
 
 ## Type 4
 
@@ -303,11 +303,11 @@ Our platform transforms the way used books are bought and sold by creating a tru
 **Rationale:** This question fits under benefits from data because it explores how the business can extract value from user generated insights. By analysing demand trends and trading patterns, the platform can establish strategic partnerships.
 
 ### BQ 4.2
-*Author: Jeronimo Vargas Rendon*
+*Author: Nicolás Londoño*
 
-**Question:** How can we use historical price data and past sales to recommend optimal listing prices for sellers?
+**Question:** Which books or topics have been searched the most over a specific period of time?
 
-**Rationale:** By analyzing trends in successful transactions, the platform can suggest data-driven prices, helping sellers list books at competitive rates.
+**Rationale:** By analyzing trends in specific titles or topics, we can later offer this information to publishers, bookstores, or university libraries so they can have a clearer view of what's in demand.
 
 ## Type 5
 
@@ -513,7 +513,7 @@ As a user who wants to buy or sell a book, I want to verify my identity and see 
 | Quality Attributes | Security, Trust, User Experience |
 | App Status and Context | A user is trying to complete the identity verification process before selling or buying books. |
 | Changes in the Context | The user uploads an official ID and submits verification details, but the system detects a mismatch in information. |
-| System Reaction | The system flags the verification attempt, requests additional validation, like a real-time selfie, and temporarily limits transactions until the identity is confirmed, ensuring security for all  users.  |
+| System Reaction | The system flags the verification attempt, requests additional validation, like a real-time selfie, and temporarily limits transactions until the identity is confirmed, ensuring security for all users.  |
 
 </details>
 
