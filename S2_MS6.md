@@ -17,3 +17,6 @@
 
 ## UI Prototype
 [LINK A FIGMA]
+
+## Navigational Patterns
+[EXPLICACIÓN DE LOS PATRONES DE NAVEGACIÓN]
