@@ -16,7 +16,7 @@
 [MUESTRAS DE LOS ÍCONOS E IMÁGENES]
 
 ## UI Prototype
-[LINK A FIGMA]
+https://www.figma.com/design/aVvdacY1csoZapWeirliLC/Bookyo?node-id=0-1&t=KkzoM7NQxuP8N8w3-1
 
 ## Navigational Patterns
 [EXPLICACIÓN DE LOS PATRONES DE NAVEGACIÓN]
