@@ -25,8 +25,8 @@ Our solution offers a unique value proposition by combining affordability, susta
 
 ## Icons and Images
 ### Logos
-<img src="https://github.com/user-attachments/assets/60b03cac-2361-4eb9-80e4-9360419598d8" width="512">
-<img src="https://github.com/user-attachments/assets/28747b8d-1fda-493b-838b-2b959f6f685b" width="512">
+<img src="https://github.com/user-attachments/assets/60b03cac-2361-4eb9-80e4-9360419598d8" width="488">
+<img src="https://github.com/user-attachments/assets/28747b8d-1fda-493b-838b-2b959f6f685b" width="488">
 
 ## UI Prototype
 https://www.figma.com/design/aVvdacY1csoZapWeirliLC/Bookyo?node-id=0-1&t=KkzoM7NQxuP8N8w3-1
