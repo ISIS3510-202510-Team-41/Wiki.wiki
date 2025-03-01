@@ -32,4 +32,25 @@ Our solution offers a unique value proposition by combining affordability, susta
 https://www.figma.com/design/aVvdacY1csoZapWeirliLC/Bookyo?node-id=0-1&t=KkzoM7NQxuP8N8w3-1
 
 ## Navigational Patterns
-[EXPLICACIÓN DE LOS PATRONES DE NAVEGACIÓN]
+Main Navigation Tabs (Bottom Row):
+
+*Home:* 
+
+Features content browsing functionality with a "Browse Books" button
+Publish: Shows a content upload interface with fields for images, title, author, and price
+Library: Displays a grid of content items with title and author information
+Listings: Shows published items with pricing information
+Notifications: Lists recent alerts or messages
+
+
+*Navigation Pattern:*
+
+The app uses a bottom tab bar navigation (visible in each screen of the bottom row) with 5 icons
+Each main section has its own dedicated screen
+The interface follows a standard mobile pattern with primary actions at the bottom for easy thumb access
+
+
+*Hierarchical Structure:*
+
+User authentication must be completed before accessing the main functionality
+The main navigation appears to be non-hierarchical (flat), allowing users to switch between major sections directly
