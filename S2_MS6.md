@@ -32,7 +32,6 @@ Our solution offers a unique value proposition by combining affordability, susta
 https://www.figma.com/design/aVvdacY1csoZapWeirliLC/Bookyo?node-id=0-1&t=KkzoM7NQxuP8N8w3-1
 
 ## Navigational Patterns
-Main Navigation Tabs (Bottom Row):
 
 *Home:* 
 
