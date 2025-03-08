@@ -4,6 +4,7 @@ Our solution offers a unique value proposition by combining affordability, susta
 # UI/UX Design
 
 ## Colour Palette
+<img src="https://github.com/user-attachments/assets/82c44b2a-9616-47c2-b168-5d040ac1ca69" width="721">
 
 ### Rationale
 
