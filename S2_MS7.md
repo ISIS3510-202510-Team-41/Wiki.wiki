@@ -7,12 +7,43 @@ Our solution offers a unique value proposition by combining affordability, susta
 <img src="https://github.com/user-attachments/assets/82c44b2a-9616-47c2-b168-5d040ac1ca69" width="721">
 
 ### Rationale
+**Black and White:** We didn't choose to use straight black or straight white so that our application could visually present fewer issues related to contrast or accessibility.
+
+**Green:** As part of our main brand colours we included green to refer to the selling aspect of our services. The colour is often also associated with nature and workings that are clean for the environment. Since we're working partially to reduce book waste, associating a colour that's often used in ecological contexts is helpful.
+
+**Blue:** Blue comes in as a representative of the buy aspect of our app. The colour is not only associated with intelligence and logic—which relate to our uni textbook focus—, but also transmits loyalty, trustworthiness, reliability and security. All these qualities are incredible to have as a marketplace.
+
+**Brown-orange:** This is meant as a callback to leather and how older books could be found to be bound in brownish leather. The colour is also associated with stability, honesty, organization, and confidence, among others.
+
+**Red:** Lastly, we include red as a relevant part of our palette since we're conscious we need a colour that pops greatly whenever we need our users to pay special attention to something on the screen (e.g, a loss-of-connection warning.
 
 ## Fonts
+### Brand Name & Titles
+[**Parkinsans**](https://fonts.google.com/specimen/Parkinsans)
+
+![image](https://github.com/user-attachments/assets/f63acbff-efd3-44d5-85df-dfa44c0cadfc)
 
 ## Icons and Images
+### Logos
+<img src="https://github.com/user-attachments/assets/60b03cac-2361-4eb9-80e4-9360419598d8" width="488">
+<img src="https://github.com/user-attachments/assets/28747b8d-1fda-493b-838b-2b959f6f685b" width="488">
 
 ## UI Prototype
 https://www.figma.com/design/aVvdacY1csoZapWeirliLC/Bookyo?node-id=0-1&t=KkzoM7NQxuP8N8w3-1
 
 ## Navigational Patterns
+
+*Home:* 
+
+Features content browsing functionality with a "Browse Books" button
+Publish: Shows a content upload interface with fields for images, title, author, and price
+Library: Displays a grid of content items with title and author information
+Listings: Shows published items with pricing information
+Notifications: Lists recent alerts or messages
+
+
+*Navigation Pattern:*
+
+The app uses a bottom tab bar navigation (visible in each screen of the bottom row) with 5 icons
+Each main section has its own dedicated screen
+The interface follows a standard mobile pattern with primary actions at the bottom for easy thumb access
