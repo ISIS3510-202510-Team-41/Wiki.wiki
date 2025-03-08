@@ -45,14 +45,12 @@ For our icons, we opt to use rounded minimalist symbols such as the ones above. 
 ***Home:*** 
 
 Features content browsing functionality with a "Browse Books" button
-Publish: Shows a content upload interface with fields for images, title, author, and price
-Library: Displays a grid of content items with title and author information
-Listings: Shows published items with pricing information
-Notifications: Lists recent alerts or messages
+- Publish: Shows a content upload interface with fields for images, title, author, and price
+- Library: Displays a grid of content items with title and author information
+- Listings: Shows published items with pricing information
+- Notifications: Lists recent alerts or messages
 
 
 ***Navigation Pattern:***
 
-The app uses a bottom tab bar navigation (visible in each screen of the bottom row) with 5 icons
-Each main section has its own dedicated screen
-The interface follows a standard mobile pattern with primary actions at the bottom for easy thumb access
+The app uses a bottom tab bar navigation (visible in each screen of the bottom row) with 5 icons. Each main section has its own dedicated screen, and the interface follows a standard mobile pattern with primary actions at the bottom for easy thumb access. The shopping cart button is placed on the top-right corner, as it's common and will easily feel familiar to the users.
