@@ -7,7 +7,7 @@ Our solution offers a unique value proposition by combining affordability, susta
 <img src="https://github.com/user-attachments/assets/82c44b2a-9616-47c2-b168-5d040ac1ca69" width="721">
 
 ### Rationale
-**Black and White:** We didn't choose to use straight black or straight white so that our application could visually present fewer issues related to contrast or accessibility.
+**Black and White:** We didn't choose to use straight black or straight white so that our application could visually present fewer issues related to contrast or accessibility. These will be used for both texts and backgrounds, depending on the themes and the colours surrounding the texts.
 
 **Green:** As part of our main brand colours we included green to refer to the selling aspect of our services. The colour is often also associated with nature and workings that are clean for the environment. Since we're working partially to reduce book waste, associating a colour that's often used in ecological contexts is helpful. Within the app, it will be used for buttons in certain sections (such as login/registration)
 
@@ -27,6 +27,8 @@ Our solution offers a unique value proposition by combining affordability, susta
 ### Logos
 <img src="https://github.com/user-attachments/assets/60b03cac-2361-4eb9-80e4-9360419598d8" width="400">
 <img src="https://github.com/user-attachments/assets/28747b8d-1fda-493b-838b-2b959f6f685b" width="400">
+
+The identity of our brand. As explained before, we decided to have three main colours, which would represent the principal aspects of our app (sell, buy, books). We took advantage of the fact that our chosen name includes exactly three 'o's to include our colours in a representative way that works for both our lettermark and wordmark.
 
 ### Icons
 ![image](https://github.com/user-attachments/assets/82144c21-6457-4e7c-85d9-c8c47e791db9)
