@@ -25,8 +25,8 @@ Our solution offers a unique value proposition by combining affordability, susta
 
 ## Icons and Images
 ### Logos
-<img src="https://github.com/user-attachments/assets/60b03cac-2361-4eb9-80e4-9360419598d8" width="488">
-<img src="https://github.com/user-attachments/assets/28747b8d-1fda-493b-838b-2b959f6f685b" width="488">
+<img src="https://github.com/user-attachments/assets/60b03cac-2361-4eb9-80e4-9360419598d8" width="400">
+<img src="https://github.com/user-attachments/assets/28747b8d-1fda-493b-838b-2b959f6f685b" width="400">
 
 ### Icons
 ![image](https://github.com/user-attachments/assets/82144c21-6457-4e7c-85d9-c8c47e791db9)
