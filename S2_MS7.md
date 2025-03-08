@@ -36,11 +36,13 @@ The identity of our brand. As explained before, we decided to have three main co
 For our icons, we opt to use rounded minimalist symbols such as the ones above. This way we have a display that doesn't feel overly saturated and we help our app feel modern and polished without needing to invest too much of the UI.
 
 ## UI Prototype
-https://www.figma.com/design/aVvdacY1csoZapWeirliLC/Bookyo?node-id=0-1&t=KkzoM7NQxuP8N8w3-1
+*Click on the image to be redirected to Figma*
+
+[![figma](https://github.com/user-attachments/assets/4df89de9-f473-4247-8245-670aab2e20a5)](https://www.figma.com/design/aVvdacY1csoZapWeirliLC/Bookyo?node-id=0-1&t=KkzoM7NQxuP8N8w3-1)
 
 ## Navigational Patterns
 
-*Home:* 
+***Home:*** 
 
 Features content browsing functionality with a "Browse Books" button
 Publish: Shows a content upload interface with fields for images, title, author, and price
@@ -49,7 +51,7 @@ Listings: Shows published items with pricing information
 Notifications: Lists recent alerts or messages
 
 
-*Navigation Pattern:*
+***Navigation Pattern:***
 
 The app uses a bottom tab bar navigation (visible in each screen of the bottom row) with 5 icons
 Each main section has its own dedicated screen
