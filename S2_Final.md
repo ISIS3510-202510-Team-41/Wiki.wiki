@@ -76,7 +76,7 @@ The following are the BQs we implemented for this sprint
 
 
 # Ethics Video
-[LINK DEL VIDEO]
+[OneDrive Video File](https://uniandes-my.sharepoint.com/:v:/g/personal/l_ariasf_uniandes_edu_co/EXqp-UVtwEhOlvDGGnZTjswBDsIvuNIwlOG0i4C5RkjUKg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bFDwzL)
 
 # Contributions
 ### Kotlin
