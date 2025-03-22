@@ -38,13 +38,10 @@ The following are the BQs we implemented for this sprint
 
 **Rationale:** Tracking DAU/MAU and retention rates provides insights into user engagement and growth. From a technical standpoint, it indicates infrastructure demands; from a business perspective, it measures the platform’s health and long term viability.
 
-# Analytics Pipeline (AP)
-[DIAGRAMA DEL ANALYTICS STACK/PIPELINE]
-
-[DESRIPCIÓN]
 
 # Architectural Design (AD)
-[LOS DIAGRAMAS QUE TOQUE]
+![WhatsApp Image 2025-03-21 at 20 39 30_5ab71ea9](https://github.com/user-attachments/assets/f6abd716-44ad-48f9-92f0-74e6fbf00f29)
+
 
 # Implemented Features (IF)
 
