@@ -51,25 +51,40 @@ The following are the BQs we implemented for this sprint
 ## Authentication (Register/Login)
 >*Answers to: 1 functionality that allows user authentication*
 
-[IMAGENES]
+![Screenshot_20250321_234606_Bookyo](https://github.com/user-attachments/assets/f4b4534b-ee15-466e-9ad1-ab6d1f09796a)
+![Screenshot_20250321_234614_Bookyo](https://github.com/user-attachments/assets/0a1a6250-e7ea-4d8e-b69e-6a72fbf02d82)
+![Screenshot_20250321_234633_Bookyo](https://github.com/user-attachments/assets/2c0fe73e-4b5d-4b3e-a490-d820d91a6b9f)
+![Screenshot_20250321_234620_Bookyo](https://github.com/user-attachments/assets/4c593245-d8bf-4149-aeb3-33fc2d05a0ec)
+![Screenshot_20250321_235002_Bookyo](https://github.com/user-attachments/assets/a9b2c62f-cb9c-4489-82e5-723c46d2919f)
+
 
 ## Publish
 >*Answers to: 1 functionality that uses at least one sensor in the phone - 1 functionality that is context aware - 1 functionality that uses external service*
 
-[IMAGENES]
+![Screenshot_20250321_234016_Bookyo](https://github.com/user-attachments/assets/c9aa8db2-f585-40f1-9f23-23b571692ac3)
+
 
 ## Notifications
 >*Answers to: 1 functionality that answers type 2 questions - 1 functionality that is context aware - 1 functionality that uses external service*
 
-[IMAGENES]
+![Screenshot_20250321_234021_Bookyo](https://github.com/user-attachments/assets/10a96853-ea27-488f-9f16-a200c237d364)
 
 ## Home Recommendations
 >*Answers to: 1 functionality that is considered a smart feature*
 
-[IMAGENES]
+![Screenshot_20250321_234029_Bookyo](https://github.com/user-attachments/assets/4171e22f-2eeb-41c1-a4f7-54b7e4fd1380)
+
 
 # Ethics Video
 [LINK DEL VIDEO]
 
 # Contributions
-[CONTRIBUCIONES]
+### Kotlin
+- **Login/Registration:** Nicolás Londoño
+- **Publish/Notifications:** Laura Arias
+- **Home:** Juan Esteban López
+
+### Flutter
+- **Login/Registration:** Jerónimo Vargas
+- **Publish/Notifications:** Alejandro Segura
+- **Home:** Juan Andrés Eslava
