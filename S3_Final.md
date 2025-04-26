@@ -1,6 +1,6 @@
 # Functionalities and Design Details
 ## Eventual Connectivity Strategy
-Bookyo uses an offline-first architecture with AWS Amplify DataStore, allowing users to access Listings, Books, and their Library from local storage when offline. Data is automatically synchronized with the cloud once connectivity is restored, using a last-write-wins conflict strategy. Authentication flows explicitly handle network errors, providing clear feedback if login or registration attempts fail. User profiles are cached locally with SharedPreferences to ensure offline access. Publishing new listings requires an active connection to upload images and create records. This design ensures a fast, resilient, and user-friendly experience even under intermittent network conditions.
+Bookyo uses an offline-first architecture with AWS Amplify DataStore, allowing users to access Listings, Books, and their Library from local storage when offline. Data is automatically synchronized with the cloud once connectivity is restored. Authentication flows explicitly handle network errors, providing clear feedback if login or registration attempts fail. User profiles are cached locally with SharedPreferences to ensure offline access. Publishing new listings requires an active connection to upload images and create records. This design ensures a fast, resilient, and user-friendly experience even under intermittent network conditions.
 ## Flutter - Features Delivered
 ### Authentication
 #### Login View
