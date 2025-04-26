@@ -37,9 +37,11 @@ Bookyo uses an offline-first architecture with AWS Amplify DataStore, allowing u
 - Delete listing functionality.
 
 ### Business Questions (BQs) for Sprint 3
-- BQ 1:
-- BQ 2: 
+#### BQ 1: Type 2 – Direct User Experience Improvement
+- Question: Is detailed information (price, author, and image) correctly available for each listed book in the marketplace?
+- Justification: In Bookyo, the completeness of information in each listing directly impacts user trust and purchase decisions. Showing key details like price, author, and cover image improves the browsing experience and encourages engagement. This was implemented by navigating to the Book Detail View when tapping a listing, where all relevant information is displayed clearly.
 
+- BQ 2: 
 ### Eventual Connectivity Strategy
 - We use AWS Amplify DataStore for eventual connectivity.
 - Data related to published books (Listings) and registered books is synchronized automatically.
