@@ -146,5 +146,4 @@ The carousel uses pictures of books that might be of interest to the user. As th
 Firebase: https://appdistribution.firebase.dev/i/7826dc552e5c681e
 
 # Ethics Video
-
-[OneDrive link](https://uniandes-my.sharepoint.com/:v:/g/personal/l_ariasf_uniandes_edu_co/EUjZAWK2q35CrkEdaJPTeWEBraGko4XyU5WNsgFEylpLOQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=RqPbnw)
+[OneDrive Video File](https://uniandes-my.sharepoint.com/:v:/g/personal/l_ariasf_uniandes_edu_co/EUjZAWK2q35CrkEdaJPTeWEBraGko4XyU5WNsgFEylpLOQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=RqPbnw)
