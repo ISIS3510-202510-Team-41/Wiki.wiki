@@ -2,7 +2,7 @@
 
 This document presents the implementation and design details of Sprint 3.
 
----
+
 
 # 1. Features from Sprint 2
 
