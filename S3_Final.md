@@ -36,6 +36,18 @@ Bookyo uses an offline-first architecture with AWS Amplify DataStore, allowing u
 - Edit button (pending implementation).
 - Delete listing functionality.
 
+#### Notifications View
+- Notifies users when a book has been created.
+- Notifies the user when a book that he published is sold.
+- Notifies the user who purchased the book when the book is shipped.
+- Notifies the seller when the book reaches the buyer.
+
+#### Publishing View
+- Allows users to create books
+- Access to the camera to take a picture of the book that will be uploaded to the application.
+- Access to the device's photos to upload a photo in case you have a photo of the book in your camera roll.
+- Displays a confirmation message if the book was uploaded successfully or an error message if it was not uploaded.
+
 ### Business Questions (BQs) for Sprint 3
 #### BQ 1: Type 2 – Direct User Experience Improvement
 - Question: Is detailed information (price, author, and image) correctly available for each listed book in the marketplace?
