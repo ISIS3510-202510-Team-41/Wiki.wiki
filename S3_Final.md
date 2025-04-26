@@ -52,7 +52,9 @@ Bookyo uses an offline-first architecture with AWS Amplify DataStore, allowing u
 #### BQ 1: Type 2 – Direct User Experience Improvement
 - Question: Is detailed information (price, author, and image) correctly available for each listed book in the marketplace?
 - Justification: In Bookyo, the completeness of information in each listing directly impacts user trust and purchase decisions. Showing key details like price, author, and cover image improves the browsing experience and encourages engagement. This was implemented by navigating to the Book Detail View when tapping a listing, where all relevant information is displayed clearly.
-#### BQ 2: 
+#### BQ 2: Type 1 – App’s Telemetry
+Question: Is the book publishing process completed successfully at least 95% of the time?
+Justification: In Bookyo, a reliable publishing flow is essential for user satisfaction and content growth. This question helps measure the stability of the publishing process, identifying errors or failures during image uploads or data saving, which are critical for maintaining trust and engagement in the app.
 
 ### Eventual Connectivity Strategy
 - We use AWS Amplify DataStore for eventual connectivity.
