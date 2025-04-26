@@ -130,7 +130,7 @@ Data is always first loaded from local storage, then synchronized in the backgro
 - BQ 3: 
 
 ### Caching Strategy
-- The carousel uses pictures of books that might be of interest to the user. As this is on the home screen and there are few books, it may be required bsatsnte so it is stored in cache using glide.
+The carousel uses pictures of books that might be of interest to the user. As this is on the home screen and there are few books, it may be required bsatsnte so it is stored in cache using glide.
 
 ### Multi-threading Strategies
 - For multithreding, kotlin corrutines were used to generate worker threads while the main thread is in charge of painting on the screen.
