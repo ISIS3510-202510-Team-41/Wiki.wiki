@@ -1,5 +1,4 @@
-# Sprint 3 - Deliverable Overview
-
+# Sprint 3
 # Functionalities and Design Details
 ## Flutter - Features Delivered
 ### Authentication
@@ -64,7 +63,7 @@ All network and storage operations (login, fetching books, verifying email, publ
 - User Libraries
 Data is always first loaded from local storage, then synchronized in the background when online. Additional manual local caching of user profile with SharedPreferences further enhances offline access.
 
-# 10. APK Delivery and Test Device
+# 10. APK Delivery 
 
 
 # 11. Ethics Video
