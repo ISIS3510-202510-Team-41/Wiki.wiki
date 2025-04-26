@@ -130,6 +130,7 @@ Data is always first loaded from local storage, then synchronized in the backgro
 # APK Delivery 
 ## Flutter
 [Flutter Bookyo APK](https://uniandes-my.sharepoint.com/:f:/g/personal/j_vargasr2_uniandes_edu_co/EnFmlLOcGDREhVN0_ePwPUIBOhHi25mjnhNhv1axOAK9EQ?e=jfhzKD)
+
 Firebase: https://appdistribution.firebase.dev/i/7826dc552e5c681e
 
 # Ethics Video
