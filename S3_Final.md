@@ -129,6 +129,13 @@ Data is always first loaded from local storage, then synchronized in the backgro
 - BQ 2: 
 - BQ 3: 
 
+### Caching Strategy
+- The carousel uses pictures of books that might be of interest to the user. As this is on the home screen and there are few books, it may be required bsatsnte so it is stored in cache using glide.
+
+### Multi-threading Strategies
+- For multithreding, kotlin corrutines were used to generate worker threads while the main thread is in charge of painting on the screen.
+- There are tasks that are performed asynchronously with suspended functions which also helps performance.
+
 # APK Delivery 
 ## Flutter
 [Flutter Bookyo APK](https://uniandes-my.sharepoint.com/:f:/g/personal/j_vargasr2_uniandes_edu_co/EnFmlLOcGDREhVN0_ePwPUIBOhHi25mjnhNhv1axOAK9EQ?e=jfhzKD)
