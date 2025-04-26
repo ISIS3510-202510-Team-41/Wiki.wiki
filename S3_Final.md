@@ -135,8 +135,8 @@ Data is always first loaded from local storage, then synchronized in the backgro
 - Rationale: This question provides relevant information since we can better understand our market and build strategies around these trends. Additionally, we could use this to provide guidelines for our users and increase the chance of a successful purchase, ensuring a greater income for us.
 
 #### BQ 3: Type 4 - Benefits from data
-- Question: 
-- Rationale:
+- Question: Which books have been interacted with the most over a specific time period?
+- Rationale: By analyzing trends in specific titles or topics, we can later offer this information to publishers, bookstores, or university libraries so they can have a clearer view of what's in demand.
 
 ### Caching Strategy
 The carousel uses pictures of books that might be of interest to the user. As this is on the home screen and there are few books, it may be required bsatsnte so it is stored in cache using glide.
