@@ -125,7 +125,10 @@ Data is always first loaded from local storage, then synchronized in the backgro
 - Displays a confirmation message if the book was uploaded successfully or an error message if it was not uploaded.
 
 ### Business Questions (BQs) for Sprint 3
+#### BQ 1: Type 2 – Direct User Experience Improvement
 - BQ 1: On average, how many different price options for the same book are presented to the user during their browsing experience?
+- This is a Type 2 question because it directly relates to how users interact with the app while browsing books. By knowing how many different price options are shown for the same book, the system can improve the way offers are displayed. This directly impacts the user experience during daily usage and can guide changes that are visible to the user, like simplified listings or clearer deal recommendations.
+
 - BQ 2: 
 - BQ 3: 
 
