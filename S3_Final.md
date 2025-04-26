@@ -1,4 +1,5 @@
 # Functionalities and Design Details
+## Design solutions with eventual connectivity strategies
 ## Flutter - Features Delivered
 ### Authentication
 #### Login View
