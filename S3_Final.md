@@ -76,6 +76,10 @@ Data is always first loaded from local storage, then synchronized in the backgro
 - Input of verification code sent via email.
 - Creation of user profile in backend database after email verification.
 
+#### User Profile View
+- Display user’s full profile (name, email, phone, address).
+- Logout functionality.
+
 
 ### Markeplace
 
@@ -87,7 +91,15 @@ Data is always first loaded from local storage, then synchronized in the backgro
 - Notifies users when a book has been created.
 - Notifies the user when a book that he published is sold.
 - Notifies the user who purchased the book when the book is shipped.
-- Notifies the seller when the book reaches the buyer
+- Notifies the seller when the book reaches the buyer.
+
+#### Search View
+- Tabbed browsing between Listings (published books) and Books (all registered books).
+- Listings Tab
+- View all published Listings.
+- Books Tab
+- View all Books available in the database.
+- Displays thumbnail, title, author, price, and description.
 
 #### Publishing View
 - Allows users to create books
