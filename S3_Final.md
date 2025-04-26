@@ -111,9 +111,9 @@ Data is always first loaded from local storage, then synchronized in the backgro
 - BQ 2: 
 - BQ 3: 
 
-# 10. APK Delivery 
+# APK Delivery 
 
 
-# 11. Ethics Video
+# Ethics Video
 
 [Watch Ethics Video](URL_AQUI)
