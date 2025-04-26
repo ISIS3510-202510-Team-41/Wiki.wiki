@@ -135,6 +135,17 @@ Data is always first loaded from local storage, then synchronized in the backgro
 ### Caching Strategy
 The carousel uses pictures of books that might be of interest to the user. As this is on the home screen and there are few books, it may be required bsatsnte so it is stored in cache using glide.
 
+### Eventual Connectivity Strategy
+- We use AWS Amplify DataStore for eventual connectivity.
+- Data related to published books (Listings) and registered books is synchronized automatically.
+- When offline, the app presents the last known synchronized Listings and Books to the user.
+- Login View handles network failures explicitly by displaying appropriate connection error messages.
+
+### Local Storage Strategy
+#### User Profile Caching on Login:
+After a successful login, user details such as first name, last name, email, phone, and address are stored locally using SharedPreferences.
+This avoids repeated calls to AWS Amplify every time the profile information needs to be accessed, optimizing app responsiveness.
+
 ### Multi-threading Strategies
 - For multithreding, kotlin corrutines were used to generate worker threads while the main thread is in charge of painting on the screen.
 - There are tasks that are performed asynchronously with suspended functions which also helps performance.
