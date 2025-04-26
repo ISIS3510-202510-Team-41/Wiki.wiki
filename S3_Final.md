@@ -1,4 +1,3 @@
-# Sprint 3
 # Functionalities and Design Details
 ## Flutter - Features Delivered
 ### Authentication
