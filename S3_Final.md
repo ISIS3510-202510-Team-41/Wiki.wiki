@@ -125,7 +125,7 @@ Data is always first loaded from local storage, then synchronized in the backgro
 - Displays a confirmation message if the book was uploaded successfully or an error message if it was not uploaded.
 
 ### Business Questions (BQs) for Sprint 3
-- BQ 1:
+- BQ 1: On average, how many different price options for the same book are presented to the user during their browsing experience?
 - BQ 2: 
 - BQ 3: 
 
