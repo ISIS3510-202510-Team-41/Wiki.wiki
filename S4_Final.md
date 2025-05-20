@@ -40,7 +40,17 @@ Bookyo creates a circular economy around books in the university:
 - Insightful data makes the app smarter over time for both users and stakeholders.
 
 In essence, Bookyo bridges the gap between supply and demand of books on campus with a reliable, secure, and efficient mobile solution.
+</details>
+
+
 <details>
+<summary><h2> Flutter - Micro-Optimization implementation</h1></summary>
+<be
+
+...
+
+</details>
+
 
 <details>
 <summary><h2> Flutter - Features Delivered</h1></summary>
@@ -123,5 +133,15 @@ All network and storage operations (login, fetching books, verifying email, publ
 - User Libraries
 Data is always first loaded from local storage, then synchronized in the background when online. Additional manual local caching of user profile with SharedPreferences further enhances offline access.
 
-<details>
+</details>
 
+
+
+
+<details>
+<summary><h2> Kotlin- Features Delivered</h1></summary>
+<be
+
+...
+
+</details>
