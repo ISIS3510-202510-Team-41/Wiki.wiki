@@ -1,5 +1,9 @@
 # App Implementation and Definition
-##  Value Proposition Bookyo
+
+<details>
+<summary><h2> Value Proposition Bookyo</h1></summary>
+<be>
+
 Bookyo is a student-centered marketplace designed to solve the inefficiencies surrounding the acquisition and resale of books within the university. Our value proposition is based on three pillars: affordability, accessibility, and community trust.
 ### Problem-Solution Fit
 Students currently face high textbook costs, unreliable second-hand sources, and limited library availability. Bookyo offers a centralized, structured, and real-time platform that solves these issues by connecting students directly through verified listings and secure transactions.
@@ -36,6 +40,7 @@ Bookyo creates a circular economy around books in the university:
 - Insightful data makes the app smarter over time for both users and stakeholders.
 
 In essence, Bookyo bridges the gap between supply and demand of books on campus with a reliable, secure, and efficient mobile solution.
+<details>
 
 ## Flutter - Features Delivered
 ### Authentication
