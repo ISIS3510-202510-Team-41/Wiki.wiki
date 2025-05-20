@@ -42,7 +42,10 @@ Bookyo creates a circular economy around books in the university:
 In essence, Bookyo bridges the gap between supply and demand of books on campus with a reliable, secure, and efficient mobile solution.
 <details>
 
-## Flutter - Features Delivered
+<details>
+<summary><h2> Flutter - Features Delivered</h1></summary>
+<be>
+ 
 ### Authentication
 #### Login View
 - User login using AWS Cognito.
@@ -119,3 +122,6 @@ All network and storage operations (login, fetching books, verifying email, publ
 - Books
 - User Libraries
 Data is always first loaded from local storage, then synchronized in the background when online. Additional manual local caching of user profile with SharedPreferences further enhances offline access.
+
+<details>
+
