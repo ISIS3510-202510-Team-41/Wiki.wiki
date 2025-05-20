@@ -1,7 +1,7 @@
 # App Implementation and Definition
 
 <details>
-<summary><h2> Value Proposition Bookyo</h1></summary>
+<summary><h1> Value Proposition Bookyo</h1></summary>
 <be>
 
 Bookyo is a student-centered marketplace designed to solve the inefficiencies surrounding the acquisition and resale of books within the university. Our value proposition is based on three pillars: affordability, accessibility, and community trust.
@@ -44,7 +44,7 @@ In essence, Bookyo bridges the gap between supply and demand of books on campus 
 
 
 <details>
-<summary><h2> Flutter - Micro-Optimization implementation</h1></summary>
+<summary><h1> Flutter - Micro-Optimization implementation</h1></summary>
 <be
 
 ...
@@ -53,9 +53,15 @@ In essence, Bookyo bridges the gap between supply and demand of books on campus 
 
 
 <details>
-<summary><h2> Flutter - Features Delivered</h1></summary>
+<summary><h1> Flutter - Features Delivered</h1></summary>
 <be>
- 
+
+## SPRINT 2 
+### HomeView
+- Vista principal con AppBar, BottomNavigationBar y navegación entre 5 secciones.
+- Usa IndexedStack para mantener el estado de cada vista.
+- Llama a fetchBooks() y fetchPublishedListings() en initState().
+
 ### Authentication
 #### Login View
 - User login using AWS Cognito.
@@ -74,7 +80,16 @@ In essence, Bookyo bridges the gap between supply and demand of books on campus 
 - Display user’s full profile (name, email, phone, address).
 - Logout functionality.
 
-### Marketplace
+### MarketPlace
+#### Publishing View
+- Allows users to create books
+- Access to the camera to take a picture of the book that will be uploaded to the application.
+- Access to the device's photos to upload a photo in case you have a photo of the book in your camera roll.
+- Displays a confirmation message if the book was uploaded successfully or an error message if it was not uploaded.
+
+
+## SPRINT 3 
+### MarketPlace
 #### Search View
 - Tabbed browsing between Listings (published books) and Books (all registered books).
 - Listings Tab
@@ -90,22 +105,44 @@ In essence, Bookyo bridges the gap between supply and demand of books on campus 
 - Edit button (pending implementation).
 - Delete listing functionality.
 
+#### BookDetailView
+- Public view showing details of a listed book.
+- Displays: cover image, title, author, price, and ISBN.
+- Includes Add to Cart and Back buttons.
+- Animated with slide and fade transitions; loads image from S3.
+
 #### Notifications View
 - Notifies users when a book has been created.
 - Notifies the user when a book that he published is sold.
 - Notifies the user who purchased the book when the book is shipped.
 - Notifies the seller when the book reaches the buyer.
 
-#### Publishing View
-- Allows users to create books
-- Access to the camera to take a picture of the book that will be uploaded to the application.
-- Access to the device's photos to upload a photo in case you have a photo of the book in your camera roll.
-- Displays a confirmation message if the book was uploaded successfully or an error message if it was not uploaded.
+
+
+## SPRINT 4 
+### Home
+#### Book Carousel
+- Displayed in the “Browse Books” section.
+- Shows featured listings with image, title, author, and price.
+- Uses CarouselSlider and filters only valid image URLs.
+
+### MarketPlace
+#### UserBookDetailView
+- Management view for books published by the current user.
+- Similar layout to BookDetailView.
+- Buttons: Edit (opens PublishScreen) and Delete (with confirmation dialog).
+
+#### UserLibraryView
+- Lists all books published by the logged-in user.
+- Each card shows cover image, title, author, and price.
+- On tap, opens UserBookDetailView.
+- Automatically refreshes when returning after a deletion.
+
 
 ### Business Questions (BQs) for Sprint 3
 #### BQ 1: Type 2 – Direct User Experience Improvement
-- Question: Is detailed information (price, author, and image) correctly available for each listed book in the marketplace?
-- Rationale: In Bookyo, the completeness of information in each listing directly impacts user trust and purchase decisions. Showing key details like price, author, and cover image improves the browsing experience and encourages engagement. This was implemented by navigating to the Book Detail View when tapping a listing, where all relevant information is displayed clearly.
+- Description:This question evaluates whether every book listed in the marketplace provides complete and essential details such as price, author name, and cover image. Ensuring this information is always visible enhances the user's confidence and simplifies decision-making during browsing.
+- Rationale: In Bookyo, the clarity and completeness of listing details directly influence user engagement. Users are more likely to trust and interact with listings that present accurate metadata. This has been addressed by implementing a dedicated Book Detail View, which is triggered when tapping on any listing. This view consolidates all key information in a visually appealing and accessible format.
 
 #### BQ 2: Type 1 – App’s Telemetry
 - Question: Is the book publishing process completed successfully at least 95% of the time?
@@ -139,7 +176,7 @@ Data is always first loaded from local storage, then synchronized in the backgro
 
 
 <details>
-<summary><h2> Kotlin- Features Delivered</h1></summary>
+<summary><h1> Kotlin- Features Delivered</h1></summary>
 <be
 
 ...
