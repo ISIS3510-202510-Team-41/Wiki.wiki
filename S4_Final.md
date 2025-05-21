@@ -125,9 +125,11 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
      - `VerifyEmailView`
      - `PublishScreen`
    - Debounce delays input-triggered state updates to reduce unnecessary re-renders and visual lag.
-3. **UserProfileView Modularization**:
+3. **UserProfileView and UserLibraryView Modularization**:
    - Refactored loading and loaded profile UI into `_ProfileLoadingInfo` and `_ProfileInfo` widgets.
    - Introduced reusable `InfoTile` component for consistent user data display.
+   - Se modularizó la vista UserLibraryView y se optimizó el uso de Provider con context.select para reducir renders innecesarios y mejorar el 
+     rendimiento en la carga de listados.
 4.  **UX Consistency**:
    - Modified `_HomeScreen` to use context-based navigation for `_onItemTapped`, removing prop dependency.
    - Ensured every major form field across login, registration, verification, and publishing screens benefits from responsive, debounced updates.
