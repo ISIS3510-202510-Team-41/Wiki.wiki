@@ -45,38 +45,31 @@ In essence, Bookyo bridges the gap between supply and demand of books on campus 
 
 <details>
 <summary><h1> Flutter - Micro-Optimization implementation</h1></summary>
-<be
+<be>
 
-### Micro-Optimization: SearchView Input Debounce
+## Micro-Optimization: Preventing `notifyListeners()` During Build Phase
+#### Problem
+While initializing views such as `UserLibraryView` and `HomeView`, we encountered a critical runtime error in Flutter:
 
-####  Problem
-Typing in the search bar triggered an API call for each keystroke, causing:
-- High number of frame rebuilds.
-- Laggy UI response.
-- Unnecessary load on backend.
+This error occurred because our `BooksViewModel` triggered a `notifyListeners()` during the widget's `initState()`. At that moment, the Flutter widget tree was still being built, and the framework does not allow state changes during the build phase.
 
-####  Before Optimization
-- Recorded using **Flutter DevTools – Performance tab**.
-- Observations:
-  - Multiple calls during input.
-  - Frame times above 20ms.
-  - Frequent jank.
+#### Why It Happens
+Calling `notifyListeners()` (or `setState()`) while Flutter is building widgets violates its rendering contract. It leads to inconsistent UI states, skipped builds, or crashes.
 
-![Before Optimization Screenshot](path/to/before.png)
+![image](https://github.com/user-attachments/assets/f2d36c60-954c-4483-9d15-b26ae0f90413)
 
-#### Optimization Applied
-Added a **debounce** mechanism using `Timer` to delay API calls:
+In our case, the problematic code was:
 
+**File:** lib\views\user_library\user_library_view.dart
 ```dart
-Timer? _debounce;
-
-void onSearchChanged(String query) {
-  if (_debounce?.isActive ?? false) _debounce!.cancel();
-  _debounce = Timer(const Duration(milliseconds: 400), () {
-    searchBooks(query);
-  });
-}
+@override
+  void initState() {
+    super.initState();
+    Future.microtask(() {
+      context.read<BooksViewModel>().fetchUserListings();
+    });
 ```
+
 
 
 </details>
