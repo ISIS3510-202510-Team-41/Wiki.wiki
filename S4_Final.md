@@ -47,7 +47,37 @@ In essence, Bookyo bridges the gap between supply and demand of books on campus 
 <summary><h1> Flutter - Micro-Optimization implementation</h1></summary>
 <be
 
-...
+### Micro-Optimization: SearchView Input Debounce
+
+####  Problem
+Typing in the search bar triggered an API call for each keystroke, causing:
+- High number of frame rebuilds.
+- Laggy UI response.
+- Unnecessary load on backend.
+
+####  Before Optimization
+- Recorded using **Flutter DevTools – Performance tab**.
+- Observations:
+  - Multiple calls during input.
+  - Frame times above 20ms.
+  - Frequent jank.
+
+![Before Optimization Screenshot](path/to/before.png)
+
+#### Optimization Applied
+Added a **debounce** mechanism using `Timer` to delay API calls:
+
+```dart
+Timer? _debounce;
+
+void onSearchChanged(String query) {
+  if (_debounce?.isActive ?? false) _debounce!.cancel();
+  _debounce = Timer(const Duration(milliseconds: 400), () {
+    searchBooks(query);
+  });
+}
+```
+
 
 </details>
 
