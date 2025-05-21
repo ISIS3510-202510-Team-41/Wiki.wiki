@@ -115,10 +115,39 @@ In Flutter, calling notifyListeners() in a ChangeNotifier or using setState() in
 In our case, both BooksViewModel and UserLibraryViewModel exposed data such as listings through broad listeners, triggering full rebuilds of the view instead of partial updates.
 
 ### Solution
+1. **Component Refactor**:
+   - Extracted image and detail rendering logic from `BookDetailView` into reusable widgets: `_BookImageSection` and `_BookDetailsSection`.
+   - Simplified UI logic by separating concerns, improving readability and maintainability.
+2. **Debounced Input Handling**:
+   - Added `debounce` mechanism in:
+     - `LoginView`
+     - `RegisterView`
+     - `VerifyEmailView`
+     - `PublishScreen`
+   - Debounce delays input-triggered state updates to reduce unnecessary re-renders and visual lag.
+3. **UserProfileView Modularization**:
+   - Refactored loading and loaded profile UI into `_ProfileLoadingInfo` and `_ProfileInfo` widgets.
+   - Introduced reusable `InfoTile` component for consistent user data display.
+4.  **UX Consistency**:
+   - Modified `_HomeScreen` to use context-based navigation for `_onItemTapped`, removing prop dependency.
+   - Ensured every major form field across login, registration, verification, and publishing screens benefits from responsive, debounced updates.
 
+### Files Updated
+- `book_detail_view.dart`
+- `login_view.dart`
+- `register_view.dart`
+- `verify_email_view.dart`
+- `publish_screen.dart`
+- `user_profile_view.dart`
+- `home_view.dart`
 
 
 #### Benefits
+- Prevents UI jank during fast typing.
+- Avoids redundant widget rebuilds.
+- Provides a smoother user experience by reducing flickers.
+- Enforces modular widget design for better testing and reuse.
+
 
 </details>
 
