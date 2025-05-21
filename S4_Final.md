@@ -110,8 +110,16 @@ While profiling views like BooksTab, ListingsTab, and SearchView, we identified 
 #### Why It Happens
 In Flutter, calling notifyListeners() in a ChangeNotifier or using setState() indiscriminately causes all dependent widgets to rebuild. If the entire tree (e.g., containing multiple tabs or scrollable lists) listens to state changes that only affect a small portion, it results in unnecessary widget builds and redundant repaints.
 
+![image](https://github.com/user-attachments/assets/e4a05408-db1a-4c23-aa54-1559be37a68e)
 
 In our case, both BooksViewModel and UserLibraryViewModel exposed data such as listings through broad listeners, triggering full rebuilds of the view instead of partial updates.
+
+### Solution
+
+
+
+#### Benefits
+
 </details>
 
 
