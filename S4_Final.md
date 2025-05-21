@@ -69,7 +69,19 @@ In our case, the problematic code was:
       context.read<BooksViewModel>().fetchUserListings();
     });
 ```
-
+**File:** lib\views\home_view.dart
+```dart
+@override
+  void initState() {
+    super.initState();
+    // Esto asegura que se carguen los libros y listings al iniciar la app
+    Future.microtask(() {
+      final booksVM = Provider.of<BooksViewModel>(context, listen: false);
+      booksVM.fetchBooks();
+      booksVM.fetchPublishedListings();
+    });
+  }
+```
 
 
 </details>
