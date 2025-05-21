@@ -82,8 +82,36 @@ In our case, the problematic code was:
     });
   }
 ```
+### Solution
+We replaced all calls to Future.microtask(...) with:
+
+```dart
+WidgetsBinding.instance.addPostFrameCallback((_) {
+  if (mounted) {
+    // Safe state updates here
+  }
+});
+```
+This ensures:
+- The widget tree is fully built before updates.
+- The UI stays consistent and stable.
+- Lifecycle methods like didPush and didPopNext are safe to use for state refreshes.
+
+#### Benefits
+- Eliminates runtime crashes due to premature state updates.
+- Improves performance by aligning with the correct Flutter lifecycle.
+- Code is now more robust and ready for navigation-based refreshes.
 
 
+## Micro-Optimization: Preventing Unnecessary Re-Renders in Listing Views
+#### Problem
+While profiling views like BooksTab, ListingsTab, and SearchView, we identified excessive re-renders caused by state updates that affected the entire widget tree, even when only a portion of the UI had changed. This led to frame drops, UI jank, and inefficient CPU usage — especially when loading book listings from the backend.
+
+#### Why It Happens
+In Flutter, calling notifyListeners() in a ChangeNotifier or using setState() indiscriminately causes all dependent widgets to rebuild. If the entire tree (e.g., containing multiple tabs or scrollable lists) listens to state changes that only affect a small portion, it results in unnecessary widget builds and redundant repaints.
+
+
+In our case, both BooksViewModel and UserLibraryViewModel exposed data such as listings through broad listeners, triggering full rebuilds of the view instead of partial updates.
 </details>
 
 
