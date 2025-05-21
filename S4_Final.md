@@ -140,6 +140,7 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 - `publish_screen.dart`
 - `user_profile_view.dart`
 - `home_view.dart`
+- `user_profile_view.dart`
 
 
 #### Benefits
