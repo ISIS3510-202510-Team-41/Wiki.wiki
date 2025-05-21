@@ -4,7 +4,7 @@
 <summary><h1> Value Proposition Bookyo</h1></summary>
 <be>
 
-Bookyo is a student-centered marketplace designed to solve the inefficiencies surrounding the acquisition and resale of books within the university. Our value proposition is based on three pillars: affordability, accessibility, and community trust.
+Bookyo is a studentcentered marketplace designed to solve the inefficiencies surrounding the acquisition and resale of books within the university. Our value proposition is based on three pillars: affordability, accessibility, and community trust.
 ### Problem-Solution Fit
 Students currently face high textbook costs, unreliable second-hand sources, and limited library availability. Bookyo offers a centralized, structured, and real-time platform that solves these issues by connecting students directly through verified listings and secure transactions.
 
