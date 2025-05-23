@@ -356,7 +356,7 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 <summary><h1> Kotlin- Features Delivered</h1></summary>
 <be
 
-## SPRINT 2 & 3
+## SPRINT 2/3
 ### Authentication
 #### Login View
 - User login using AWS Cognito.
