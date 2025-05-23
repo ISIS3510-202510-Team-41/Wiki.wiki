@@ -411,6 +411,9 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 - Logout functionality.
 
 #### Wishlist View
+- Allows user to create in a list the books that the user will potencially purchase.
+- Allos the user to watch the books he/she had save.
+- Allows the user to delete or add books to de list.
 
 
 </details>
