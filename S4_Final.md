@@ -281,7 +281,6 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 ---
 
 ## 2. Local Storage  
-**[Max 20 points]**
 
 - **Feature:** Persistent local storage with SQLite.
 - **Description:**  
@@ -296,7 +295,6 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
   - ViewModels: `fetchPublishedListings`, `fetchUserLibraryBooks`
 
 ## 3. Caching  
-**[Max 20 points]**
 
 - **Feature:** HTTP image caching with fallback.
 - **Description:**  
@@ -310,7 +308,6 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
   - Used in all listing cards, user library, and carousel components.
 
 ## 4. Eventual Connectivity Strategy  
-**[Max 20 points]**
 
 - **Feature:** Connectivity-aware data synchronization.
 - **Description:**  
