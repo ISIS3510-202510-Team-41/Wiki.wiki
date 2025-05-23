@@ -242,31 +242,39 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 - Automatically refreshes when returning after a deletion.
 
 
-### Business Questions (BQs) for Sprint 3
-#### BQ 1: Type 2 – Direct User Experience Improvement
-- Description:This question evaluates whether every book listed in the marketplace provides complete and essential details such as price, author name, and cover image. Ensuring this information is always visible enhances the user's confidence and simplifies decision-making during browsing.
-- Rationale: In Bookyo, the clarity and completeness of listing details directly influence user engagement. Users are more likely to trust and interact with listings that present accurate metadata. This has been addressed by implementing a dedicated Book Detail View, which is triggered when tapping on any listing. This view consolidates all key information in a visually appealing and accessible format.
+## Business Questions (BQs) for Sprint 4
+### 🔍 Business Question (BQ) – Search Bar
+**Question:** What are the most frequently used search terms in the book search bar?
+**Type:**  Type 2 – Direct user experience improvement
+**Justification:**  This question helps uncover user behavior patterns and interests based on their search activity. By understanding the most common search terms, the team can:
+- Highlight trending books, authors, or categories on the homepage.
+- Personalize recommendations and auto-suggestions.
+- Improve content curation to reflect real-time user demand.
+**Business Value:**  
+- Enhance the relevance of user interactions with the search feature.
+- Increase engagement by surfacing in-demand content.
+- Drive strategic decisions in catalog expansion and UI personalization.
+**Data Requirements:**  
+- Aggregated search query logs.
+- Frequency of each search term.
 
-#### BQ 2: Type 1 – App’s Telemetry
-- Question: Is the book publishing process completed successfully at least 95% of the time?
-- Rationale: In Bookyo, a reliable publishing flow is essential for user satisfaction and content growth. This question helps measure the stability of the publishing process, identifying errors or failures during image uploads or data saving, which are critical for maintaining trust and engagement in the app.
 
-### Eventual Connectivity Strategy
+## Eventual Connectivity Strategy
 - We use AWS Amplify DataStore for eventual connectivity.
 - Data related to published books (Listings) and registered books is synchronized automatically.
 - When offline, the app presents the last known synchronized Listings and Books to the user.
 - Login View handles network failures explicitly by displaying appropriate connection error messages.
 
-### Local Storage Strategy
+## Local Storage Strategy
 #### User Profile Caching on Login:
 After a successful login, user details such as first name, last name, email, phone, and address are stored locally using SharedPreferences.
 This avoids repeated calls to AWS Amplify every time the profile information needs to be accessed, optimizing app responsiveness.
 
-### Multi-threading Strategy
+## Multi-threading Strategy
 Flutter's natural concurrency model using async/await is leveraged.
 All network and storage operations (login, fetching books, verifying email, publishing listings) are performed asynchronously to keep the UI smooth and responsive.
 
-### Caching Strategy
+## Caching Strategy
 #### AWS Amplify DataStore acts as the primary caching layer:
 - Listings
 - Books
