@@ -243,7 +243,7 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 
 
 ## Business Questions (BQs) for Sprint 4
-### 🔍 Business Question (BQ) – Search Bar
+### Business Question (BQ) – Search Bar
 **Question:** What are the most frequently used search terms in the book search bar?
 
 **Type:**  Type 2 – Direct user experience improvement
@@ -264,27 +264,65 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 - Frequency of each search term.
 
 
-## Eventual Connectivity Strategy
-- We use AWS Amplify DataStore for eventual connectivity.
-- Data related to published books (Listings) and registered books is synchronized automatically.
-- When offline, the app presents the last known synchronized Listings and Books to the user.
-- Login View handles network failures explicitly by displaying appropriate connection error messages.
+## 1. Multithreading / Concurrency  
 
-## Local Storage Strategy
-#### User Profile Caching on Login:
-After a successful login, user details such as first name, last name, email, phone, and address are stored locally using SharedPreferences.
-This avoids repeated calls to AWS Amplify every time the profile information needs to be accessed, optimizing app responsiveness.
+- **Feature:** Concurrent parsing of published listings.
+- **Description:**  
+  To avoid UI freezing during heavy JSON processing, the app offloads the parsing of listings to a separate thread using Dart’s `Isolate.spawn` and `RootIsolateToken`.
 
-## Multi-threading Strategy
-Flutter's natural concurrency model using async/await is leveraged.
-All network and storage operations (login, fetching books, verifying email, publishing listings) are performed asynchronously to keep the UI smooth and responsive.
+- **Impact:**  
+  - Keeps the UI smooth even with large datasets.
+  - Improves perceived performance during data-intensive operations.
 
-## Caching Strategy
-#### AWS Amplify DataStore acts as the primary caching layer:
-- Listings
-- Books
-- User Libraries
-Data is always first loaded from local storage, then synchronized in the background when online. Additional manual local caching of user profile with SharedPreferences further enhances offline access.
+- **Implementation:**  
+  - ViewModel: `BooksViewModel`
+  - Function: `parseListingsInIsolate()`
+
+---
+
+## 2. Local Storage  
+**[Max 20 points]**
+
+- **Feature:** Persistent local storage with SQLite.
+- **Description:**  
+  All public listings and user-saved books are stored locally using SQLite. When the app launches or loads a view, it reads from the local DB first, allowing offline access.
+
+- **Impact:**  
+  - Enables offline functionality.
+  - Provides instant data load on app startup.
+
+- **Implementation:**  
+  - Service: `database_helper.dart`
+  - ViewModels: `fetchPublishedListings`, `fetchUserLibraryBooks`
+
+## 3. Caching  
+**[Max 20 points]**
+
+- **Feature:** HTTP image caching with fallback.
+- **Description:**  
+  Images are loaded using `Image.network` with automatic OS-level HTTP caching. A custom `errorBuilder` provides a fallback image if loading fails.
+
+- **Impact:**  
+  - Reduces network usage and loading times.
+  - Ensures consistent UX even in offline mode.
+
+- **Implementation:**  
+  - Used in all listing cards, user library, and carousel components.
+
+## 4. Eventual Connectivity Strategy  
+**[Max 20 points]**
+
+- **Feature:** Connectivity-aware data synchronization.
+- **Description:**  
+  Before making any API call, the app checks for internet access using `ConnectivityService.hasInternet()`. If offline, it displays cached data and avoids API requests.
+
+- **Impact:**  
+  - Prevents unnecessary failures and enhances reliability.
+  - Ensures seamless transition between offline and online modes.
+
+- **Implementation:**  
+  - ViewModels: `fetchBooks`, `fetchPublishedListings`, `fetchUserLibraryBooks`, `fetchUserListings`
+  - Auto-sync on foreground using `WidgetsBindingObserver`
 
 </details>
 
