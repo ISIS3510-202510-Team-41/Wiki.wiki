@@ -265,6 +265,29 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 - Aggregated search query logs.
 - Frequency of each search term.
 
+### Business Question (BQ) – Publish Reliability
+**Question:** What percentage of attempted book publications fail due to connectivity issues or invalid data??
+
+**Type:**  Type 1 – App’s telemetry
+
+**Justification:**  This question evaluates the reliability and usability of the Publish feature. Identifying failed publishing attempts helps uncover bottlenecks and improve the user experience. Specifically, it allows the team to:
+
+- Measure the effectiveness of the eventual connectivity strategy.
+- Assess whether the form validations for ISBN, title, author, and price are clear and effective.
+- Understand if failures are due to technical errors, poor UX, or lack of internet.
+
+**Business Value:**  
+- Increase the success rate of published listings.
+- Reduce user frustration from unclear or preventable errors.
+- Prioritize improvements in the publishing flow or network handling.
+- Validate the robustness of the offline-first strategy and proactive validations.
+
+**Data Requirements:**  
+- Logs of publishing errors (categorized by reason: connectivity, validation, etc.).
+- Total number of publishing attempts vs. successful publishes.
+- Internet connectivity status at the time of publishing.
+- Average time to complete a successful publish.
+
 
 ## 1. Multithreading / Concurrency  
 
