@@ -333,4 +333,17 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 
 ...
 
+
 </details>
+
+# APK Delivery 
+## Flutter
+[Flutter Bookyo APK](https://uniandes-my.sharepoint.com/:f:/g/personal/j_vargasr2_uniandes_edu_co/EnFmlLOcGDREhVN0_ePwPUIBOhHi25mjnhNhv1axOAK9EQ?e=jfhzKD)
+
+Firebase: https://appdistribution.firebase.dev/i/7826dc552e5c681e
+
+## Kotlin
+[Kotlin Bookyo APK](https://uniandes-my.sharepoint.com/:u:/g/personal/l_ariasf_uniandes_edu_co/Ee1T5ekNsKJDsBIB9bak2QQB4fG_o7FcG8Y_Vnmu1OaNcg?e=OMWbsf)
+
+# Ethics Video
+[OneDrive Video File](https://uniandes-my.sharepoint.com/:v:/g/personal/l_ariasf_uniandes_edu_co/EUjZAWK2q35CrkEdaJPTeWEBraGko4XyU5WNsgFEylpLOQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=RqPbnw)
