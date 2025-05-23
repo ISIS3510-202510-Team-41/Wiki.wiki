@@ -354,7 +354,7 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 
 <details>
 <summary><h1> Kotlin- Features Delivered</h1></summary>
-<be
+<be>
 
 ## SPRINT 2/3
 ### Authentication
