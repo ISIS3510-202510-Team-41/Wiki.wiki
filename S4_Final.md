@@ -320,6 +320,7 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 - **Implementation:**  
   - ViewModels: `fetchBooks`, `fetchPublishedListings`, `fetchUserLibraryBooks`, `fetchUserListings`
   - Auto-sync on foreground using `WidgetsBindingObserver`
+  - Also is protected the edit feature of My published books. 
 
 </details>
 
