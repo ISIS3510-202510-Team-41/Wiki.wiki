@@ -245,15 +245,20 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 ## Business Questions (BQs) for Sprint 4
 ### 🔍 Business Question (BQ) – Search Bar
 **Question:** What are the most frequently used search terms in the book search bar?
+
 **Type:**  Type 2 – Direct user experience improvement
+
 **Justification:**  This question helps uncover user behavior patterns and interests based on their search activity. By understanding the most common search terms, the team can:
+
 - Highlight trending books, authors, or categories on the homepage.
 - Personalize recommendations and auto-suggestions.
 - Improve content curation to reflect real-time user demand.
+
 **Business Value:**  
 - Enhance the relevance of user interactions with the search feature.
 - Increase engagement by surfacing in-demand content.
 - Drive strategic decisions in catalog expansion and UI personalization.
+
 **Data Requirements:**  
 - Aggregated search query logs.
 - Frequency of each search term.
