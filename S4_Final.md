@@ -241,6 +241,8 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 - On tap, opens UserBookDetailView.
 - Automatically refreshes when returning after a deletion.
 
+#### Search Bar Listings
+- Filter bar by Title and Author.
 
 ## Business Questions (BQs) for Sprint 4
 ### Business Question (BQ) – Search Bar
