@@ -337,6 +337,14 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 
 
 </details>
+<details>
+<summary><h1> Kotlin- Micro-Optimization implementation</h1></summary>
+<be
+
+...
+
+
+</details>
 
 # APK Delivery 
 ## Flutter
