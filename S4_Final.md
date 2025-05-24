@@ -542,6 +542,7 @@ After the implementation of the solution the profilling showed an improvement.
 
 ![Imagen de WhatsApp 2025-05-24 a las 03 41 16_a189ea15](https://github.com/user-attachments/assets/2bb79d5d-44b6-47ff-ad44-71f2f3497ec8)
 
+- We also implemented additional micro-optimizations by offloading all backend calls to the Dispatchers.IO thread pool. This ensures that network and database operations run on a background thread optimized for I/O tasks, preventing the main thread from being blocked and maintaining a smooth and responsive user experience throughout the app.
 
 
 </details>
