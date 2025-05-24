@@ -435,7 +435,6 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 - Rationale: By analyzing trends in specific titles or topics, we can later offer this information to publishers, bookstores, or university libraries so they can have a clearer view of what's in demand.
 
 
-
 ## SPRINT 4
 #### Listings View
 - A search bar was created to search by book name in the listings view.
@@ -444,6 +443,16 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 - Allows user to create in a list the books that the user will potencially purchase.
 - Allos the user to watch the books he/she had save.
 - Allows the user to delete or add books to de list.
+
+### BQs Sprint 4
+#### BQ type 4
+- Question: How many books are published per day?
+- Rationale: This question helps the business understand the volume of user publications on the platform. Knowing how many books are published daily can be valuable for monetization strategies, such as partnerships with publishers, advertising opportunities, or data-sharing agreements with third-party companies interested in trends, genres, or authors.
+
+
+#### BQ type 2
+- Question: Which book is most frequently searched in the listings view?
+- Rationale: This question aims to identify the most searched book by users, which can help the business optimize the listings view—such as highlighting popular titles, improving search relevance, or recommending trending books. These adjustments directly enhance the user experience by making it easier and more satisfying to find what they’re looking for.
 
 
 </details>
