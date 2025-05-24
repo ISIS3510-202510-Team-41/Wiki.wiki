@@ -553,7 +553,8 @@ After the implementation of the solution the profilling showed an improvement.
 Firebase: https://appdistribution.firebase.dev/i/7826dc552e5c681e
 
 ## Kotlin
-[Kotlin Bookyo APK](https://uniandes-my.sharepoint.com/:u:/g/personal/l_ariasf_uniandes_edu_co/Ee1T5ekNsKJDsBIB9bak2QQB4fG_o7FcG8Y_Vnmu1OaNcg?e=OMWbsf)
+[Kotlin Bookyo APK](https://drive.google.com/file/d/1HVcBnf6qoSs2W9aqKFZV16j6mlm7f6dH/view?usp=sharing)
+
 
 # Ethics Video
 [Ethics Video Sprint 4](https://uniandes-my.sharepoint.com/:v:/g/personal/je_lopezu1_uniandes_edu_co/EQdoCdz7X6BOmcAUUY7XokUBEOhRZ_U9earufArs1AvQkw?e=FDzDIq)
