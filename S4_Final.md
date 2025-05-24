@@ -356,7 +356,7 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 <summary><h1> Kotlin- Features Delivered</h1></summary>
 <be>
 
-## SPRINT 2/3
+## SPRINT 2
 ### Authentication
 #### Login View
 - User login using AWS Cognito.
@@ -371,23 +371,18 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 - Input of verification code sent via email.
 - Creation of user profile in backend database after email verification.
 
-#### User Profile View
-- Display user’s full profile (name, email, phone, address).
-- Logout functionality.
-
-
-### Markeplace
-
 #### Home View
 - Shows the user a carousel of a portion of the books above a button where he/she can access the books available for purchase.
-- Allows the user to access the publish book view
+- Allows the user to access the publish book view.
 
-#### Notifications View
-- Notifies users when a book has been created.
-- Notifies the user when a book that he published is sold.
-- Notifies the user who purchased the book when the book is shipped.
-- Notifies the seller when the book reaches the buyer.
+#### Publishing View
+- Allows users to create books
+- Access to the camera to take a picture of the book that will be uploaded to the application.
+- Access to the device's photos to upload a photo in case you have a photo of the book in your camera roll.
+- Displays a confirmation message if the book was uploaded successfully or an error message if it was not uploaded.
 
+
+## SPRINT 3
 #### Search View
 - Tabbed browsing between Listings (published books) and Books (all registered books).
 - Listings Tab
@@ -396,19 +391,20 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 - View all Books available in the database.
 - Displays thumbnail, title, author, price, and description.
 
-#### Publishing View
-- Allows users to create books
-- Access to the camera to take a picture of the book that will be uploaded to the application.
-- Access to the device's photos to upload a photo in case you have a photo of the book in your camera roll.
-- Displays a confirmation message if the book was uploaded successfully or an error message if it was not uploaded.
-
-## SPRINT 4
-#### Listings View
-- A search bar was created to search by book name in the listings view.
+#### Notifications View
+- Notifies users when a book has been created.
+- Notifies the user when a book that he published is sold.
+- Notifies the user who purchased the book when the book is shipped.
+- Notifies the seller when the book reaches the buyer.
 
 #### User profile View
 - Display user’s full profile (name, email, phone, address).
 - Logout functionality.
+
+
+## SPRINT 4
+#### Listings View
+- A search bar was created to search by book name in the listings view.
 
 #### Wishlist View
 - Allows user to create in a list the books that the user will potencially purchase.
