@@ -533,7 +533,7 @@ The Home screen monitors the device’s internet connection using the Connectivi
 #### Problem
 In the Home view, the network connectivity checker was launching a new coroutine worker each time connectivity changed, without properly canceling previous ones. This led to a buildup of background tasks over time, causing sluggish UI behavior and inefficient resource use.
 
-![Imagen de WhatsApp 2025-05-24 a las 03 41 16_09b1b24e](https://github.com/user-attachments/assets/6ae50165-36f4-47be-b364-594cd7a68dea)
+![Imagen de WhatsApp 2025-05-24 a las 03 21 05_ccbfad7e](https://github.com/user-attachments/assets/b8c9b3d0-838a-48e7-800e-4320655271f5)
 
 ### Solution
 Refactored the ConnectivityManager to recycle the existing worker instead of launching a new one on every connectivity update, ensuring only one active listener is maintained at any given time.
