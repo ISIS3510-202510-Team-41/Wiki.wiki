@@ -529,7 +529,19 @@ The Home screen monitors the device’s internet connection using the Connectivi
 <summary><h1> Kotlin- Micro-Optimization implementation</h1></summary>
 <be
 
-...
+## Micro-Optimization: Preventing Persistent Connectivity Listener in Home View
+#### Problem
+In the Home view, the network connectivity checker was launching a new coroutine worker each time connectivity changed, without properly canceling previous ones. This led to a buildup of background tasks over time, causing sluggish UI behavior and inefficient resource use.
+
+![Imagen de WhatsApp 2025-05-24 a las 03 41 16_09b1b24e](https://github.com/user-attachments/assets/6ae50165-36f4-47be-b364-594cd7a68dea)
+
+### Solution
+Refactored the ConnectivityManager to recycle the existing worker instead of launching a new one on every connectivity update, ensuring only one active listener is maintained at any given time.
+
+After the implementation of the solution the profilling showed an improvement.
+
+![Imagen de WhatsApp 2025-05-24 a las 03 41 16_a189ea15](https://github.com/user-attachments/assets/2bb79d5d-44b6-47ff-ad44-71f2f3497ec8)
+
 
 
 </details>
