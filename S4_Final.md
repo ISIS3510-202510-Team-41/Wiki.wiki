@@ -357,7 +357,6 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 <be>
 
 ## SPRINT 2
-### Authentication
 #### Login View
 - User login using AWS Cognito.
 - Local storage of user profile information using SharedPreferences.
@@ -381,6 +380,22 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 - Access to the device's photos to upload a photo in case you have a photo of the book in your camera roll.
 - Displays a confirmation message if the book was uploaded successfully or an error message if it was not uploaded.
 
+### BQs Sprint 2
+#### BQ Type 1
+- Question: Which is the functionality where the app crashes the most?
+
+- Rationale: This question focuses on identifying the specific functionality or feature where the app experiences the most crashes. Understanding this is crucial for monitoring app performance, stability, and user experience. The goal is to highlight areas needing improvement to enhance the overall reliability of the app. This type of question relies on internal telemetry data, such as crash logs, and is primarily used by the development team to prioritize bug fixes and optimize the app.
+
+#### BQ Type 3
+- Question: Which features in the marketplace app have the lowest engagement, and should they be improved, replaced, or removed to enhance user experience?
+
+- Rationale: This question helps identify underused features to optimize the app’s functionality. By analyzing user engagement data, the development team can decide whether to improve, replace, or remove these features to enhance usability and efficiency.
+
+#### BQ Type 5
+- Question: What is the total number of concurrent users?
+
+- Rationale: This question caters to several stakeholders in several ways. As for the developers, concurrent users directly correlates with the amount of computational resources needed for the correct functioning of the application. The business side will also find this helpful as to know how many active users are there using the application at a given time.
+
 
 ## SPRINT 3
 #### Search View
@@ -400,6 +415,25 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 #### User profile View
 - Display user’s full profile (name, email, phone, address).
 - Logout functionality.
+
+### BQs Sprint 3
+#### BQ Type 2
+- Question: On average, how many different price options for the same book are presented to the user during their browsing experience?
+
+- Rationale: This is a Type 2 question because it directly relates to how users interact with the app while browsing books. By knowing how many different price options are shown for the same book, the system can improve the way offers are displayed. This directly impacts the user experience during daily usage and can guide changes that are visible to the user, like simplified listings or clearer deal recommendations.
+
+
+#### BQ Type 4
+- Question: What's the price distribution of books concerning their topics?
+
+- Rationale: This question provides relevant information since we can better understand our market and build strategies around these trends. Additionally, we could use this to provide guidelines for our users and increase the chance of a successful purchase, ensuring a greater income for us.
+
+
+#### BQ Type 4
+- Question: Which books have been interacted with the most over a specific time period?
+
+- Rationale: By analyzing trends in specific titles or topics, we can later offer this information to publishers, bookstores, or university libraries so they can have a clearer view of what's in demand.
+
 
 
 ## SPRINT 4
