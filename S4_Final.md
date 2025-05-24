@@ -495,11 +495,11 @@ When a user starts filling out the form to publish a book in the marketplace, th
 - Uses Jetpack Data Store to persist key-value pairs or typed objects for each field in the book listing form.
 
 
-## 3. Multithreading / Concurrency
+## 4. Multithreading / Concurrency
 
 - **Feature:** All features that involve colling the back end are implemented with corroutines or suspended functions.
 - **Description:**  
-Backend calls and other long-running operations use Kotlin coroutines to run asynchronously without blocking the main thread. This ensures the UI remains responsive during data fetches or updates..
+Backend calls and other long-running operations use Kotlin coroutines to run asynchronously without blocking the main thread. This ensures the UI remains responsive during data fetches or updates.
 - **Impact:**  
 - Improves app performance and responsiveness.
 - Prevents UI freezes and enhances user experience during network or I/O operations.
@@ -508,6 +508,20 @@ Backend calls and other long-running operations use Kotlin coroutines to run asy
 - Used Kotlin coroutines with suspend functions for asynchronous backend communication.
 - Leveraged structured concurrency to manage lifecycle and cancellation of background tasks efficiently.
 
+
+## 5. Eventual Connectivity
+
+- **Feature:** Connectivity status monitoring with offline messaging on Home view.
+- **Description:**  
+The Home screen monitors the device’s internet connection using the ConnectivityChecker utility class based on Android’s ConnectivityManager. When there is no connection, a message informs the user that the internet connection was lost. The connectivity status is observed as a Flow, allowing real-time UI updates.
+- **Impact:**  
+- Improves user awareness about their connection status.
+- Prevents confusion or frustration when the app cannot load fresh data due to lack of internet.
+
+- **Implementation:**
+- Utilizes Android’s ConnectivityManager and a custom ConnectivityChecker class that exposes connectivity changes as a Kotlin Flow.
+- The Home view subscribes to this Flow to display an offline warning message dynamically.
+- Connectivity callbacks are registered and unregistered automatically to track network availability without leaking resources.
 
 
 </details>
