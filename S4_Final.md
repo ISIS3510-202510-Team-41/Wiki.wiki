@@ -455,6 +455,61 @@ In our case, both BooksViewModel and UserLibraryViewModel exposed data such as l
 - Rationale: This question aims to identify the most searched book by users, which can help the business optimize the listings view—such as highlighting popular titles, improving search relevance, or recommending trending books. These adjustments directly enhance the user experience by making it easier and more satisfying to find what they’re looking for.
 
 
+## 1. Caching  
+
+- **Feature:** Carousel image caching with Glide.
+- **Description:**  
+  Book images displayed in the home screen carousel are cached locally using Glide to reduce redundant network requests. Since the carousel shows a small set of frequently viewed books, caching ensures quick image loading.
+
+- **Impact:**  
+- Reduces loading times and improves responsiveness of the home screen.
+- Enhances user experience by displaying images instantly, even on repeated visits.
+
+- **Implementation:**  
+  - Applied to the carousel component on the home screen using Glide’s image caching mechanism.
+
+
+## 2. Local Storage 
+
+- **Feature:** Offline form data persistence for user registration.
+- **Description:**  
+  When a user fills out the registration form and loses internet connection, the entered data is automatically stored locally. Once the connection is restored, the app retrieves the saved data to allow the user to resume the registration process without losing progress.
+- **Impact:**  
+- Prevents user frustration due to data loss from unexpected connectivity issues.
+- Improves completion rates for the registration process by allowing seamless recovery.
+
+- **Implementation:**
+- Uses Jetpack Data Store to persist key-value pairs or typed objects for each field in the book listing form.
+
+
+## 3. Local Storage 
+
+- **Feature:** Offline draft saving for book listing form
+- **Description:**  
+When a user starts filling out the form to publish a book in the marketplace, the input data is stored locally in real-time. If the connection is lost or the user exits the app, the draft is preserved. Upon returning or regaining connectivity, the user can resume the listing process from where they left off.
+- **Impact:**  
+- Prevents loss of effort when publishing a book due to app closure or network issues.
+- Encourages more users to complete the listing process by providing a seamless recovery mechanism.
+
+- **Implementation:**
+- Uses Jetpack Data Store to persist key-value pairs or typed objects for each field in the book listing form.
+
+
+## 3. Multithreading / Concurrency
+
+- **Feature:** All features that involve colling the back end are implemented with corroutines or suspended functions.
+- **Description:**  
+Backend calls and other long-running operations use Kotlin coroutines to run asynchronously without blocking the main thread. This ensures the UI remains responsive during data fetches or updates..
+- **Impact:**  
+- Improves app performance and responsiveness.
+- Prevents UI freezes and enhances user experience during network or I/O operations.
+
+- **Implementation:**
+- Used Kotlin coroutines with suspend functions for asynchronous backend communication.
+- Leveraged structured concurrency to manage lifecycle and cancellation of background tasks efficiently.
+
+
+
 </details>
 <details>
 <summary><h1> Kotlin- Micro-Optimization implementation</h1></summary>
